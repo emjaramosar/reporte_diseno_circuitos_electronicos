@@ -1,0 +1,157 @@
+timestamp 1793103503
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__pfet_01v8_UV3ZF5 pmos1 0 1 248 -1 0 113
+use sky130_fd_pr__pfet_01v8_UV3ZF5 pmos2 0 1 760 -1 0 119
+use sky130_fd_pr__pfet_01v8_UV3ZF5 pmos3 0 1 1264 -1 0 121
+use sky130_fd_pr__pfet_01v8_UV3ZF5 pmos4 0 1 1770 -1 0 123
+use sky130_fd_pr__nfet_01v8_FHB7NU nmos1 0 1 245 -1 0 -145
+use sky130_fd_pr__nfet_01v8_FHB7NU nmos2 0 1 755 -1 0 -187
+use sky130_fd_pr__nfet_01v8_FHB7NU nmos3 0 1 1255 -1 0 -187
+use sky130_fd_pr__nfet_01v8_FHB7NU nmos4 0 1 1767 -1 0 -187
+port "D" 4 1958 16 1974 32 m2
+port "C" 3 1452 -50 1468 -34 m2
+port "B" 1 948 -40 964 -24 m2
+port "Y" 2 1204 -14 1220 2 m1
+port "A" 0 446 -54 462 -38 m2
+port "VDD" 5 986 224 1002 240 m1
+port "GND" 6 1858 -66 1874 -50 m1
+node "m1_1210_n312#" 3 212.207 1210 -312 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20036 1380 0 0 0 0 0 0 0 0 0 0
+node "m1_330_n320#" 2 179.713 330 -320 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 19940 1232 0 0 0 0 0 0 0 0 0 0
+node "m1_710_n152#" 3 140.44 710 -152 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20620 1368 0 0 0 0 0 0 0 0 0 0
+node "D" 2 253.121 1958 16 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10164 572 16972 956 0 0 0 0 0 0 0 0
+node "C" 2 82.1139 1452 -50 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10164 572 16908 952 0 0 0 0 0 0 0 0
+node "B" 2 93.9502 948 -40 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10296 576 17016 952 0 0 0 0 0 0 0 0
+node "Y" 7 128.016 1204 -14 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 52684 3404 0 0 0 0 0 0 0 0 0 0
+node "A" 2 124.006 446 -54 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10560 584 15480 868 0 0 0 0 0 0 0 0
+node "VDD" 9313 1969.38 986 224 m1 0 0 0 0 521320 4952 0 0 14400 480 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7920 356 56624 3592 0 0 0 0 0 0 0 0 0 0
+substrate "GND" 592 0 1858 -66 m1 0 0 0 0 0 0 0 0 0 0 4104 292 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3496 260 12192 688 0 0 0 0 0 0 0 0 0 0
+cap "Y" "m1_1210_n312#" 21.3338
+cap "Y" "m1_330_n320#" 24.456
+cap "VDD" "Y" 250.51
+cap "A" "C" 0.00135153
+cap "C" "m1_710_n152#" 2.60341
+cap "C" "m1_1210_n312#" 18.6061
+cap "C" "m1_330_n320#" 0.00744049
+cap "VDD" "C" 67.0755
+cap "A" "m1_710_n152#" 4.93462
+cap "A" "m1_330_n320#" 13.6521
+cap "VDD" "A" 65.2615
+cap "Y" "B" 48.4071
+cap "m1_1210_n312#" "m1_710_n152#" 5.2381
+cap "m1_330_n320#" "m1_710_n152#" 5.83766
+cap "m1_1210_n312#" "m1_330_n320#" 3.77732
+cap "VDD" "m1_710_n152#" 0.187186
+cap "VDD" "m1_1210_n312#" 5.26206
+cap "Y" "D" 1.06919
+cap "B" "C" 25.0076
+cap "A" "B" 20.5292
+cap "C" "D" 24.6917
+cap "A" "D" 0.000581497
+cap "B" "m1_710_n152#" 45.3481
+cap "B" "m1_1210_n312#" 0.0765266
+cap "B" "m1_330_n320#" 1.73346
+cap "VDD" "B" 69.9426
+cap "D" "m1_710_n152#" 0.000845619
+cap "D" "m1_1210_n312#" 0.22912
+cap "VDD" "D" 33.2733
+cap "Y" "C" 59.3279
+cap "A" "Y" 68.9352
+cap "Y" "m1_710_n152#" 129.599
+cap "pmos4/G" "nmos2/D" -0.000845619
+cap "pmos1/S" "nmos1/S" -17.5007
+cap "pmos2/G" "pmos4/G" 0.00148939
+cap "pmos3/G" "nmos3/S" -0.0370019
+cap "pmos2/G" "pmos1/G" 21.3398
+cap "nmos2/D" "pmos1/G" 30.3978
+cap "pmos1/S" "nmos4/D" 0.00370141
+cap "pmos2/G" "pmos3/G" 33.6885
+cap "nmos2/D" "nmos3/S" -5.15568
+cap "pmos1/S" "pmos1/D" -109.158
+cap "pmos2/G" "nmos3/S" 11.5071
+cap "pmos3/G" "nmos2/D" 0.543832
+cap "nmos1/S" "pmos1/G" 9.04919
+cap "pmos1/G" "nmos4/D" 0.159241
+cap "pmos3/G" "nmos1/S" -0.00744049
+cap "nmos1/S" "nmos3/S" 4.60291
+cap "pmos4/G" "pmos1/S" 0.00875254
+cap "pmos2/G" "nmos2/D" 31.1072
+cap "pmos1/S" "pmos1/G" 43.2963
+cap "pmos1/G" "pmos1/D" 19.0062
+cap "pmos2/G" "nmos1/S" 15.298
+cap "pmos3/G" "pmos1/S" 0.345856
+cap "pmos1/S" "nmos3/S" -9.91607
+cap "nmos1/S" "nmos2/D" -5.67284
+cap "pmos4/G" "pmos1/G" 0.0172976
+cap "pmos3/G" "pmos1/D" 4.65991
+cap "nmos2/D" "nmos4/D" -0.267094
+cap "pmos1/S" "nmos2/D" 106.383
+cap "nmos2/D" "pmos1/D" 14.9211
+cap "pmos3/G" "pmos1/G" 0.0371505
+cap "pmos2/G" "pmos1/S" 32.8182
+cap "pmos2/G" "pmos1/D" 32.7457
+cap "pmos4/G" "nmos4/D" 21.8228
+cap "nmos3/S" "nmos1/S" -0.0642023
+cap "pmos1/D" "pmos1/S" -12.5604
+cap "nmos3/S" "nmos4/D" 0.151677
+cap "nmos3/S" "nmos2/D" 0.0841257
+cap "pmos4/G" "pmos3/G" 33.1256
+cap "pmos2/G" "pmos4/G" 0.00156518
+cap "nmos3/S" "pmos3/G" 20.4876
+cap "pmos4/G" "pmos1/S" 14.5758
+cap "pmos1/D" "pmos4/G" 4.50528
+cap "pmos2/G" "nmos3/S" -0.00657645
+cap "nmos3/S" "pmos1/D" -5.26206
+cap "nmos3/S" "pmos1/S" -4.35877
+cap "nmos2/D" "nmos4/D" 4.82977
+cap "pmos1/G" "pmos3/G" 0.00166967
+cap "pmos3/G" "nmos4/D" 13.9954
+cap "pmos3/G" "nmos2/D" 13.5098
+cap "nmos3/S" "pmos4/G" 8.53065
+cap "pmos1/D" "nmos2/D" 0.257244
+cap "pmos1/D" "nmos4/D" 6.7217
+cap "pmos1/S" "nmos4/D" 65.7245
+cap "pmos1/S" "nmos2/D" 2.71468
+cap "pmos1/G" "pmos4/G" 0.000789389
+cap "pmos2/G" "pmos3/G" 1.47651
+cap "pmos3/G" "pmos1/S" 31.3152
+cap "pmos1/D" "pmos3/G" 18.2953
+merge "nmos4/VSUBS" "nmos4/D" -165.676 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -900 -120 0 0 0 0 0 0 0 0 0 0
+merge "nmos4/D" "nmos3/VSUBS"
+merge "nmos3/VSUBS" "nmos2/VSUBS"
+merge "nmos2/VSUBS" "nmos1/VSUBS"
+merge "nmos1/VSUBS" "pmos4/VSUBS"
+merge "pmos4/VSUBS" "pmos3/VSUBS"
+merge "pmos3/VSUBS" "pmos2/VSUBS"
+merge "pmos2/VSUBS" "pmos1/VSUBS"
+merge "pmos1/VSUBS" "GND"
+merge "nmos3/D" "nmos2/D" -360.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1860 -244 0 0 0 0 0 0 0 0 0 0
+merge "nmos2/D" "m1_710_n152#"
+merge "nmos1/D" "pmos4/S" -695.398 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5160 -644 0 0 0 0 0 0 0 0 0 0
+merge "pmos4/S" "pmos3/S"
+merge "pmos3/S" "pmos2/S"
+merge "pmos2/S" "pmos1/S"
+merge "pmos1/S" "Y"
+merge "nmos4/S" "nmos3/S" -162.409 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1984 -252 0 0 0 0 0 0 0 0 0 0
+merge "nmos3/S" "m1_1210_n312#"
+merge "pmos4/D" "pmos4/w_n109_n266#" -1594.14 0 0 0 0 -431204 -5700 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4260 -524 0 0 0 0 0 0 0 0 0 0
+merge "pmos4/w_n109_n266#" "pmos3/D"
+merge "pmos3/D" "pmos3/w_n109_n266#"
+merge "pmos3/w_n109_n266#" "pmos2/D"
+merge "pmos2/D" "pmos2/w_n109_n266#"
+merge "pmos2/w_n109_n266#" "pmos1/D"
+merge "pmos1/D" "pmos1/w_n109_n266#"
+merge "pmos1/w_n109_n266#" "VDD"
+merge "nmos2/S" "nmos1/S" -109.181 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2048 -256 0 0 0 0 0 0 0 0 0 0
+merge "nmos1/S" "m1_330_n320#"
+merge "nmos3/G" "pmos3/G" -196.799 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5336 -416 0 0 0 0 0 0 0 0 0 0
+merge "pmos3/G" "C"
+merge "nmos1/G" "pmos1/G" -171.91 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5336 -416 0 0 0 0 0 0 0 0 0 0
+merge "pmos1/G" "A"
+merge "nmos4/G" "pmos4/G" -140.73 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5336 -416 0 0 0 0 0 0 0 0 0 0
+merge "pmos4/G" "D"
+merge "nmos2/G" "pmos2/G" -204.387 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5336 -416 0 0 0 0 0 0 0 0 0 0
+merge "pmos2/G" "B"

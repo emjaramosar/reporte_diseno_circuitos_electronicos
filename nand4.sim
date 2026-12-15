@@ -1,0 +1,56 @@
+| units: 500000 tech: sky130A format: MIT
+x A Y nmos2/S GND s=19488,788 d=19488,788 l=30 w=336 x=47 y=-132 sky130_fd_pr__nfet_01v8
+x B nmos3/D nmos2/S GND s=19488,788 d=19488,788 l=30 w=336 x=557 y=-174 sky130_fd_pr__nfet_01v8
+x C nmos3/D nmos4/S GND s=19488,788 d=19488,788 l=30 w=336 x=1057 y=-174 sky130_fd_pr__nfet_01v8
+x D GND nmos4/S GND s=19488,788 d=19488,788 l=30 w=336 x=1569 y=-174 sky130_fd_pr__nfet_01v8
+x A VDD Y VDD s=19488,788 d=19488,788 l=30 w=336 x=45 y=126 sky130_fd_pr__pfet_01v8
+x C VDD Y VDD s=19488,788 d=19488,788 l=30 w=336 x=1061 y=134 sky130_fd_pr__pfet_01v8
+x B VDD Y VDD s=19488,788 d=19488,788 l=30 w=336 x=557 y=132 sky130_fd_pr__pfet_01v8
+x D VDD Y VDD s=19488,788 d=19488,788 l=30 w=336 x=1567 y=136 sky130_fd_pr__pfet_01v8
+R D 1622
+= D nmos4/G
+= D pmos4/G
+R B 1622
+= B nmos2/G
+= B pmos2/G
+R C 1622
+= C nmos3/G
+= C pmos3/G
+R Y 7338
+= Y nmos1/D
+= Y pmos4/S
+= Y pmos3/S
+= Y pmos2/S
+= Y pmos1/S
+R A 1622
+= A nmos1/G
+= A pmos1/G
+C VDD0 2.3
+R VDD 15888
+= VDD pmos4/D
+= VDD pmos4/w_n109_n266#
+= VDD pmos3/D
+= VDD pmos3/w_n109_n266#
+= VDD pmos2/D
+= VDD pmos2/w_n109_n266#
+= VDD pmos1/D
+= VDD pmos1/w_n109_n266#
+R GND 1448
+= GND nmos4/VSUBS
+= GND nmos4/D
+= GND nmos3/VSUBS
+= GND nmos2/VSUBS
+= GND nmos1/VSUBS
+= GND pmos4/VSUBS
+= GND pmos3/VSUBS
+= GND pmos2/VSUBS
+= GND pmos1/VSUBS
+R nmos4/S 1954
+= nmos4/S nmos3/S
+= nmos4/S m1_1210_n312#
+R nmos3/D 1954
+= nmos3/D nmos2/D
+= nmos3/D m1_710_n152#
+R nmos2/S 1953
+= nmos2/S nmos1/S
+= nmos2/S m1_330_n320#

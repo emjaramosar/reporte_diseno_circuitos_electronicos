@@ -1,0 +1,57 @@
+scale 1000 1 500000
+rnode "sky130_fd_pr__pfet_01v8_EY2WBR_1.S.t1" 0 81.0792 1736 -294 0
+rnode "sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0 254.687 1765 -294 0
+rnode "sky130_fd_pr__pfet_01v8_EY2WBR_1.S.t0" 0 81.0792 1740 -926 0
+rnode "sky130_fd_pr__pfet_01v8_EY2WBR_1.S" 0 254.743 1769 -926 0
+resist "sky130_fd_pr__pfet_01v8_EY2WBR_1.S" "sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 8.45449
+resist "sky130_fd_pr__pfet_01v8_EY2WBR_1.S" "sky130_fd_pr__pfet_01v8_EY2WBR_1.S.t0" 134.003
+resist "sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "sky130_fd_pr__pfet_01v8_EY2WBR_1.S.t1" 134.003
+rnode "GND.t1" 0 0 2098 -1590 0
+rnode "GND" 0 -0 1490 -1880 0
+rnode "GND.t0" 0 0 2113 -1590 0
+rnode "GND.t2" 0 0 1187 -1590 0
+rnode "GND.n0" 0 0 1520 -1750 0
+rnode "GND.t3" 0 0 1172 -1590 0
+rnode "GND" 0 0 1490 -1880 0
+rnode "GND.n1" 0 0 1492 -1866 0
+rnode "GND" 0 0 1490 -1880 0
+resist "GND.n1" "GND" 0.00446429
+resist "GND" "GND.n1" 0.0291667
+resist "GND.n1" "GND" 0.138393
+resist "GND" "GND.t3" 50.9887
+resist "GND.n1" "GND.t1" 51.2562
+resist "GND.n1" "GND.n0" 1179.74
+resist "GND.n0" "GND.t2" 1985.37
+resist "GND.n0" "GND.t0" 3535.5
+rnode "VDD.t0" 0 310.405 1725 -926 0
+rnode "VDD.t1" 0 351.013 1721 -294 0
+rnode "VDD.t2" 0 25.0863 1706 -294 0
+rnode "VDD.n0" 0 168.913 1490 -276 0
+rnode "VDD" 0 6.38702 1376 -310 0
+resist "VDD" "VDD.n0" 0.339286
+resist "VDD.n0" "VDD.t2" 136.825
+resist "VDD.n0" "VDD.t1" 623.216
+resist "VDD.t1" "VDD.t0" 1478.82
+rnode "A.t1" 0 42.2386 1721 -294 0
+rnode "A.t0" 0 42.864 1187 -1590 0
+rnode "A" 0 313.292 1292 -66 0
+resist "A" "A.t0" 495.263
+resist "A" "A.t1" 506.676
+rnode "B.t1" 0 41.9622 1725 -926 0
+rnode "B.t0" 0 41.2275 2113 -1590 0
+rnode "B" 0 435.312 1936 -1184 0
+resist "B" "B.t0" 495.704
+resist "B" "B.t1" 510.859
+rnode "Y.t2" 0 35.7712 2128 -1590 0
+rnode "Y.t0" 0 31.9831 1710 -926 0
+rnode "Y.t1" 0 33.5072 1202 -1590 0
+rnode "Y.n0" 0 230.136 1502 -1585 0
+rnode "Y" 0 176.243 1680 -1612 0
+resist "Y" "Y.n0" 0.271341
+resist "Y.n0" "Y.t1" 54.7076
+resist "Y" "Y.t2" 55.7347
+resist "Y.n0" "Y.t0" 142.954
+device msubckt sky130_fd_pr__pfet_01v8 1706 -462 1707 -461  "VDD.t1" "A.t1" 60 0 "VDD.t2" 336 19488,788 "sky130_fd_pr__pfet_01v8_EY2WBR_1.S.t1" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 1710 -1094 1711 -1093  "VDD.t0" "B.t1" 60 0 "Y.t0" 336 19488,788 "sky130_fd_pr__pfet_01v8_EY2WBR_1.S.t0" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 1172 -1758 1173 -1757  "GND.t2" "A.t0" 60 0 "GND.t3" 336 19488,788 "Y.t1" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 2098 -1758 2099 -1757  "GND.t0" "B.t0" 60 0 "GND.t1" 336 19488,788 "Y.t2" 336 19488,788

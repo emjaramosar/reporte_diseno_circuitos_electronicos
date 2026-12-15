@@ -1,0 +1,59 @@
+timestamp 1796940114
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__pfet_01v8_6NWN2S sky130_fd_pr__pfet_01v8_6NWN2S_0 -1 0 571 0 -1 117
+use sky130_fd_pr__nfet_01v8_LCDTAN sky130_fd_pr__nfet_01v8_LCDTAN_0 1 0 255 0 1 -258
+use sky130_fd_pr__nfet_01v8_F4HKJK sky130_fd_pr__nfet_01v8_F4HKJK_0 1 0 577 0 1 -254
+use sky130_fd_pr__pfet_01v8_V9WH3D M1 -1 0 259 0 -1 117
+port "B" 3 564 -80 580 -62 m2
+port "A" 1 244 -80 260 -62 m1
+port "OUT" 2 676 -78 692 -60 m1
+port "VDD" 0 224 246 294 266 m1
+port "GND" 4 146 -394 162 -376 m1
+node "m1_340_n280#" 1 54.563 340 -280 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4740 376 0 0 0 0 0 0 0 0 0 0
+node "B" 2 235.335 564 -80 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15232 768 21532 968 0 0 0 0 0 0 0 0
+node "A" 1 71.7913 244 -80 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6328 508 0 0 0 0 0 0 0 0 0 0
+node "OUT" 5 263.221 676 -78 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 33420 2288 0 0 0 0 0 0 0 0 0 0
+node "VDD" 5085 353.718 224 246 m1 0 0 0 0 33504 996 0 0 10000 400 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5928 308 21276 1312 0 0 0 0 0 0 0 0 0 0
+substrate "GND" 539 0 146 -394 m1 0 0 0 0 0 0 0 0 0 0 5016 316 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4312 284 9692 516 0 0 0 0 0 0 0 0 0 0
+cap "OUT" "B" 132.03
+cap "OUT" "A" 18.6871
+cap "VDD" "A" 2.88892
+cap "OUT" "m1_340_n280#" 15.9282
+cap "VDD" "OUT" 16.1379
+cap "A" "B" 4.67278
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.842789
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "sky130_fd_pr__pfet_01v8_6NWN2S_0/D" 17.9716
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/S" "sky130_fd_pr__nfet_01v8_LCDTAN_0/D" 5.8951
+cap "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" "sky130_fd_pr__nfet_01v8_LCDTAN_0/D" 7.32087
+cap "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sky130_fd_pr__nfet_01v8_LCDTAN_0/D" 0.0811654
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/S" "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" 68.4891
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/S" "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 4.59697
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/S" "sky130_fd_pr__pfet_01v8_6NWN2S_0/D" 77.6608
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "sky130_fd_pr__nfet_01v8_LCDTAN_0/D" 0.430194
+cap "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" "sky130_fd_pr__pfet_01v8_6NWN2S_0/D" 9.81741
+cap "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.494238
+cap "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sky130_fd_pr__pfet_01v8_6NWN2S_0/D" 2.06729
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "sky130_fd_pr__pfet_01v8_6NWN2S_0/S" 26.8249
+cap "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" 24.0799
+merge "M1/VSUBS" "sky130_fd_pr__nfet_01v8_F4HKJK_0/VSUBS" -55.5102 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -720 -108 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_01v8_F4HKJK_0/VSUBS" "sky130_fd_pr__nfet_01v8_LCDTAN_0/VSUBS"
+merge "sky130_fd_pr__nfet_01v8_LCDTAN_0/VSUBS" "sky130_fd_pr__nfet_01v8_LCDTAN_0/D"
+merge "sky130_fd_pr__nfet_01v8_LCDTAN_0/D" "sky130_fd_pr__pfet_01v8_6NWN2S_0/VSUBS"
+merge "sky130_fd_pr__pfet_01v8_6NWN2S_0/VSUBS" "GND"
+merge "M1/D" "sky130_fd_pr__nfet_01v8_F4HKJK_0/S" -184.214 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2940 -376 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_01v8_F4HKJK_0/S" "sky130_fd_pr__pfet_01v8_6NWN2S_0/D"
+merge "sky130_fd_pr__pfet_01v8_6NWN2S_0/D" "OUT"
+merge "M1/G" "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" -221.987 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1540 -222 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_01v8_LCDTAN_0/G" "A"
+merge "M1/S" "M1/w_n157_n151#" -204.419 0 0 0 0 -2544 -1188 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1560 -224 0 0 0 0 0 0 0 0 0 0
+merge "M1/w_n157_n151#" "sky130_fd_pr__pfet_01v8_6NWN2S_0/S"
+merge "sky130_fd_pr__pfet_01v8_6NWN2S_0/S" "sky130_fd_pr__pfet_01v8_6NWN2S_0/w_n155_n151#"
+merge "sky130_fd_pr__pfet_01v8_6NWN2S_0/w_n155_n151#" "VDD"
+merge "sky130_fd_pr__nfet_01v8_F4HKJK_0/G" "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" -256.251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10488 -640 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "B"
+merge "sky130_fd_pr__nfet_01v8_F4HKJK_0/D" "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" -124.339 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1920 -248 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "m1_340_n280#"

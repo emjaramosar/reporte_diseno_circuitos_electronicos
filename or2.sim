@@ -1,0 +1,41 @@
+| units: 500000 tech: sky130A format: MIT
+x A M2/S VDD VDD s=11600,516 d=11600,516 l=30 w=200 x=-272 y=554 sky130_fd_pr__pfet_01v8
+x B M6/G M2/S VDD s=11600,516 d=11600,516 l=30 w=200 x=-46 y=554 sky130_fd_pr__pfet_01v8
+x A GND M6/G GND s=11600,516 d=11600,516 l=30 w=200 x=-299 y=-117 sky130_fd_pr__nfet_01v8
+x M6/G Y VDD VDD s=11600,516 d=11600,516 l=30 w=200 x=172 y=548 sky130_fd_pr__pfet_01v8
+x B M6/G GND GND s=11600,516 d=11600,516 l=30 w=200 x=-79 y=-115 sky130_fd_pr__nfet_01v8
+x M6/G GND Y GND s=11600,516 d=11600,516 l=30 w=200 x=153 y=-115 sky130_fd_pr__nfet_01v8
+R B 1184
+= B M2/G
+= B M5/G
+R Y 1282
+= Y M6/S
+= Y M3/D
+R M6/G 3306
+= M6/G M2/D
+= M6/G M4/S
+= M6/G M5/D
+= M6/G M3/G
+= M6/G m1_n242_28#
+R M2/S 2033
+= M2/S M1/D
+= M2/S m1_n246_378#
+R A 1184
+= A M4/G
+= A M1/G
+R VDD 3440
+= VDD M2/w_n109_n198#
+= VDD M3/S
+= VDD M3/w_n109_n198#
+= VDD M1/S
+= VDD M1/w_n109_n198#
+R GND 2637
+= GND M2/VSUBS
+= GND M4/VSUBS
+= GND M4/D
+= GND M5/VSUBS
+= GND M5/S
+= GND M6/VSUBS
+= GND M6/D
+= GND M3/VSUBS
+= GND M1/VSUBS

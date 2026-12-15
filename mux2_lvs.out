@@ -1,0 +1,105 @@
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: inverter_drc                    |Circuit 2: inverter_drc                    
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+sky130_fd_pr__pfet_01v8 (1)                |sky130_fd_pr__pfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: inverter_drc                    |Circuit 2: inverter_drc                    
+-------------------------------------------|-------------------------------------------
+OUT                                        |OUT                                        
+IN                                         |IN                                         
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes inverter_drc and inverter_drc are equivalent.
+Flattening unmatched subcell nand2_cmos in circuit mux2 (0)(3 instances)
+Flattening unmatched subcell mux_nand2 in circuit mux2 (1)(3 instances)
+
+Subcircuit summary:
+Circuit 1: mux2                            |Circuit 2: mux2                            
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (6)                |sky130_fd_pr__pfet_01v8 (6)                
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+inverter_drc (1)                           |inverter_drc (1)                           
+Number of devices: 13                      |Number of devices: 13                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: mux2                            |Circuit 2: mux2                            
+-------------------------------------------|-------------------------------------------
+GND                                        |GND                                        
+VDD                                        |VDD                                        
+S                                          |S                                          
+Y                                          |Y                                          
+D1                                         |D1                                         
+D0                                         |D0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes mux2 and mux2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: mux4                            |Circuit 2: mux4                            
+-------------------------------------------|-------------------------------------------
+mux2 (3)                                   |mux2 (3)                                   
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: mux4                            |Circuit 2: mux4                            
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+S0                                         |S0                                         
+D2                                         |D2                                         
+D0                                         |D0                                         
+D3                                         |D3                                         
+D1                                         |D1                                         
+Y                                          |Y                                          
+S1                                         |S1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes mux4 and mux4 are equivalent.
+
+Final result: Circuits match uniquely.
+.

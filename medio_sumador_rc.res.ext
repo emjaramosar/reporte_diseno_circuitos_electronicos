@@ -1,0 +1,199 @@
+scale 1000 1 500000
+rnode "GND" 0 0 1650 -2000 0
+rnode "GND.n0" 0 0 1665 -910 0
+rnode "GND.n1" 0 0 756 -773 0
+rnode "GND.n2" 0 0 1685 264 0
+rnode "GND.n3" 0 0 839 1330 0
+rnode "GND.t1" 0 0 872 1489 0
+rnode "GND.n4" 0 0 9 288 0
+rnode "GND.t3" 0 0 42 447 0
+rnode "GND.n5" 0 0 1685 264 0
+rnode "GND.t13" 0 0 1718 423 0
+rnode "GND.n6" 0 0 1640 277 0
+rnode "GND.n7" 0 0 825 292 0
+rnode "GND.n8" 0 0 839 1330 0
+rnode "GND.n9" 0 0 1131 1004 0
+rnode "GND.t0" 0 0 935 1489 0
+rnode "GND.t8" 0 0 1257 1493 0
+rnode "GND.n10" 0 0 621 712 0
+rnode "GND.n11" 0 0 802 -1774 0
+rnode "GND.t11" 0 0 898 -1822 0
+rnode "GND.n12" 0 0 860 -1982 0
+rnode "GND.t10" 0 0 916 -1822 0
+rnode "GND.n13" 0 0 214 6 0
+rnode "GND.t2" 0 0 105 447 0
+rnode "GND.t4" 0 0 2103 427 0
+rnode "GND.t5" 0 0 427 451 0
+rnode "GND.t12" 0 0 1781 423 0
+rnode "GND.n14" 0 0 1635 6 0
+rnode "GND.t9" 0 0 1231 -719 0
+rnode "GND.t6" 0 0 909 -723 0
+rnode "GND.n15" 0 0 813 -882 0
+rnode "GND.n16" 0 0 813 -882 0
+rnode "GND.t7" 0 0 846 -723 0
+rnode "GND" 0 -0 1650 -2000 0
+rnode "GND.n17" 0 0 1665 -1980 0
+resist "GND.n8" "GND.t1" 227.604
+resist "GND.n4" "GND.t3" 227.556
+resist "GND.n7" "GND.n4" 3.28147
+resist "GND.n6" "GND.t13" 227.586
+resist "GND.n0" "GND.n5" 4.65725
+resist "GND.n5" "GND.n6" 0.017663
+resist "GND.n6" "GND.n7" 3.39583
+resist "GND.n7" "GND.n8" 4.22391
+resist "GND.n8" "GND.n3" 1179.3
+resist "GND.t4" "GND.t8" 59770
+resist "GND.n10" "GND.n9" 94520.5
+resist "GND.n9" "GND.t8" 716.279
+resist "GND.t0" "GND.n9" 1114.21
+resist "GND.n3" "GND.t0" 545.736
+resist "GND.n10" "GND.n3" 164694
+resist "GND.n12" "GND.t11" 227.04
+resist "GND" "GND.n12" 3.18372
+resist "GND.n11" "GND.t10" 942.857
+resist "GND.t10" "GND.n12" 4322.16
+resist "GND.n11" "GND.n1" 13432.8
+resist "GND.n1" "GND.n13" 2969.37
+resist "GND.t12" "GND.t4" 2006.8
+resist "GND.n2" "GND.t12" 598.3
+resist "GND.n2" "GND.n14" 311.615
+resist "GND.n10" "GND.n14" 6319.55
+resist "GND.t5" "GND.n10" 1209.07
+resist "GND.n13" "GND.t5" 1327.48
+resist "GND.t2" "GND.n13" 679.32
+resist "GND.n4" "GND.t2" 1777.6
+resist "GND.n5" "GND.n2" 1179.3
+resist "GND.n14" "GND.t9" 7903.28
+resist "GND.n11" "GND.t9" 566.583
+resist "GND.t6" "GND.n11" 759.292
+resist "GND.n15" "GND.t6" 623.009
+resist "GND.n15" "GND.n1" 369.911
+resist "GND.n16" "GND.n15" 1179.3
+resist "GND.n16" "GND.t7" 227.604
+resist "GND.n0" "GND.n16" 3.16084
+resist "GND.n17" "GND.n0" 4.45833
+resist "GND" "GND.n17" 0.0833333
+resist "GND" "GND.n17" 0.0625
+rnode "VDD" 0 0.657617 -378 2128 0
+rnode "VDD.t2" 0 195.198 939 1931 0
+rnode "VDD.t12" 0 158.873 1251 1931 0
+rnode "VDD.n0" 0 115.619 930 2128 0
+rnode "VDD.t4" 0 158.873 2097 865 0
+rnode "VDD.t16" 0 195.198 1785 865 0
+rnode "VDD.n1" 0 118.423 1776 1062 0
+rnode "VDD.t5" 0 11.1372 2036 865 0
+rnode "VDD.t17" 0 11.1109 1722 865 0
+rnode "VDD.n2" 0 60.0461 1758 967 0
+rnode "VDD.t13" 0 11.1372 1190 1931 0
+rnode "VDD.t3" 0 11.1109 876 1931 0
+rnode "VDD.n3" 0 58.9895 912 2033 0
+rnode "VDD.n4" 0 43.1342 929 2090 0
+rnode "VDD.t6" 0 195.198 913 -281 0
+rnode "VDD.t10" 0 158.873 1225 -281 0
+rnode "VDD.t11" 0 11.1372 1164 -281 0
+rnode "VDD.t7" 0 11.1109 850 -281 0
+rnode "VDD.n5" 0 58.9895 886 -179 0
+rnode "VDD.n6" 0 101.666 903 -122 0
+rnode "VDD.n7" 0 141.522 -354 -95 0
+rnode "VDD.t14" 0 137.019 914 -1367 0
+rnode "VDD.t15" 0 11.5517 896 -1367 0
+rnode "VDD.n8" 0 186.792 818 -1214 0
+rnode "VDD.n9" 0 81.2224 -370 1112 0
+rnode "VDD.t0" 0 195.198 109 889 0
+rnode "VDD.t8" 0 158.873 421 889 0
+rnode "VDD.n10" 0 79.1606 100 1086 0
+rnode "VDD.t9" 0 11.1372 360 889 0
+rnode "VDD.t1" 0 11.1109 46 889 0
+rnode "VDD.n11" 0 60.0461 82 991 0
+rnode "VDD.n12" 0 65.9013 -371 2126 0
+resist "VDD.t2" "VDD.t12" 1105.97
+resist "VDD.n0" "VDD.t2" 843.981
+resist "VDD.t16" "VDD.t4" 1105.97
+resist "VDD.n1" "VDD.t16" 843.981
+resist "VDD.n2" "VDD.t5" 649.369
+resist "VDD.n2" "VDD.t17" 648.761
+resist "VDD.n1" "VDD.n2" 0.272059
+resist "VDD.n0" "VDD.n1" 7.50663
+resist "VDD.n3" "VDD.t13" 649.369
+resist "VDD.n3" "VDD.t3" 648.761
+resist "VDD.n4" "VDD.n3" 0.209559
+resist "VDD.n4" "VDD.n0" 0.00160256
+resist "VDD.n12" "VDD.n4" 5.32023
+resist "VDD.t6" "VDD.t10" 1105.97
+resist "VDD.n6" "VDD.t6" 843.982
+resist "VDD.n5" "VDD.t11" 649.369
+resist "VDD.n5" "VDD.t7" 648.761
+resist "VDD.n6" "VDD.n5" 0.209559
+resist "VDD.n7" "VDD.n6" 5.14263
+resist "VDD.n8" "VDD.t14" 1036.84
+resist "VDD.n8" "VDD.t15" 646.693
+resist "VDD.n7" "VDD.n8" 8.94922
+resist "VDD.n9" "VDD.n7" 4.58984
+resist "VDD.t0" "VDD.t8" 1105.97
+resist "VDD.n10" "VDD.t0" 843.981
+resist "VDD.n11" "VDD.t9" 649.369
+resist "VDD.n11" "VDD.t1" 648.761
+resist "VDD.n10" "VDD.n11" 0.272059
+resist "VDD.n9" "VDD.n10" 1.70395
+resist "VDD.n12" "VDD.n9" 4.07188
+resist "VDD" "VDD.n12" 0.0291667
+rnode "A" 0 2.06142 98 1696 0
+rnode "A.t3" 0 89.9196 939 1931 0
+rnode "A.t2" 0 86.9952 935 1489 0
+rnode "A.n0" 0 131.998 936 1702 0
+rnode "A.t1" 0 89.9196 109 889 0
+rnode "A.t0" 0 86.9952 105 447 0
+rnode "A.n1" 0 140.797 106 660 0
+rnode "A.n2" 0 215.787 111 1690 0
+resist "A.n0" "A.t3" 206.4
+resist "A.n0" "A.t2" 202.926
+resist "A.n2" "A.n0" 6.91319
+resist "A.n1" "A.t1" 206.4
+resist "A.n1" "A.t0" 202.926
+resist "A.n2" "A.n1" 7.83591
+resist "A" "A.n2" 0.0386905
+rnode "B" 0 160.753 416 140 0
+rnode "B.t2" 0 93.6809 427 451 0
+rnode "B.n0" 0 211.115 428 564 0
+rnode "B.t3" 0 97.0569 421 889 0
+rnode "B.t1" 0 99.7035 913 -281 0
+rnode "B.t0" 0 96.4587 909 -723 0
+rnode "B.n1" 0 165.96 910 -511 0
+resist "B.n0" "B.t2" 206.223
+resist "B.n0" "B.t3" 210.379
+resist "B" "B.n0" 1.31069
+resist "B.n1" "B.t1" 206.39
+resist "B.n1" "B.t0" 202.907
+resist "B" "B.n1" 8.17339
+rnode "S" 0 164.415 2244 632 0
+rnode "S.t1" 0 37.2394 2164 427 0
+rnode "S.t0" 0 38.2197 2158 865 0
+rnode "S.n0" 0 213.756 2261 658 0
+rnode "S.t2" 0 38.4647 1848 865 0
+resist "S.n0" "S.t1" 228.049
+resist "S.n0" "S.t0" 649.161
+resist "S" "S.t2" 650.375
+resist "S" "S.n0" 0.0708333
+rnode "C" 0 147.079 1020 -1704 0
+rnode "C.t1" 0 27.0394 932 -1367 0
+rnode "C.t0" 0 25.698 934 -1822 0
+resist "C" "C.t1" 647.701
+resist "C" "C.t0" 227.071
+device msubckt sky130_fd_pr__pfet_01v8 876 1878 877 1879  "VDD.t2" "A.t3" 252 0 "VDD.t3" 106 6148,328 "nand2_compacto_3.A" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 1190 1878 1191 1879  "VDD.t12" "nand2_compacto_2.B" 244 0 "VDD.t13" 106 6148,328 "nand2_compacto_3.A" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 872 1436 873 1437  "GND.t0" "A.t2" 252 0 "GND.t1" 106 6148,328 "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 1196 1440 1197 1441  "GND.t8" "nand2_compacto_2.B" 244 0 "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "nand2_compacto_3.A" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 46 836 47 837  "VDD.t0" "A.t1" 252 0 "VDD.t1" 106 6148,328 "nand2_compacto_2.B" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 360 836 361 837  "VDD.t8" "B.t3" 244 0 "VDD.t9" 106 6148,328 "nand2_compacto_2.B" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 1722 812 1723 813  "VDD.t16" "nand2_compacto_3.A" 252 0 "VDD.t17" 106 6148,328 "S.t2" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 2036 812 2037 813  "VDD.t4" "nand2_compacto_3.B" 244 0 "VDD.t5" 106 6148,328 "S.t0" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 42 394 43 395  "GND.t2" "A.t0" 252 0 "GND.t3" 106 6148,328 "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 366 398 367 399  "GND.t5" "B.t2" 244 0 "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "nand2_compacto_2.B" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 1718 370 1719 371  "GND.t12" "nand2_compacto_3.A" 252 0 "GND.t13" 106 6148,328 "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 2042 374 2043 375  "GND.t4" "nand2_compacto_3.B" 244 0 "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "S.t1" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 850 -334 851 -333  "VDD.t6" "B.t1" 252 0 "VDD.t7" 106 6148,328 "nand2_compacto_3.B" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 1164 -334 1165 -333  "VDD.t10" "nand2_compacto_2.B" 244 0 "VDD.t11" 106 6148,328 "nand2_compacto_3.B" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 846 -776 847 -775  "GND.t6" "B.t0" 252 0 "GND.t7" 106 6148,328 "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 1170 -772 1171 -771  "GND.t9" "nand2_compacto_2.B" 244 0 "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "nand2_compacto_3.B" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 896 -1422 897 -1421  "VDD.t14" "nand2_compacto_2.B" 72 0 "VDD.t15" 110 6380,336 "C.t1" 110 6380,336
+device msubckt sky130_fd_pr__nfet_01v8 898 -1876 899 -1875  "GND.t10" "nand2_compacto_2.B" 72 0 "GND.t11" 108 6264,332 "C.t0" 108 6264,332

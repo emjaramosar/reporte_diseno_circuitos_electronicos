@@ -1,0 +1,9 @@
+* NGSPICE file created from nand2_cmos.ext - technology: sky130A
+
+.subckt nand2_cmos A B OUT VDD GND
+X0 OUT A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.424 pd=2.13 as=0.5565 ps=3.16 w=0.53 l=0.63
+X1 VDD B OUT VDD sky130_fd_pr__pfet_01v8 ad=0.7102 pd=3.74 as=0.424 ps=2.13 w=0.53 l=0.61
+X2 OUT B a_28_n320# GND sky130_fd_pr__nfet_01v8 ad=0.7208 pd=3.78 as=0.424 ps=2.13 w=0.53 l=0.61
+X3 a_28_n320# A GND GND sky130_fd_pr__nfet_01v8 ad=0.424 pd=2.13 as=0.5618 ps=3.18 w=0.53 l=0.63
+.ends
+

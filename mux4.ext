@@ -1,0 +1,187 @@
+timestamp 1796710113
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use mux2 mux2_2 1 0 10362 0 1 -2154
+use mux2 mux2_0 1 0 0 0 1 720
+use mux2 mux2_1 1 0 -260 0 1 -6414
+port "Y" 6 14594 -1406 14642 -1342 m1
+port "S1" 5 10402 -1730 10452 -1658 m1
+port "D3" 3 1222 -6844 1272 -6772 m1
+port "D2" 2 1270 -4824 1320 -4752 m1
+port "D1" 1 1504 292 1554 364 m1
+port "D0" 0 1530 2294 1580 2366 m1
+port "GND" 8 6012 -7346 6108 -7318 m2
+port "S0" 4 -440 -1392 -390 -1320 m1
+port "VDD" 7 6256 -34 6352 -6 m2
+node "Y" 0 0 14594 -1406 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S1" 0 0 10402 -1730 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D3" 0 0 1222 -6844 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D2" 0 0 1270 -4824 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D1" 0 0 1504 292 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D0" 0 0 1530 2294 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_3980_n5670#" 32 4873.44 3980 -5670 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 394156 17484 118356 5568 0 0 0 0 0 0 0 0
+node "GND" 72 9459.75 6012 -7346 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 39160 1372 968528 46920 0 0 0 0 0 0 0 0
+node "S0" 20 3446.94 -440 -1392 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 386244 15804 0 0 0 0 0 0 0 0 0 0
+node "m1_4232_1474#" 36 4209.29 4232 1474 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 271404 15712 87660 4896 0 0 0 0 0 0 0 0
+node "VDD" 47 5785.43 6256 -34 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 17796 936 570960 28996 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_4232_1474#" "VDD" 95.9333
+cap "GND" "m1_3980_n5670#" 24.651
+cap "S0" "GND" 56.8252
+cap "mux2_1/nand2_cmos_1/a_28_n320#" "mux2_1/GND" 0.926698
+cap "D3" "mux2_1/GND" 3.03455
+cap "mux2_1/nand2_cmos_1/OUT" "mux2_1/GND" 0.870829
+cap "mux2_1/nand2_cmos_0/B" "mux2_1/GND" 7.78547
+cap "mux2_1/nand2_cmos_1/VDD" "mux2_1/GND" 15.8049
+cap "mux2_1/S" "mux2_1/GND" 109.129
+cap "mux2_1/inverter_drc_0/VDD" "mux2_1/GND" 3.21632
+cap "mux2_1/S" "mux2_1/inverter_drc_0/VDD" -0.118859
+cap "mux2_1/GND" "mux2_1/nand2_cmos_1/VDD" 20.6674
+cap "mux2_1/GND" "D3" 7.34878
+cap "mux2_1/GND" "mux2_1/nand2_cmos_1/OUT" 4.28889
+cap "mux2_1/GND" "mux2_1/nand2_cmos_1/a_28_n320#" 2.74957
+cap "mux2_1/GND" "mux2_1/S" 37.9218
+cap "GND" "mux2_1/nand2_cmos_2/GND" 18.1878
+cap "GND" "mux2_1/nand2_cmos_2/B" 2.83799
+cap "GND" "mux2_1/nand2_cmos_2/A" 4.13666
+cap "GND" "mux2_1/nand2_cmos_2/a_28_n320#" 0.673683
+cap "mux2_1/nand2_cmos_2/B" "GND" 2.46935
+cap "mux2_1/Y" "mux2_1/nand2_cmos_2/B" 9.55429
+cap "mux2_1/nand2_cmos_2/VDD" "mux2_1/nand2_cmos_2/B" -17.6642
+cap "mux2_1/Y" "GND" 0.413833
+cap "mux2_1/nand2_cmos_2/GND" "GND" 0.475408
+cap "mux2_1/nand2_cmos_0/a_28_n320#" "mux2_1/GND" 0.244254
+cap "mux2_1/GND" "mux2_1/VDD" 370.975
+cap "mux2_1/nand2_cmos_0/B" "mux2_1/GND" 8.82412
+cap "mux2_1/GND" "mux2_1/S" 9.27614
+cap "mux2_1/VDD" "mux2_1/S" 104.735
+cap "mux2_1/nand2_cmos_0/B" "mux2_1/S" 3.22424
+cap "mux2_1/GND" "D2" 0.96773
+cap "mux2_1/GND" "D2" 0.0648386
+cap "mux2_1/GND" "mux2_1/S" 0.014985
+cap "mux2_1/GND" "mux2_1/VDD" 9.28648
+cap "mux2_1/nand2_cmos_2/A" "mux2_1/nand2_cmos_2/B" 1.77636e-15
+cap "mux2_1/nand2_cmos_2/GND" "GND" 0.0335315
+cap "mux2_1/nand2_cmos_2/B" "mux2_1/nand2_cmos_2/VDD" -0.170342
+cap "mux2_1/Y" "mux2_1/nand2_cmos_2/B" 11.3434
+cap "mux2_1/Y" "mux2_1/nand2_cmos_2/VDD" 41.0901
+cap "mux2_1/Y" "GND" 0.0323942
+cap "mux2_1/nand2_cmos_0/a_28_n320#" "GND" 0.125616
+cap "mux2_1/nand2_cmos_0/OUT" "GND" 0.368196
+cap "mux2_1/S" "mux2_1/VDD" 62.68
+cap "GND" "mux2_1/S" -1.76032
+cap "GND" "mux2_1/VDD" 252.658
+cap "D2" "GND" 1.85368
+cap "GND" "mux2_1/nand2_cmos_0/GND" 0.197624
+cap "GND" "mux2_1/nand2_cmos_2/GND" 0.0111852
+cap "GND" "mux2_1/VDD" 10.3658
+cap "mux2_1/S" "mux2_1/nand2_cmos_2/GND" 0.00817362
+cap "mux2_1/S" "mux2_1/VDD" 0.0220689
+cap "GND" "D2" 0.05927
+cap "mux2_2/GND" "m1_3980_n5670#" -0.684023
+cap "m1_3980_n5670#" "S1" 2.09524
+cap "mux2_2/GND" "S1" 51.1518
+cap "mux2_2/D1" "mux2_2/inverter_drc_0/VDD" 8.21878
+cap "mux2_2/D1" "S1" 54.6778
+cap "mux2_2/GND" "mux2_2/D1" 46.491
+cap "S1" "mux2_2/GND" -0.0882825
+cap "mux2_2/D1" "mux2_2/GND" 184.203
+cap "mux2_2/D1" "mux2_2/inverter_drc_0/VDD" 6.15301
+cap "S1" "mux2_2/D1" 15.038
+cap "mux2_2/D1" "mux2_2/nand2_cmos_1/VDD" 22.7711
+cap "mux2_2/D0" "mux2_2/nand2_cmos_0/B" 0.00644227
+cap "mux2_2/D1" "mux2_2/nand2_cmos_0/B" 3.18884
+cap "mux2_2/D0" "mux2_2/nand2_cmos_1/VDD" 0.0117985
+cap "mux2_2/D1" "mux2_2/D0" 0.0108293
+cap "mux2_2/GND" "mux2_2/nand2_cmos_1/B" 1.13687e-13
+cap "mux2_2/GND" "mux2_2/D1" 1.28741
+cap "mux2_2/GND" "S1" 0.226775
+cap "mux2_2/D0" "mux2_2/nand2_cmos_1/VDD" 74.3787
+cap "mux2_2/D0" "mux2_2/GND" 0.516339
+cap "mux2_2/D0" "S1" 1.19269
+cap "mux2_2/D1" "mux2_2/nand2_cmos_1/VDD" 0.0256926
+cap "mux2_2/D1" "S1" 0.311978
+cap "mux2_2/nand2_cmos_0/B" "mux2_2/D0" 6.19134
+cap "mux2_2/nand2_cmos_1/OUT" "mux2_2/D0" 0.0311614
+cap "mux2_2/D1" "mux2_2/nand2_cmos_0/B" 0.23587
+cap "mux2_2/D1" "mux2_2/D0" 1.15162
+cap "mux2_2/GND" "mux2_2/D0" 116.414
+cap "mux2_2/VDD" "mux2_2/D0" 60.8497
+cap "mux2_2/VDD" "mux2_2/D1" 0.0321543
+cap "mux2_2/VDD" "mux2_2/GND" -1.15618
+cap "S1" "mux2_2/D0" 0.990662
+cap "S1" "mux2_2/D1" 0.0178644
+cap "mux2_0/GND" "S0" 92.5969
+cap "mux2_0/GND" "mux2_0/inverter_drc_0/VDD" 5.8263
+cap "mux2_0/nand2_cmos_1/OUT" "VDD" 0.0256261
+cap "VDD" "mux2_0/GND" 6.81131
+cap "mux2_0/nand2_cmos_1/VDD" "VDD" 0.0158582
+cap "mux2_0/nand2_cmos_1/OUT" "mux2_0/GND" -0.0303261
+cap "S0" "mux2_0/GND" -0.105939
+cap "mux2_0/nand2_cmos_2/B" "mux2_0/nand2_cmos_2/GND" -0.0703029
+cap "mux2_0/nand2_cmos_1/B" "VDD" 0.0835491
+cap "VDD" "mux2_0/nand2_cmos_2/GND" 2.45098
+cap "mux2_0/Y" "VDD" 0.874102
+cap "mux2_0/m1_32_n714#" "VDD" 0.211242
+cap "mux2_0/nand2_cmos_1/VDD" "VDD" 1.90414
+cap "VDD" "mux2_0/nand2_cmos_2/a_28_n320#" 0.469582
+cap "mux2_0/nand2_cmos_2/B" "VDD" 62.7653
+cap "mux2_0/nand2_cmos_2/VDD" "VDD" 0.566472
+cap "mux2_0/nand2_cmos_2/GND" "VDD" 89.8741
+cap "VDD" "mux2_0/nand2_cmos_1/VDD" 0.00716648
+cap "mux2_2/nand2_cmos_0/OUT" "mux2_2/nand2_cmos_1/VDD" 0.0720196
+cap "mux2_2/D0" "mux2_2/nand2_cmos_1/VDD" 28.9942
+cap "mux2_2/VDD" "mux2_2/nand2_cmos_0/OUT" 0.00818552
+cap "mux2_2/D0" "mux2_2/nand2_cmos_0/OUT" -3.55271e-15
+cap "mux2_2/D0" "mux2_2/VDD" 0.293857
+cap "mux2_0/S" "mux2_0/inverter_drc_0/OUT" 0.00107906
+cap "mux2_0/S" "mux2_0/GND" 0.41697
+cap "mux2_0/VDD" "mux2_0/GND" 0.0254573
+cap "mux2_0/GND" "mux2_0/Y" -0.210999
+cap "mux2_0/nand2_cmos_2/a_28_n320#" "mux2_0/GND" -0.223158
+cap "mux2_0/VDD" "mux2_0/GND" 7.76429
+cap "mux2_0/nand2_cmos_2/A" "mux2_0/VDD" 7.40103
+cap "mux2_0/nand2_cmos_2/GND" "mux2_0/nand2_cmos_2/A" -7.84228
+cap "mux2_0/nand2_cmos_2/A" "mux2_0/nand2_cmos_2/B" -5.40171
+cap "mux2_0/nand2_cmos_2/GND" "mux2_0/VDD" 1.36456
+cap "mux2_0/nand2_cmos_2/VDD" "mux2_0/nand2_cmos_1/VDD" 1.86866
+cap "mux2_0/m1_610_400#" "mux2_0/nand2_cmos_2/VDD" 0.34175
+cap "mux2_0/nand2_cmos_2/A" "mux2_0/nand2_cmos_2/VDD" 33.7458
+cap "mux2_0/Y" "mux2_0/nand2_cmos_2/VDD" 181.636
+cap "mux2_0/nand2_cmos_2/VDD" "mux2_0/nand2_cmos_2/a_28_n320#" 9.81416
+cap "mux2_0/nand2_cmos_2/GND" "mux2_0/nand2_cmos_2/VDD" 90.4862
+cap "mux2_0/nand2_cmos_2/VDD" "mux2_0/nand2_cmos_2/B" 8.45663
+cap "mux2_0/Y" "mux2_0/nand2_cmos_2/B" 19.8224
+cap "mux2_0/nand2_cmos_2/A" "mux2_0/VDD" 0.00147988
+cap "mux2_0/nand2_cmos_2/VDD" "mux2_0/nand2_cmos_2/A" 0.886464
+cap "mux2_0/nand2_cmos_2/VDD" "mux2_0/nand2_cmos_0/VDD" 6.81712
+cap "mux2_0/nand2_cmos_2/VDD" "mux2_0/nand2_cmos_0/VDD" 0.450456
+merge "mux2_2/D1" "mux2_1/Y" -1814.89 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -158972 -7190 -7272 -244 0 0 0 0 0 0 0 0
+merge "mux2_1/Y" "m1_3980_n5670#"
+merge "mux2_0/VSUBS" "mux2_2/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "mux2_2/VSUBS" "mux2_1/VSUBS"
+merge "mux2_1/VSUBS" "VSUBS"
+merge "mux2_0/S" "mux2_1/S" -639.331 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6664 -488 0 0 0 0 0 0 0 0 0 0
+merge "mux2_1/S" "S0"
+merge "mux2_2/S" "S1" -17.1293 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "mux2_0/GND" "mux2_2/GND" -3993.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16620 -1012 -317920 -15936 0 0 0 0 0 0 0 0
+merge "mux2_2/GND" "mux2_1/GND"
+merge "mux2_1/GND" "GND"
+merge "mux2_2/Y" "Y" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "mux2_2/nand2_cmos_0/VDD" "mux2_0/nand2_cmos_2/VDD" -3029.29 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10368 -740 -199920 -10640 0 0 0 0 0 0 0 0
+merge "mux2_0/nand2_cmos_2/VDD" "mux2_0/VDD"
+merge "mux2_0/VDD" "mux2_2/VDD"
+merge "mux2_2/VDD" "mux2_2/nand2_cmos_1/VDD"
+merge "mux2_2/nand2_cmos_1/VDD" "mux2_2/inverter_drc_0/VDD"
+merge "mux2_2/inverter_drc_0/VDD" "mux2_1/nand2_cmos_2/VDD"
+merge "mux2_1/nand2_cmos_2/VDD" "mux2_1/VDD"
+merge "mux2_1/VDD" "VDD"
+merge "mux2_0/Y" "mux2_2/D0" -1284.76 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72348 -4550 0 0 0 0 0 0 0 0 0 0
+merge "mux2_2/D0" "m1_4232_1474#"
+merge "mux2_0/D0" "D0" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "mux2_0/D1" "D1" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "mux2_1/D1" "D3" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "mux2_1/D0" "D2" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

@@ -1,0 +1,20 @@
+* NGSPICE file created from nand3.ext - technology: sky130A
+
+.subckt sky130_fd_pr__pfet_01v8_EY2WBR D S G w_n109_n266#
+X0 S G D w_n109_n266# sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_A5J7V8 D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt nand3 A B C Y VDD GND
+Xsky130_fd_pr__pfet_01v8_EY2WBR_0 VDD Y A VDD sky130_fd_pr__pfet_01v8_EY2WBR
+Xsky130_fd_pr__pfet_01v8_EY2WBR_1 VDD Y B VDD sky130_fd_pr__pfet_01v8_EY2WBR
+Xsky130_fd_pr__pfet_01v8_EY2WBR_2 VDD Y C VDD sky130_fd_pr__pfet_01v8_EY2WBR
+Xsky130_fd_pr__nfet_01v8_A5J7V8_0 Y sky130_fd_pr__nfet_01v8_A5J7V8_1/D A GND sky130_fd_pr__nfet_01v8_A5J7V8
+Xsky130_fd_pr__nfet_01v8_A5J7V8_1 sky130_fd_pr__nfet_01v8_A5J7V8_1/D sky130_fd_pr__nfet_01v8_A5J7V8_2/D
++ B GND sky130_fd_pr__nfet_01v8_A5J7V8
+Xsky130_fd_pr__nfet_01v8_A5J7V8_2 sky130_fd_pr__nfet_01v8_A5J7V8_2/D GND C GND sky130_fd_pr__nfet_01v8_A5J7V8
+.ends
+

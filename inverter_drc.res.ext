@@ -1,0 +1,25 @@
+scale 1000 1 500000
+rnode "GND" 0 0 -196 -364 0
+rnode "GND.t1" 0 0 -40 -266 0
+rnode "GND.t0" 0 0 -22 -266 0
+resist "GND" "GND.t1" 345.453
+resist "GND" "GND.t0" 2628.26
+rnode "VDD" 0 81.0462 -202 278 0
+rnode "VDD.t0" 0 177.753 -22 95 0
+rnode "VDD.t1" 0 7.83383 -40 95 0
+resist "VDD" "VDD.t0" 605.289
+resist "VDD" "VDD.t1" 854.799
+rnode "IN" 0 103.974 -426 -112 0
+rnode "IN.t0" 0 19.4909 -22 -266 0
+rnode "IN.t1" 0 22.3927 -22 95 0
+rnode "IN.n0" 0 72.4847 -22 -76 0
+resist "IN.n0" "IN.t0" 171.378
+resist "IN.n0" "IN.t1" 228.95
+resist "IN" "IN.n0" 458.271
+rnode "OUT" 0 75.3942 100 -110 0
+rnode "OUT.t0" 0 18.3021 -4 95 0
+rnode "OUT.t1" 0 16.0906 -4 -266 0
+resist "OUT" "OUT.t0" 827.814
+resist "OUT" "OUT.t1" 327.002
+device msubckt sky130_fd_pr__pfet_01v8 -40 40 -39 41  "VDD.t0" "IN.t1" 72 0 "VDD.t1" 110 22000,620 "OUT.t0" 110 21560,612
+device msubckt sky130_fd_pr__nfet_01v8 -40 -320 -39 -319  "GND.t0" "IN.t0" 72 0 "GND.t1" 108 21600,616 "OUT.t1" 108 21168,608

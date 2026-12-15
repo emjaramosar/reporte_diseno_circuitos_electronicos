@@ -1,0 +1,12 @@
+| units: 500000 tech: sky130A format: MIT
+x A VDD OUT VDD s=22260,632 d=16960,426 l=126 w=106 x=-97 y=72 sky130_fd_pr__pfet_01v8
+x B OUT VDD VDD s=16960,426 d=28408,748 l=122 w=106 x=348 y=72 sky130_fd_pr__pfet_01v8
+x B a_28_n320# OUT GND s=16960,426 d=28832,756 l=122 w=106 x=348 y=-319 sky130_fd_pr__nfet_01v8
+x A GND a_28_n320# GND s=22472,636 d=16960,426 l=126 w=106 x=-97 y=-319 sky130_fd_pr__nfet_01v8
+R OUT 979
+R B 334
+R A 321
+C VDD0 3.6
+R VDD 3620
+R GND 516
+R a_28_n320# 362

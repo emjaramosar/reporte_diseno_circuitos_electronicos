@@ -1,0 +1,99 @@
+magic
+tech sky130A
+timestamp 1797241938
+<< metal1 >>
+rect -430 2855 1140 2871
+rect -430 615 -415 2855
+rect -378 2780 -364 2855
+rect 1126 2785 1140 2855
+rect 927 2028 932 2054
+rect 960 2028 965 2054
+rect 314 851 319 881
+rect 349 851 354 881
+rect 1817 855 1822 885
+rect 1849 855 1854 885
+rect 650 714 1741 730
+rect 64 615 69 624
+rect -430 600 69 615
+rect 64 586 69 600
+rect 109 615 114 624
+rect 109 600 1735 615
+rect 109 586 114 600
+rect 202 495 207 525
+rect 237 495 242 525
+rect 1720 466 1735 600
+rect 69 376 74 419
+rect 103 376 108 419
+rect 1699 251 1704 286
+rect 1735 251 1740 286
+rect 2143 80 2159 726
+rect 1740 65 2159 80
+rect 2143 -390 2159 65
+rect 460 -405 2159 -390
+<< via1 >>
+rect 932 2028 960 2054
+rect 319 851 349 881
+rect 1822 855 1849 885
+rect 69 586 109 624
+rect 207 495 237 525
+rect 74 376 103 419
+rect 1704 251 1735 286
+<< metal2 >>
+rect 940 2565 1384 2588
+rect 940 2059 960 2565
+rect 932 2054 960 2059
+rect 932 2023 960 2028
+rect 319 881 349 886
+rect 1822 885 1849 890
+rect 319 846 349 851
+rect 575 860 1822 881
+rect 69 624 109 629
+rect 69 581 109 586
+rect 74 424 93 581
+rect 207 525 237 530
+rect 324 520 346 846
+rect 237 500 346 520
+rect 207 490 237 495
+rect 74 419 103 424
+rect 74 371 103 376
+rect 575 167 596 860
+rect 1822 850 1849 855
+rect 1704 286 1735 291
+rect 395 150 596 167
+rect 1205 255 1704 274
+rect 1205 -245 1225 255
+rect 1704 246 1735 251
+rect 587 -264 1227 -245
+rect 1205 -265 1225 -264
+use inverter_compacto  inverter_compacto_0
+timestamp 1796883823
+transform 1 0 1769 0 1 339
+box -85 -282 63 175
+use medio_sumador  medio_sumador_0
+timestamp 1796968910
+transform 1 0 -185 0 1 1719
+box -193 -1013 1138 1109
+use medio_sumador  medio_sumador_1
+timestamp 1796968910
+transform 1 0 1319 0 1 1721
+box -193 -1013 1138 1109
+use nor2_seguro  nor2_seguro_0
+timestamp 1797063640
+transform 1 0 -578 0 1 540
+box 549 -948 1216 7
+<< labels >>
+flabel metal2 s -71 2572 -35 2580 0 FreeSans 800 0 0 0 A
+port 0 nsew signal input
+flabel metal2 s 21 1720 31 1730 0 FreeSans 800 0 0 0 B
+port 1 nsew signal input
+flabel metal1 s 2444 2011 2454 2021 0 FreeSans 800 0 0 0 S
+port 2 nsew signal output
+flabel metal2 s 1527 1722 1537 1732 0 FreeSans 800 0 0 0 Cin
+port 3 nsew signal input
+flabel metal1 s 1820 225 1830 235 0 FreeSans 800 0 0 0 Cout
+port 4 nsew signal output
+flabel metal1 s 2129 -405 2149 -394 0 FreeSans 800 0 0 0 GND
+port 5 nsew ground bidirectional
+flabel metal1 s 70 2859 90 2870 0 FreeSans 800 0 0 0 VDD
+port 6 nsew power bidirectional
+<< end >>

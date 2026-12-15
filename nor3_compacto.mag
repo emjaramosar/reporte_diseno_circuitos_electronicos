@@ -1,0 +1,121 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796883823
+<< nwell >>
+rect -60 506 160 642
+rect -60 460 640 506
+rect -20 6 640 460
+<< psubdiff >>
+rect -4 -700 20 -660
+rect 70 -700 94 -660
+<< nsubdiff >>
+rect 10 566 110 596
+rect 10 526 40 566
+rect 80 526 110 566
+rect 10 496 110 526
+<< psubdiffcont >>
+rect 20 -700 70 -660
+<< nsubdiffcont >>
+rect 40 526 80 566
+<< locali >>
+rect 24 566 96 582
+rect 24 526 40 566
+rect 80 526 96 566
+rect 24 510 96 526
+rect 4 -700 20 -660
+rect 70 -700 86 -660
+<< viali >>
+rect 40 526 80 566
+rect 20 -700 70 -660
+<< metal1 >>
+rect 24 566 96 582
+rect 24 526 40 566
+rect 80 526 96 566
+rect 24 510 96 526
+rect 28 410 60 510
+rect 122 130 270 160
+rect 340 130 492 160
+rect 570 130 658 160
+rect 56 12 122 66
+rect 262 12 272 72
+rect 338 12 348 72
+rect 486 12 496 72
+rect 562 12 572 72
+rect 72 -118 102 12
+rect 626 -40 658 130
+rect 180 -68 658 -40
+rect 52 -172 118 -118
+rect 180 -220 210 -68
+rect 262 -170 272 -110
+rect 338 -170 348 -110
+rect 400 -218 430 -68
+rect 486 -168 496 -108
+rect 562 -168 572 -108
+rect 626 -218 658 -68
+rect 120 -250 210 -220
+rect 348 -250 430 -218
+rect 570 -250 658 -218
+rect 20 -570 50 -520
+rect 240 -570 270 -520
+rect 470 -570 500 -520
+rect 20 -600 500 -570
+rect 30 -646 60 -600
+rect 8 -660 84 -646
+rect 8 -700 20 -660
+rect 70 -700 84 -660
+rect 8 -712 84 -700
+<< via1 >>
+rect 272 12 338 72
+rect 496 12 562 72
+rect 272 -170 338 -110
+rect 496 -168 562 -108
+<< metal2 >>
+rect 272 72 338 82
+rect 272 2 338 12
+rect 496 72 562 82
+rect 496 2 562 12
+rect 290 -100 320 2
+rect 514 -98 544 2
+rect 272 -110 338 -100
+rect 272 -180 338 -170
+rect 496 -108 562 -98
+rect 496 -178 562 -168
+use sky130_fd_pr__pfet_01v8_UV3ZF5  M1
+timestamp 1796883823
+transform -1 0 89 0 -1 238
+box -109 -266 109 232
+use sky130_fd_pr__nfet_01v8_FHB7NU  sky130_fd_pr__nfet_01v8_FHB7NU_0
+timestamp 1796883823
+transform 1 0 85 0 1 -339
+box -73 -225 73 225
+use sky130_fd_pr__nfet_01v8_FHB7NU  sky130_fd_pr__nfet_01v8_FHB7NU_1
+timestamp 1796883823
+transform 1 0 305 0 1 -335
+box -73 -225 73 225
+use sky130_fd_pr__nfet_01v8_FHB7NU  sky130_fd_pr__nfet_01v8_FHB7NU_2
+timestamp 1796883823
+transform 1 0 529 0 1 -335
+box -73 -225 73 225
+use sky130_fd_pr__pfet_01v8_UV3ZF5  sky130_fd_pr__pfet_01v8_UV3ZF5_0
+timestamp 1796883823
+transform -1 0 305 0 -1 240
+box -109 -266 109 232
+use sky130_fd_pr__pfet_01v8_UV3ZF5  sky130_fd_pr__pfet_01v8_UV3ZF5_1
+timestamp 1796883823
+transform -1 0 529 0 -1 242
+box -109 -266 109 232
+<< labels >>
+flabel metal1 74 -62 96 -46 0 FreeSans 320 0 0 0 A
+port 0 nsew signal input
+flabel metal2 292 -62 314 -46 0 FreeSans 320 0 0 0 B
+port 1 nsew signal input
+flabel metal2 518 -64 540 -48 0 FreeSans 320 0 0 0 C
+port 2 nsew signal input
+flabel metal1 s 632 -64 654 -48 0 FreeSans 320 0 0 0 Y
+port 3 nsew signal output
+flabel metal1 s 52 538 74 554 0 FreeSans 320 0 0 0 VDD
+port 4 nsew power bidirectional
+flabel metal1 s 34 -686 56 -670 0 FreeSans 320 0 0 0 GND
+port 5 nsew ground bidirectional
+<< end >>

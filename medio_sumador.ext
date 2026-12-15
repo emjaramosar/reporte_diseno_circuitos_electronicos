@@ -1,0 +1,209 @@
+timestamp 1796968910
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use nand2_compacto nand2_compacto_3 1 0 1526 0 1 712
+use nand2_compacto nand2_compacto_2 1 0 654 0 1 -434
+use nand2_compacto nand2_compacto_1 1 0 680 0 1 1778
+use nand2_compacto nand2_compacto_0 1 0 -150 0 1 736
+use inverter_compacto inverter_compacto_0 1 0 920 0 1 -1462
+port "C" 3 1020 -1704 1040 -1680 m1
+port "S" 2 2244 632 2272 658 m1
+port "B" 1 416 140 444 166 m2
+port "GND" 5 1650 -2000 1670 -1976 m1
+port "A" 0 98 1696 148 1724 m2
+port "VDD" 4 -378 2128 -358 2152 m1
+node "C" 0 0 1020 -1704 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S" 0 0 2244 632 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1350_n542#" 7 684.174 1350 -542 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6336 320 66076 3940 0 0 0 0 0 0 0 0
+node "B" 6 564.217 416 140 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5800 316 65184 3472 0 0 0 0 0 0 0 0
+node "GND" 28 2480.26 1650 -2000 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 203320 13500 0 0 0 0 0 0 0 0 0 0
+node "m1_548_636#" 15 1374.12 548 636 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8472 528 183288 9072 0 0 0 0 0 0 0 0
+node "m1_1374_1678#" 5 569.526 1374 1678 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9288 560 66624 3216 0 0 0 0 0 0 0 0
+node "A" 7 753.699 98 1696 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9152 560 81668 4096 0 0 0 0 0 0 0 0
+node "VDD" 38 3660.32 -378 2128 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 297496 19168 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_548_636#" "B" 51.0588
+cap "m1_1374_1678#" "A" 3.96626
+cap "A" "GND" 9.05597
+cap "m1_1374_1678#" "GND" 2.97503
+cap "m1_548_636#" "VDD" 10.3759
+cap "VDD" "B" 48.037
+cap "m1_1374_1678#" "m1_1350_n542#" 4.85716
+cap "m1_1350_n542#" "GND" 59.0408
+cap "m1_548_636#" "A" 41.1834
+cap "m1_1374_1678#" "m1_548_636#" 56.5631
+cap "m1_548_636#" "GND" 160.089
+cap "A" "B" 0.997635
+cap "B" "GND" 48.4609
+cap "m1_548_636#" "m1_1350_n542#" 46.3057
+cap "B" "m1_1350_n542#" 2.96165
+cap "VDD" "A" 41.0225
+cap "m1_1374_1678#" "VDD" 119.98
+cap "VDD" "GND" 90.9739
+cap "nand2_compacto_2/VDD" "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 1.27398
+cap "nand2_compacto_3/B" "nand2_compacto_3/GND" 0.0195424
+cap "nand2_compacto_2/A" "nand2_compacto_2/VDD" 7.08391
+cap "nand2_compacto_2/B" "nand2_compacto_3/GND" 11.2121
+cap "nand2_compacto_3/B" "nand2_compacto_2/B" 0.0557552
+cap "C" "nand2_compacto_3/GND" 16.4693
+cap "nand2_compacto_3/B" "C" 0.00740332
+cap "C" "nand2_compacto_2/B" 8.92166
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/GND" 6.01278
+cap "nand2_compacto_2/VDD" "nand2_compacto_3/GND" 22.8427
+cap "nand2_compacto_2/A" "nand2_compacto_3/GND" 15.8297
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 0.161632
+cap "nand2_compacto_2/VDD" "nand2_compacto_2/B" 13.0437
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "C" 0.148545
+cap "nand2_compacto_2/VDD" "C" 0.0250543
+cap "nand2_compacto_2/A" "nand2_compacto_2/B" 3.84548
+cap "nand2_compacto_2/A" "C" 0.974647
+cap "nand2_compacto_2/B" "C" 38.8488
+cap "C" "nand2_compacto_3/GND" 20.6938
+cap "nand2_compacto_2/B" "nand2_compacto_2/A" 4.15361
+cap "nand2_compacto_2/A" "nand2_compacto_3/GND" 0.182613
+cap "nand2_compacto_2/B" "nand2_compacto_2/VDD" 13.9606
+cap "nand2_compacto_3/GND" "nand2_compacto_2/VDD" 4.99729
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "C" 0.0147717
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/VDD" 0.202536
+cap "nand2_compacto_2/B" "nand2_compacto_3/B" 16.2755
+cap "nand2_compacto_3/B" "nand2_compacto_3/GND" 22.2006
+cap "nand2_compacto_2/B" "nand2_compacto_3/GND" 20.2002
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 18.3183
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/GND" 18.9474
+cap "nand2_compacto_3/GND" "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.109427
+cap "nand2_compacto_3/VDD" "nand2_compacto_1/A" 11.3465
+cap "nand2_compacto_2/B" "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0710041
+cap "nand2_compacto_3/GND" "nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0410941
+cap "nand2_compacto_3/GND" "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 24.9183
+cap "nand2_compacto_3/GND" "nand2_compacto_3/B" 0.0422414
+cap "nand2_compacto_2/B" "nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0171141
+cap "nand2_compacto_2/B" "nand2_compacto_3/GND" 37.9975
+cap "nand2_compacto_3/VDD" "nand2_compacto_2/A" 25.5302
+cap "nand2_compacto_2/B" "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0563634
+cap "nand2_compacto_3/GND" "nand2_compacto_3/A" 2.54631
+cap "nand2_compacto_2/B" "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00261487
+cap "nand2_compacto_2/B" "nand2_compacto_3/B" 0.157735
+cap "nand2_compacto_2/A" "S" 0.00123934
+cap "nand2_compacto_3/GND" "nand2_compacto_1/A" 13.2935
+cap "nand2_compacto_2/B" "nand2_compacto_3/A" 0.0675001
+cap "nand2_compacto_1/A" "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0050856
+cap "nand2_compacto_2/B" "nand2_compacto_1/A" 0.500566
+cap "C" "nand2_compacto_2/A" 0.11278
+cap "nand2_compacto_2/A" "nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0104279
+cap "nand2_compacto_1/A" "nand2_compacto_3/A" 0.0316436
+cap "nand2_compacto_3/GND" "nand2_compacto_2/A" 22.5145
+cap "nand2_compacto_2/A" "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 17.3495
+cap "nand2_compacto_2/A" "nand2_compacto_3/B" 2.8879
+cap "nand2_compacto_2/B" "nand2_compacto_2/A" 29.8765
+cap "nand2_compacto_3/GND" "nand2_compacto_3/VDD" 16.6081
+cap "nand2_compacto_3/A" "nand2_compacto_2/A" 0.440985
+cap "nand2_compacto_3/VDD" "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.222111
+cap "nand2_compacto_3/GND" "S" 0.242073
+cap "nand2_compacto_2/B" "nand2_compacto_3/VDD" 5.54841
+cap "nand2_compacto_3/VDD" "nand2_compacto_3/B" 0.34307
+cap "nand2_compacto_1/A" "nand2_compacto_2/A" 13.5018
+cap "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/GND" 0.0171602
+cap "nand2_compacto_2/A" "nand2_compacto_2/B" 5.56928
+cap "nand2_compacto_3/A" "nand2_compacto_3/GND" 3.0459
+cap "nand2_compacto_1/A" "nand2_compacto_3/GND" 0.0153113
+cap "nand2_compacto_3/B" "nand2_compacto_3/A" 14.323
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 0.408278
+cap "S" "nand2_compacto_3/GND" 0.240846
+cap "nand2_compacto_3/VDD" "nand2_compacto_3/GND" 16.3337
+cap "nand2_compacto_3/B" "S" 14.6208
+cap "nand2_compacto_3/B" "nand2_compacto_3/VDD" 3.03727
+cap "nand2_compacto_3/A" "nand2_compacto_2/B" 4.54107
+cap "nand2_compacto_1/A" "nand2_compacto_2/B" -0.802951
+cap "nand2_compacto_3/B" "nand2_compacto_3/GND" 27.2598
+cap "nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 0.121627
+cap "S" "nand2_compacto_2/B" 0.0156595
+cap "nand2_compacto_3/VDD" "nand2_compacto_2/B" 35.5912
+cap "nand2_compacto_2/A" "nand2_compacto_3/A" 0.520127
+cap "nand2_compacto_3/GND" "nand2_compacto_2/B" 10.5036
+cap "nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/GND" 0.0375085
+cap "nand2_compacto_3/B" "nand2_compacto_2/B" 24.4039
+cap "nand2_compacto_3/B" "nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 16.15
+cap "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/A" 0.0163566
+cap "nand2_compacto_1/A" "nand2_compacto_3/A" 0.0498952
+cap "nand2_compacto_2/A" "nand2_compacto_3/GND" -0.0765787
+cap "nand2_compacto_3/B" "nand2_compacto_2/A" -0.55313
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/GND" 1.61748
+cap "nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 0.698928
+cap "S" "nand2_compacto_3/A" 5.59339
+cap "nand2_compacto_3/VDD" "nand2_compacto_3/A" 3.29787
+cap "nand2_compacto_3/B" "C" 0.0102959
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 0.0131031
+cap "nand2_compacto_2/A" "nand2_compacto_1/A" 10.1759
+cap "nand2_compacto_2/A" "nand2_compacto_3/GND" 0.892905
+cap "nand2_compacto_1/A" "nand2_compacto_3/VDD" 98.4741
+cap "nand2_compacto_3/GND" "nand2_compacto_3/VDD" 13.1161
+cap "nand2_compacto_2/A" "nand2_compacto_2/B" 0.617779
+cap "nand2_compacto_2/B" "nand2_compacto_3/VDD" 3.81802
+cap "nand2_compacto_3/A" "nand2_compacto_1/A" 1.2487
+cap "nand2_compacto_3/A" "nand2_compacto_3/GND" 0.0545952
+cap "nand2_compacto_1/A" "nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.2113
+cap "nand2_compacto_3/A" "nand2_compacto_2/B" 0.0421027
+cap "nand2_compacto_3/GND" "nand2_compacto_1/A" 5.46562
+cap "nand2_compacto_1/A" "nand2_compacto_2/B" 19.9187
+cap "nand2_compacto_3/GND" "nand2_compacto_2/B" 14.4016
+cap "nand2_compacto_2/A" "S" 0.0134778
+cap "nand2_compacto_2/A" "nand2_compacto_3/B" 0.0078603
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/VDD" 0.0345761
+cap "nand2_compacto_3/GND" "S" 0.373309
+cap "nand2_compacto_2/A" "nand2_compacto_3/VDD" 2.15862
+cap "nand2_compacto_2/B" "nand2_compacto_3/B" 0.0146346
+cap "nand2_compacto_3/A" "nand2_compacto_2/A" 0.165832
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_1/A" 0.35202
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_3/GND" 0.0929925
+cap "nand2_compacto_3/A" "nand2_compacto_3/VDD" 0.306723
+cap "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nand2_compacto_2/B" 21.2373
+cap "S" "nand2_compacto_3/B" 0.00155142
+cap "nand2_compacto_2/A" "nand2_compacto_3/VDD" 0.0324275
+cap "S" "nand2_compacto_3/A" 15.2234
+cap "nand2_compacto_3/A" "nand2_compacto_3/GND" 0.709258
+cap "nand2_compacto_3/A" "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00142308
+cap "nand2_compacto_3/A" "nand2_compacto_2/B" 20.5542
+cap "nand2_compacto_1/A" "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00405924
+cap "nand2_compacto_1/A" "nand2_compacto_2/B" 4.91811
+cap "nand2_compacto_3/A" "nand2_compacto_3/B" 4.70361
+cap "nand2_compacto_2/A" "nand2_compacto_2/B" 1.83614
+cap "nand2_compacto_3/GND" "nand2_compacto_3/VDD" 4.22304
+cap "nand2_compacto_3/A" "nand2_compacto_1/A" -1.34715
+cap "nand2_compacto_3/VDD" "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.167388
+cap "nand2_compacto_3/VDD" "nand2_compacto_2/B" 26.9873
+cap "S" "nand2_compacto_3/GND" 0.371226
+cap "nand2_compacto_3/B" "nand2_compacto_3/VDD" -0.136908
+cap "S" "nand2_compacto_2/B" 0.0379084
+cap "nand2_compacto_3/A" "nand2_compacto_2/A" 0.130475
+cap "nand2_compacto_3/A" "nand2_compacto_3/VDD" 119.687
+cap "nand2_compacto_3/VDD" "nand2_compacto_1/A" 0.130885
+cap "nand2_compacto_3/GND" "nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 1.59107
+cap "nand2_compacto_3/GND" "nand2_compacto_2/B" 2.92481
+merge "nand2_compacto_0/B" "nand2_compacto_2/A" -278.083 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1624 -172 -3608 -276 0 0 0 0 0 0 0 0
+merge "nand2_compacto_2/A" "B"
+merge "nand2_compacto_1/GND" "inverter_compacto_0/GND" -752.029 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10520 -996 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_0/GND" "nand2_compacto_0/GND"
+merge "nand2_compacto_0/GND" "nand2_compacto_2/GND"
+merge "nand2_compacto_2/GND" "nand2_compacto_3/GND"
+merge "nand2_compacto_3/GND" "VSUBS"
+merge "VSUBS" "GND"
+merge "nand2_compacto_0/VDD" "nand2_compacto_1/VDD" -732.911 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8484 -856 0 0 0 0 0 0 0 0 0 0
+merge "nand2_compacto_1/VDD" "nand2_compacto_3/VDD"
+merge "nand2_compacto_3/VDD" "inverter_compacto_0/VDD"
+merge "inverter_compacto_0/VDD" "nand2_compacto_2/VDD"
+merge "nand2_compacto_2/VDD" "VDD"
+merge "nand2_compacto_1/B" "inverter_compacto_0/IN" -619.937 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3720 -368 -14036 -1048 0 0 0 0 0 0 0 0
+merge "inverter_compacto_0/IN" "nand2_compacto_0/OUT"
+merge "nand2_compacto_0/OUT" "nand2_compacto_2/B"
+merge "nand2_compacto_2/B" "m1_548_636#"
+merge "nand2_compacto_2/OUT" "nand2_compacto_3/B" -239.674 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2880 -252 -3736 -316 0 0 0 0 0 0 0 0
+merge "nand2_compacto_3/B" "m1_1350_n542#"
+merge "nand2_compacto_3/OUT" "S" -3.16166 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nand2_compacto_1/OUT" "nand2_compacto_3/A" -263.471 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3912 -384 0 0 0 0 0 0 0 0 0 0
+merge "nand2_compacto_3/A" "m1_1374_1678#"
+merge "nand2_compacto_1/A" "nand2_compacto_0/A" -230.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2912 -320 0 0 0 0 0 0 0 0 0 0
+merge "nand2_compacto_0/A" "A"
+merge "inverter_compacto_0/OUT" "C" -69.385 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

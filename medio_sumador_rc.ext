@@ -1,0 +1,158 @@
+timestamp 1796975992
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+parameters sky130_fd_pr__nfet_01v8 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__pfet_01v8 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "C" 3 1020 -1704 1040 -1680 m1
+port "S" 2 2244 632 2272 658 m1
+port "B" 1 416 140 444 166 m2
+port "A" 0 98 1696 148 1724 m2
+port "VDD" 4 -378 2128 -358 2152 m1
+port "GND" 5 1650 -2000 1670 -1976 m1
+node "C" 719 257.391 1020 -1704 m1 0 0 0 0 0 0 0 0 6264 332 6380 336 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7956 604 24372 1500 0 0 0 0 0 0 0 0 0 0
+equiv "C" "inverter_compacto_0.M1.D"
+equiv "C" "inverter_compacto_0.sky130_fd_pr__nfet_01v8_H8E8CX_0.S"
+equiv "C" "inverter_compacto_0.OUT"
+node "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 911 105.724 972 -776 ndif 0 0 0 0 0 0 0 0 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7752 592 12572 736 0 0 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_2.sky130_fd_pr__nfet_01v8_F4HKJK_0.D"
+node "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 911 112.258 1844 370 ndif 0 0 0 0 0 0 0 0 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7752 592 12572 736 0 0 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_F4HKJK_0.D"
+node "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 911 106.948 168 394 ndif 0 0 0 0 0 0 0 0 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7752 592 12572 736 0 0 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_F4HKJK_0.D"
+node "S" 1715 286.967 2244 632 m1 0 0 0 0 0 0 0 0 6148 328 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11628 888 45108 2824 0 0 0 0 0 0 0 0 0 0
+equiv "S" "nand2_compacto_3.M1.D"
+equiv "S" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_F4HKJK_0.S"
+equiv "S" "nand2_compacto_3.sky130_fd_pr__pfet_01v8_6NWN2S_0.D"
+equiv "S" "nand2_compacto_3.OUT"
+node "nand2_compacto_3.B" 2193 1307.7 976 -334 pdif 0 0 0 0 0 0 0 0 6148 328 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 54778 1386 0 0 19924 1512 63796 3660 83872 4592 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_3.B" "nand2_compacto_2.M1.D"
+equiv "nand2_compacto_3.B" "nand2_compacto_2.sky130_fd_pr__nfet_01v8_F4HKJK_0.S"
+equiv "nand2_compacto_3.B" "nand2_compacto_2.sky130_fd_pr__pfet_01v8_6NWN2S_0.D"
+equiv "nand2_compacto_3.B" "nand2_compacto_2.OUT"
+equiv "nand2_compacto_3.B" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_F4HKJK_0.G"
+equiv "nand2_compacto_3.B" "nand2_compacto_3.sky130_fd_pr__pfet_01v8_6NWN2S_0.G"
+node "B" 1028 1211.02 416 140 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 111352 2788 0 0 16864 1264 35052 1854 83108 4164 0 0 0 0 0 0 0 0
+equiv "B" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_F4HKJK_0.G"
+equiv "B" "nand2_compacto_0.sky130_fd_pr__pfet_01v8_6NWN2S_0.G"
+equiv "B" "nand2_compacto_0.B"
+equiv "B" "nand2_compacto_2.M1.G"
+equiv "B" "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.G"
+equiv "B" "nand2_compacto_2.A"
+node "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 911 107.805 998 1436 ndif 0 0 0 0 0 0 0 0 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7752 592 12572 736 0 0 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_F4HKJK_0.D"
+node "nand2_compacto_3.A" 2190 976.534 1002 1878 pdif 0 0 0 0 0 0 0 0 6148 328 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56574 1402 0 0 20196 1528 66128 3942 66624 3216 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_3.A" "nand2_compacto_1.M1.D"
+equiv "nand2_compacto_3.A" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_F4HKJK_0.S"
+equiv "nand2_compacto_3.A" "nand2_compacto_1.sky130_fd_pr__pfet_01v8_6NWN2S_0.D"
+equiv "nand2_compacto_3.A" "nand2_compacto_1.OUT"
+equiv "nand2_compacto_3.A" "nand2_compacto_3.M1.G"
+equiv "nand2_compacto_3.A" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.G"
+node "nand2_compacto_2.B" 3493 2547.25 172 836 pdif 0 0 0 0 0 0 0 0 6148 328 12296 656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 129896 3946 0 0 32708 2536 94560 5440 212316 9960 0 0 0 0 0 0 0 0
+equiv "nand2_compacto_2.B" "inverter_compacto_0.M1.G"
+equiv "nand2_compacto_2.B" "inverter_compacto_0.sky130_fd_pr__nfet_01v8_H8E8CX_0.G"
+equiv "nand2_compacto_2.B" "inverter_compacto_0.IN"
+equiv "nand2_compacto_2.B" "nand2_compacto_0.M1.D"
+equiv "nand2_compacto_2.B" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_F4HKJK_0.S"
+equiv "nand2_compacto_2.B" "nand2_compacto_0.sky130_fd_pr__pfet_01v8_6NWN2S_0.D"
+equiv "nand2_compacto_2.B" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_F4HKJK_0.G"
+equiv "nand2_compacto_2.B" "nand2_compacto_1.sky130_fd_pr__pfet_01v8_6NWN2S_0.G"
+equiv "nand2_compacto_2.B" "nand2_compacto_1.B"
+equiv "nand2_compacto_2.B" "nand2_compacto_2.sky130_fd_pr__nfet_01v8_F4HKJK_0.G"
+equiv "nand2_compacto_2.B" "nand2_compacto_2.sky130_fd_pr__pfet_01v8_6NWN2S_0.G"
+node "A" 1027 1294.53 98 1696 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 113148 2804 0 0 17136 1280 37528 2124 81668 4096 0 0 0 0 0 0 0 0
+equiv "A" "nand2_compacto_0.M1.G"
+equiv "A" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.G"
+equiv "A" "nand2_compacto_0.A"
+equiv "A" "nand2_compacto_1.M1.G"
+equiv "A" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.G"
+equiv "A" "nand2_compacto_1.A"
+node "VDD" 34425 6687.85 -378 2128 m1 0 0 0 0 894384 9884 0 0 48648 1972 55564 2960 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64356 4204 419636 25780 0 0 0 0 0 0 0 0 0 0
+equiv "VDD" "inverter_compacto_0.M1.S"
+equiv "VDD" "inverter_compacto_0.VDD"
+equiv "VDD" "nand2_compacto_0.M1.S"
+equiv "VDD" "nand2_compacto_0.sky130_fd_pr__pfet_01v8_6NWN2S_0.S"
+equiv "VDD" "nand2_compacto_0.VDD"
+equiv "VDD" "nand2_compacto_1.M1.S"
+equiv "VDD" "nand2_compacto_1.sky130_fd_pr__pfet_01v8_6NWN2S_0.S"
+equiv "VDD" "nand2_compacto_1.VDD"
+equiv "VDD" "nand2_compacto_2.M1.S"
+equiv "VDD" "nand2_compacto_2.sky130_fd_pr__pfet_01v8_6NWN2S_0.S"
+equiv "VDD" "nand2_compacto_2.VDD"
+equiv "VDD" "nand2_compacto_3.M1.S"
+equiv "VDD" "nand2_compacto_3.sky130_fd_pr__pfet_01v8_6NWN2S_0.S"
+equiv "VDD" "nand2_compacto_3.VDD"
+substrate "GND" 55844 0 1650 -2000 m1 10403144 23336 0 0 0 0 0 0 30856 1644 23584 1520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 39576 2844 259476 16004 0 0 0 0 0 0 0 0 0 0
+equiv "GND" "inverter_compacto_0.sky130_fd_pr__nfet_01v8_H8E8CX_0.D"
+equiv "GND" "inverter_compacto_0.GND"
+equiv "GND" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.D"
+equiv "GND" "nand2_compacto_0.GND"
+equiv "GND" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.D"
+equiv "GND" "nand2_compacto_1.GND"
+equiv "GND" "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.D"
+equiv "GND" "nand2_compacto_2.GND"
+equiv "GND" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.D"
+equiv "GND" "nand2_compacto_3.GND"
+cap "nand2_compacto_3.A" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 0.0163566
+cap "VDD" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 4.59697
+cap "VDD" "S" 168.003
+cap "VDD" "nand2_compacto_2.B" 674.41
+cap "C" "nand2_compacto_3.B" 0.0176992
+cap "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "B" 40.9946
+cap "nand2_compacto_3.B" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 39.7951
+cap "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "C" 0.163316
+cap "S" "nand2_compacto_3.B" 210.229
+cap "nand2_compacto_3.B" "nand2_compacto_2.B" 282.82
+cap "nand2_compacto_3.A" "VDD" 606.252
+cap "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_2.B" 42.303
+cap "A" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 23.9924
+cap "VDD" "B" 425.752
+cap "nand2_compacto_3.A" "nand2_compacto_3.B" 52.6365
+cap "VDD" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 4.79893
+cap "C" "nand2_compacto_2.B" 127.347
+cap "S" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 41.1913
+cap "nand2_compacto_3.B" "B" 57.0905
+cap "nand2_compacto_2.B" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 0.716042
+cap "S" "nand2_compacto_2.B" 0.0535679
+cap "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "B" 23.776
+cap "VDD" "A" 540.928
+cap "nand2_compacto_3.A" "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 23.776
+cap "C" "B" 1.08743
+cap "nand2_compacto_3.A" "S" 72.603
+cap "nand2_compacto_3.A" "nand2_compacto_2.B" 277.375
+cap "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "B" 0.0104279
+cap "VDD" "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 4.81908
+cap "S" "B" 0.0147172
+cap "nand2_compacto_2.B" "B" 321.317
+cap "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_2.B" 45.3748
+cap "nand2_compacto_3.A" "B" 1.25742
+cap "nand2_compacto_3.A" "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 41.1927
+cap "A" "nand2_compacto_2.B" 146.257
+cap "VDD" "nand2_compacto_3.B" 319.18
+cap "nand2_compacto_3.A" "A" 55.7355
+cap "VDD" "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 6.07348
+cap "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_2.B" 41.1939
+cap "A" "B" 53.428
+cap "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "A" 24.132
+cap "VDD" "C" 71.2011
+cap "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" "nand2_compacto_3.B" 41.1913
+device msubckt sky130_fd_pr__nfet_01v8 898 -1876 899 -1875 l=36 w=108 "GND" "nand2_compacto_2.B" 72 0 "GND" 108 6264,332 "C" 108 6264,332
+device msubckt sky130_fd_pr__pfet_01v8 896 -1422 897 -1421 l=36 w=110 "VDD" "nand2_compacto_2.B" 72 0 "VDD" 110 6380,336 "C" 110 6380,336
+device msubckt sky130_fd_pr__nfet_01v8 1170 -772 1171 -771 l=122 w=106 "GND" "nand2_compacto_2.B" 244 0 "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "nand2_compacto_3.B" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 846 -776 847 -775 l=126 w=106 "GND" "B" 252 0 "GND" 106 6148,328 "nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 1164 -334 1165 -333 l=122 w=106 "VDD" "nand2_compacto_2.B" 244 0 "VDD" 106 6148,328 "nand2_compacto_3.B" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 850 -334 851 -333 l=126 w=106 "VDD" "B" 252 0 "VDD" 106 6148,328 "nand2_compacto_3.B" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 2042 374 2043 375 l=122 w=106 "GND" "nand2_compacto_3.B" 244 0 "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "S" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 1718 370 1719 371 l=126 w=106 "GND" "nand2_compacto_3.A" 252 0 "GND" 106 6148,328 "nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 366 398 367 399 l=122 w=106 "GND" "B" 244 0 "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "nand2_compacto_2.B" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 42 394 43 395 l=126 w=106 "GND" "A" 252 0 "GND" 106 6148,328 "nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 2036 812 2037 813 l=122 w=106 "VDD" "nand2_compacto_3.B" 244 0 "VDD" 106 6148,328 "S" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 1722 812 1723 813 l=126 w=106 "VDD" "nand2_compacto_3.A" 252 0 "VDD" 106 6148,328 "S" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 360 836 361 837 l=122 w=106 "VDD" "B" 244 0 "VDD" 106 6148,328 "nand2_compacto_2.B" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 46 836 47 837 l=126 w=106 "VDD" "A" 252 0 "VDD" 106 6148,328 "nand2_compacto_2.B" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 1196 1440 1197 1441 l=122 w=106 "GND" "nand2_compacto_2.B" 244 0 "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328 "nand2_compacto_3.A" 106 6148,328
+device msubckt sky130_fd_pr__nfet_01v8 872 1436 873 1437 l=126 w=106 "GND" "A" 252 0 "GND" 106 6148,328 "nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 1190 1878 1191 1879 l=122 w=106 "VDD" "nand2_compacto_2.B" 244 0 "VDD" 106 6148,328 "nand2_compacto_3.A" 106 6148,328
+device msubckt sky130_fd_pr__pfet_01v8 876 1878 877 1879 l=126 w=106 "VDD" "A" 252 0 "VDD" 106 6148,328 "nand2_compacto_3.A" 106 6148,328

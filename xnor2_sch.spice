@@ -1,0 +1,16 @@
+** sch_path: /foss/designs/xnor2.sch
+.subckt xnor2 A B Y VDD GND
+*.PININFO A:I B:I Y:O VDD:B GND:B
+XM1 A_N A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM2 B_N B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM3 net1 A_N VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM4 net1 B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM5 Y A net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM6 Y B_N net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM7 A_N A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XM8 B_N B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XM9 Y A_N net2 GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XM10 net2 B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XM11 Y A net3 GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XM12 net3 B_N GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+.ends

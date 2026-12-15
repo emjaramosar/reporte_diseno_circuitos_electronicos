@@ -1,0 +1,22 @@
+| units: 500000 tech: sky130A format: MIT
+x A VDD sky130_fd_pr__pfet_01v8_EY2WBR_1.S VDD s=19488,788 d=19488,788 l=30 w=336 x=1706 y=-461 sky130_fd_pr__pfet_01v8
+x B GND Y GND s=19488,788 d=19488,788 l=30 w=336 x=2098 y=-1757 sky130_fd_pr__nfet_01v8
+x B Y sky130_fd_pr__pfet_01v8_EY2WBR_1.S VDD s=19488,788 d=19488,788 l=30 w=336 x=1710 y=-1093 sky130_fd_pr__pfet_01v8
+x A GND Y GND s=19488,788 d=19488,788 l=30 w=336 x=1172 y=-1757 sky130_fd_pr__nfet_01v8
+R Y 3256
+= Y sky130_fd_pr__pfet_01v8_EY2WBR_1.D
+= Y sky130_fd_pr__nfet_01v8_A5J7V8_0.S
+= Y sky130_fd_pr__nfet_01v8_A5J7V8_1.S
+R B 1623
+= B sky130_fd_pr__nfet_01v8_A5J7V8_1.G
+= B sky130_fd_pr__pfet_01v8_EY2WBR_1.G
+R A 1626
+= A sky130_fd_pr__nfet_01v8_A5J7V8_0.G
+= A sky130_fd_pr__pfet_01v8_EY2WBR_0.G
+R VDD 4662
+= VDD sky130_fd_pr__pfet_01v8_EY2WBR_0.D
+R GND 2193
+= GND sky130_fd_pr__nfet_01v8_A5J7V8_0.D
+= GND sky130_fd_pr__nfet_01v8_A5J7V8_1.D
+R sky130_fd_pr__pfet_01v8_EY2WBR_1.S 3023
+= sky130_fd_pr__pfet_01v8_EY2WBR_1.S sky130_fd_pr__pfet_01v8_EY2WBR_0.S

@@ -1,0 +1,19 @@
+* NGSPICE file created from and(nand_not).ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_FHB7NU D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_UV3ZF5 D S G w_n109_n266#
+X0 S G D w_n109_n266# sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt and(nand_not) A B Y VDD GND
+Xnmos1 GND nmos2/D A GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xnmos2 nmos2/D pmos3/G B GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xnmos3 GND Y pmos3/G GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xpmos1 pmos3/G VDD A VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xpmos2 pmos3/G VDD B VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xpmos3 Y VDD pmos3/G VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+.ends
+

@@ -1,0 +1,214 @@
+* NGSPICE file created from medio_sumador_rc.ext - technology: sky130A
+
+.subckt medio_sumador_rc A B S C VDD GND
+X0 nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S nand2_compacto_3.A GND.t13 GND.t12 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X1 C.t1 nand2_compacto_2.B VDD.t15 VDD.t14 sky130_fd_pr__pfet_01v8 ad=0.1595 pd=1.68 as=0.1595 ps=1.68 w=0.55 l=0.18
+X2 nand2_compacto_3.A nand2_compacto_2.B VDD.t13 VDD.t12 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X3 nand2_compacto_3.B nand2_compacto_2.B VDD.t11 VDD.t10 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X4 nand2_compacto_3.A nand2_compacto_2.B nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND.t8 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X5 C.t0 nand2_compacto_2.B GND.t11 GND.t10 sky130_fd_pr__nfet_01v8 ad=0.1566 pd=1.66 as=0.1566 ps=1.66 w=0.54 l=0.18
+X6 nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S A.t0 GND.t3 GND.t2 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X7 nand2_compacto_3.B B.t1 VDD.t7 VDD.t6 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X8 S.t1 nand2_compacto_3.B nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND.t4 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X9 S.t2 nand2_compacto_3.A VDD.t17 VDD.t16 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X10 nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S B.t0 GND.t7 GND.t6 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X11 nand2_compacto_2.B B.t2 nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND.t5 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X12 nand2_compacto_2.B A.t1 VDD.t1 VDD.t0 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X13 S.t0 nand2_compacto_3.B VDD.t5 VDD.t4 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X14 nand2_compacto_2.B B.t3 VDD.t9 VDD.t8 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+X15 nand2_compacto_3.A A.t3 VDD.t3 VDD.t2 sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X16 nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S A.t2 GND.t1 GND.t0 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+X17 nand2_compacto_3.B nand2_compacto_2.B nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND.t9 sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+R0 C C.t0 227.071
+R1 C C.t1 647.702
+R2 S S.n0 0.0713333
+R3 S S.t2 650.375
+R4 S.n0 S.t0 649.162
+R5 S.n0 S.t1 228.049
+R6 B B.n1 8.17389
+R7 B.n1 B.t0 202.907
+R8 B.n1 B.t1 206.391
+R9 B B.n0 1.31119
+R10 B.n0 B.t3 210.38
+R11 B.n0 B.t2 206.224
+R12 A A.n2 0.0391905
+R13 A.n2 A.n1 7.83641
+R14 A.n1 A.t0 202.927
+R15 A.n1 A.t1 206.4
+R16 A.n2 A.n0 6.91369
+R17 A.n0 A.t2 202.927
+R18 A.n0 A.t3 206.4
+R19 VDD VDD.n12 0.0296667
+R20 VDD.n12 VDD.n9 4.07238
+R21 VDD.n9 VDD.n10 1.70445
+R22 VDD.n10 VDD.n11 0.272559
+R23 VDD.n11 VDD.t1 648.761
+R24 VDD.n11 VDD.t9 649.37
+R25 VDD.n10 VDD.t0 843.981
+R26 VDD.t0 VDD.t8 1105.97
+R27 VDD.n9 VDD.n7 4.59034
+R28 VDD.n7 VDD.n8 8.94972
+R29 VDD.n8 VDD.t15 646.693
+R30 VDD.n8 VDD.t14 1036.84
+R31 VDD.n7 VDD.n6 5.14313
+R32 VDD.n6 VDD.n5 0.210059
+R33 VDD.n5 VDD.t7 648.761
+R34 VDD.n5 VDD.t11 649.37
+R35 VDD.n6 VDD.t6 843.982
+R36 VDD.t6 VDD.t10 1105.97
+R37 VDD.n12 VDD.n4 5.32073
+R38 VDD.n4 VDD.n0 0.00210256
+R39 VDD.n4 VDD.n3 0.210059
+R40 VDD.n3 VDD.t3 648.761
+R41 VDD.n3 VDD.t13 649.37
+R42 VDD.n0 VDD.n1 7.50713
+R43 VDD.n1 VDD.n2 0.272559
+R44 VDD.n2 VDD.t17 648.761
+R45 VDD.n2 VDD.t5 649.37
+R46 VDD.n1 VDD.t16 843.981
+R47 VDD.t16 VDD.t4 1105.97
+R48 VDD.n0 VDD.t2 843.981
+R49 VDD.t2 VDD.t12 1105.97
+R50 GND GND.n17 0.063
+R51 GND GND.n17 0.0838333
+R52 GND.n17 GND.n0 4.45883
+R53 GND.n0 GND.n16 3.16134
+R54 GND.n16 GND.t7 227.605
+R55 GND.n16 GND.n15 1179.3
+R56 GND.n15 GND.n1 369.911
+R57 GND.n15 GND.t6 623.01
+R58 GND.t6 GND.n11 759.293
+R59 GND.n11 GND.t9 566.583
+R60 GND.n14 GND.t9 7903.28
+R61 GND.n5 GND.n2 1179.3
+R62 GND.n4 GND.t2 1777.6
+R63 GND.t2 GND.n13 679.321
+R64 GND.n13 GND.t5 1327.48
+R65 GND.t5 GND.n10 1209.07
+R66 GND.n10 GND.n14 6319.55
+R67 GND.n2 GND.n14 311.615
+R68 GND.n2 GND.t12 598.301
+R69 GND.t12 GND.t4 2006.8
+R70 GND.n1 GND.n13 2969.37
+R71 GND.n11 GND.n1 13432.8
+R72 GND.t10 GND.n12 4322.16
+R73 GND.n11 GND.t10 942.857
+R74 GND GND.n12 3.18422
+R75 GND.n12 GND.t11 227.041
+R76 GND.n10 GND.n3 164694
+R77 GND.n3 GND.t0 545.736
+R78 GND.t0 GND.n9 1114.21
+R79 GND.n9 GND.t8 716.279
+R80 GND.n10 GND.n9 94520.5
+R81 GND.t4 GND.t8 59770
+R82 GND.n8 GND.n3 1179.3
+R83 GND.n7 GND.n8 4.22441
+R84 GND.n6 GND.n7 3.39633
+R85 GND.n5 GND.n6 0.018163
+R86 GND.n0 GND.n5 4.65775
+R87 GND.n6 GND.t13 227.587
+R88 GND.n7 GND.n4 3.28197
+R89 GND.n4 GND.t3 227.556
+R90 GND.n8 GND.t1 227.605
+C0 VDD C 0.0712f
+C1 nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S nand2_compacto_2.B 0.0423f
+C2 VDD nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.00482f
+C3 B C 0.00109f
+C4 nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S nand2_compacto_2.B 0.04537f
+C5 VDD nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.0046f
+C6 nand2_compacto_3.A nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.04119f
+C7 nand2_compacto_3.B S 0.21023f
+C8 A VDD 0.54093f
+C9 B VDD 0.42575f
+C10 nand2_compacto_3.B nand2_compacto_2.B 0.28282f
+C11 nand2_compacto_3.B nand2_compacto_3.A 0.05264f
+C12 C nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0
+C13 A nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.02399f
+C14 B nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.04099f
+C15 B nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0
+C16 VDD nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.00607f
+C17 B A 0.05343f
+C18 VDD nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.0048f
+C19 nand2_compacto_3.B C 0
+C20 nand2_compacto_3.B VDD 0.31918f
+C21 B nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.02378f
+C22 nand2_compacto_2.B S 0
+C23 nand2_compacto_3.A S 0.0726f
+C24 A nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.02413f
+C25 nand2_compacto_3.A nand2_compacto_2.B 0.27737f
+C26 nand2_compacto_3.B nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.0398f
+C27 nand2_compacto_3.B B 0.05709f
+C28 C nand2_compacto_2.B 0.12735f
+C29 VDD S 0.168f
+C30 nand2_compacto_3.B nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.04119f
+C31 VDD nand2_compacto_2.B 0.67441f
+C32 nand2_compacto_3.A VDD 0.60625f
+C33 nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S S 0.04119f
+C34 nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S nand2_compacto_2.B 0.04119f
+C35 nand2_compacto_3.A nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0
+C36 nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S nand2_compacto_2.B 0
+C37 B S 0
+C38 nand2_compacto_3.A nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S 0.02378f
+C39 A nand2_compacto_2.B 0.14626f
+C40 nand2_compacto_3.A A 0.05574f
+C41 B nand2_compacto_2.B 0.32132f
+C42 B nand2_compacto_3.A 0.00126f
+C43 C GND 0.40447f
+C44 S GND 0.45138f
+C45 B GND 1.37177f
+C46 A GND 1.29659f
+C47 VDD GND 6.68851f
+C48 nand2_compacto_2.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND 0.22412f
+C49 nand2_compacto_3.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND 1.2793f
+C50 nand2_compacto_0.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND 0.19729f
+C51 nand2_compacto_3.B GND 0.07016f
+C52 nand2_compacto_1.sky130_fd_pr__nfet_01v8_LCDTAN_0.S GND 0.1513f
+C53 nand2_compacto_3.A GND 0.04496f
+C54 GND.t1 GND 0.0435f
+C55 GND.t3 GND 0.0435f
+C56 GND.t13 GND 0.48827f
+C57 GND.t7 GND 0.04823f
+C58 VDD.t2 GND 0.1952f
+C59 VDD.t12 GND 0.15887f
+C60 VDD.n0 GND 0.11562f
+C61 VDD.t4 GND 0.15887f
+C62 VDD.t16 GND 0.1952f
+C63 VDD.n1 GND 0.11842f
+C64 VDD.t5 GND 0.01114f
+C65 VDD.t17 GND 0.01111f
+C66 VDD.n2 GND 0.06005f
+C67 VDD.t13 GND 0.01114f
+C68 VDD.t3 GND 0.05607f
+C69 VDD.n3 GND 0.05899f
+C70 VDD.n4 GND 0.04313f
+C71 VDD.t6 GND 0.1952f
+C72 VDD.t10 GND 0.15887f
+C73 VDD.t11 GND 0.01114f
+C74 VDD.t7 GND 0.06096f
+C75 VDD.n5 GND 0.05899f
+C76 VDD.n6 GND 0.10167f
+C77 VDD.n7 GND 0.14152f
+C78 VDD.t14 GND 0.13702f
+C79 VDD.t15 GND 1.28518f
+C80 VDD.n8 GND 0.18679f
+C81 VDD.n9 GND 0.08122f
+C82 VDD.t0 GND 0.1952f
+C83 VDD.t8 GND 0.15887f
+C84 VDD.n10 GND 0.07916f
+C85 VDD.t9 GND 0.05967f
+C86 VDD.t1 GND 0.05607f
+C87 VDD.n11 GND 0.06005f
+C88 VDD.n12 GND 0.0659f
+C89 A.n0 GND 0.132f
+C90 A.n1 GND 0.1408f
+C91 A.n2 GND 0.21579f
+C92 B.n0 GND 0.21112f
+C93 B.n1 GND 0.16596f
+C94 S.t1 GND 0.71602f
+C95 S.t0 GND 0.03822f
+C96 S.n0 GND 0.21376f
+C97 S.t2 GND 0.03846f
+C98 C.t1 GND 1.30066f
+C99 C.t0 GND 0.0257f
+.ends
+

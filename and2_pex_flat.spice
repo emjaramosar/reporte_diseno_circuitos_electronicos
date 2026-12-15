@@ -1,0 +1,31 @@
+* NGSPICE file created from and2.ext - technology: sky130A
+
+.subckt and2 A B Y VDD GND
+X0 VDD A M6/G VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X1 M6/G B VDD VDD sky130_fd_pr__pfet_01v8 ad=0.58 pd=5.16 as=0.87 ps=7.74 w=1 l=0.15
+X2 VDD M6/G Y VDD sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0.29 ps=2.58 w=1 l=0.15
+X3 M5/D A M6/G GND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X4 GND B M5/D GND sky130_fd_pr__nfet_01v8 ad=0.58 pd=5.16 as=0.58 ps=5.16 w=1 l=0.15
+X5 Y M6/G GND GND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+C0 M6/G VDD 0.42788f
+C1 B A 0.04902f
+C2 M5/D B 0.02755f
+C3 Y B 0.00187f
+C4 VDD B 0.14865f
+C5 M6/G B 0.16318f
+C6 M5/D A 0.02764f
+C7 Y A 0
+C8 Y M5/D 0
+C9 VDD A 0.12581f
+C10 M5/D VDD 0.00172f
+C11 Y VDD 0.12108f
+C12 M6/G A 0.17026f
+C13 M6/G M5/D 0.10713f
+C14 Y M6/G 0.0851f
+C15 Y GND 0.36588f
+C16 M6/G GND 0.43472f
+C17 M5/D GND 0.1653f
+C18 B GND 0.21222f
+C19 A GND 0.23802f
+C20 VDD GND 1.22862f
+.ends

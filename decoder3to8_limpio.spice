@@ -1,0 +1,66 @@
+* NGSPICE file created from decoder3to8_limpio.ext - technology: sky130A
+
+.subckt sky130_fd_pr__pfet_01v8_UV3ZF5 D S G w_n109_n266#
+X0 S G D w_n109_n266# sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_FHB7NU D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt nor3_compacto A B C Y VDD GND
+XM1 M1/D VDD A VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xsky130_fd_pr__pfet_01v8_UV3ZF5_0 sky130_fd_pr__pfet_01v8_UV3ZF5_1/S M1/D B VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xsky130_fd_pr__pfet_01v8_UV3ZF5_1 Y sky130_fd_pr__pfet_01v8_UV3ZF5_1/S C VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xsky130_fd_pr__nfet_01v8_FHB7NU_0 GND Y A GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xsky130_fd_pr__nfet_01v8_FHB7NU_1 GND Y B GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xsky130_fd_pr__nfet_01v8_FHB7NU_2 GND Y C GND sky130_fd_pr__nfet_01v8_FHB7NU
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_H8E8CX D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.1566 pd=1.66 as=0.1566 ps=1.66 w=0.54 l=0.18
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_CGWFQQ D S G w_n112_n153#
+X0 S G D w_n112_n153# sky130_fd_pr__pfet_01v8 ad=0.1595 pd=1.68 as=0.1595 ps=1.68 w=0.55 l=0.18
+.ends
+
+.subckt inverter_compacto VDD OUT IN GND
+Xsky130_fd_pr__nfet_01v8_H8E8CX_0 GND OUT IN GND sky130_fd_pr__nfet_01v8_H8E8CX
+XM1 OUT VDD IN VDD sky130_fd_pr__pfet_01v8_CGWFQQ
+.ends
+
+.subckt decoder3to8_limpio A B C Y0 Y1 Y2 Y3 Y4 Y5 Y6 Y7 VDD GND
+Xnor3_compacto_0 A B C Y0 VDD GND nor3_compacto
+Xnor3_compacto_1 A B nor3_compacto_3/C Y1 VDD GND nor3_compacto
+Xnor3_compacto_2 A nor3_compacto_3/B C Y2 VDD GND nor3_compacto
+Xnor3_compacto_3 A nor3_compacto_3/B nor3_compacto_3/C Y3 VDD GND nor3_compacto
+Xinverter_compacto_0 VDD inverter_compacto_0/OUT A GND inverter_compacto
+Xinverter_compacto_1 VDD nor3_compacto_3/B B GND inverter_compacto
+Xinverter_compacto_2 VDD nor3_compacto_3/C C GND inverter_compacto
+X0 Y4 C a_n712_n2272# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X1 a_998_n2264# inverter_compacto_0/OUT VDD VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X2 Y4 inverter_compacto_0/OUT GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X3 a_2176_n2260# nor3_compacto_3/B a_1960_n2262# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X4 Y7 inverter_compacto_0/OUT GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X5 Y6 C a_1214_n2262# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X6 Y5 nor3_compacto_3/C a_252_n2260# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X7 a_n928_n2274# inverter_compacto_0/OUT VDD VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X8 a_36_n2262# inverter_compacto_0/OUT VDD VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X9 Y6 nor3_compacto_3/B GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X10 Y7 nor3_compacto_3/C a_2176_n2260# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X11 Y4 B GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X12 a_1960_n2262# inverter_compacto_0/OUT VDD VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X13 Y4 C GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X14 Y6 inverter_compacto_0/OUT GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X15 Y5 B GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X16 a_1214_n2262# nor3_compacto_3/B a_998_n2264# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X17 Y5 inverter_compacto_0/OUT GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X18 Y6 C GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X19 Y5 nor3_compacto_3/C GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X20 a_252_n2260# B a_36_n2262# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X21 a_n712_n2272# B a_n928_n2274# VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X22 Y7 nor3_compacto_3/C GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X23 Y7 nor3_compacto_3/B GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+

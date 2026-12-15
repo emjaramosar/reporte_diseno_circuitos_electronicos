@@ -1,0 +1,25 @@
+* NGSPICE file created from xor2.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_4JCDGN D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_TUPBG6 D S G w_n109_n198#
+X0 S G D w_n109_n198# sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt xor2 A B Y VDD GND
+XM10 M9/S GND B GND sky130_fd_pr__nfet_01v8_4JCDGN
+XM11 Y M12/D M7/S GND sky130_fd_pr__nfet_01v8_4JCDGN
+XM12 M12/D GND M8/S GND sky130_fd_pr__nfet_01v8_4JCDGN
+XM1 M7/S VDD A VDD sky130_fd_pr__pfet_01v8_TUPBG6
+XM2 M8/S VDD B VDD sky130_fd_pr__pfet_01v8_TUPBG6
+XM4 VDD M6/D B VDD sky130_fd_pr__pfet_01v8_TUPBG6
+XM3 M6/D VDD A VDD sky130_fd_pr__pfet_01v8_TUPBG6
+XM5 Y M6/D M7/S VDD sky130_fd_pr__pfet_01v8_TUPBG6
+XM6 M6/D Y M8/S VDD sky130_fd_pr__pfet_01v8_TUPBG6
+XM7 GND M7/S A GND sky130_fd_pr__nfet_01v8_4JCDGN
+XM8 GND M8/S B GND sky130_fd_pr__nfet_01v8_4JCDGN
+XM9 Y M9/S A GND sky130_fd_pr__nfet_01v8_4JCDGN
+.ends
+

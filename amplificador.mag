@@ -1,0 +1,45 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795749890
+<< psubdiff >>
+rect -2 -168 22 -102
+rect 90 -168 114 -102
+<< psubdiffcont >>
+rect 22 -168 90 -102
+<< locali >>
+rect 6 -168 22 -102
+rect 90 -168 106 -102
+<< viali >>
+rect 30 -162 82 -108
+<< metal1 >>
+rect 36 2288 94 2556
+rect 40 262 80 360
+rect 40 230 322 262
+rect 40 150 80 230
+rect -124 126 -66 144
+rect -358 94 -66 126
+rect -124 78 -66 94
+rect 44 -102 74 70
+rect 6 -108 106 -102
+rect 6 -162 30 -108
+rect 82 -162 106 -108
+rect 6 -168 106 -162
+use sky130_fd_pr__nfet_01v8_4JCDGN  mosfet1
+timestamp 1794643532
+transform 0 -1 35 1 0 111
+box -73 -157 73 157
+use sky130_fd_pr__res_high_po_0p69_GX8R73  resistencia1
+timestamp 1795749890
+transform 1 0 63 0 1 1316
+box -69 -1016 69 1016
+<< labels >>
+flabel metal1 s 152 234 228 260 0 FreeSans 320 0 0 0 Y
+port 1 nsew signal output
+flabel metal1 s -316 98 -240 124 0 FreeSans 320 0 0 0 A
+port 2 nsew signal input
+flabel metal1 s 48 -56 70 -30 0 FreeSans 320 0 0 0 GND
+port 3 nsew ground input
+flabel metal1 s 42 2402 82 2432 0 FreeSans 320 0 0 0 VDD
+port 0 nsew power input
+<< end >>

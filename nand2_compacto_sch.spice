@@ -1,0 +1,8 @@
+** sch_path: /foss/designs/mux_nand2.sch
+.subckt mux_nand2 VDD A OUT B GND
+*.PININFO A:I B:I OUT:O VDD:B GND:B
+XM1 OUT A VDD VDD sky130_fd_pr__pfet_01v8 L=0.63 W=0.53 nf=1
+XM2 OUT B VDD VDD sky130_fd_pr__pfet_01v8 L=0.61 W=0.53 nf=1
+XM3 net1 A GND GND sky130_fd_pr__nfet_01v8 L=0.63 W=0.53 nf=1
+XM4 OUT B net1 GND sky130_fd_pr__nfet_01v8 L=0.61 W=0.53 nf=1
+.ends

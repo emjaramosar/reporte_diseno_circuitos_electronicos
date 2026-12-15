@@ -1,0 +1,17 @@
+scale 1000 1 500000
+rnode "G.t0" 0 20.4234 0 -31 0
+rnode "G.n0" 0 13.3597 0 77 0
+rnode "G" 0 11.8216 0 77 0
+resist "G.n0" "G.t0" 42.6688
+resist "G" "G.n0" 152
+rnode "D.t0" 0 4.7449 -61 -31 0
+rnode "D.n0" 0 14.2347 -90 -31 0
+rnode "D" 0 27.0185 -90 -31 0
+resist "D.n0" "D.t0" 32.8302
+resist "D" "D.n0" 185
+rnode "S.t0" 0 4.7449 61 -31 0
+rnode "S.n0" 0 14.2347 90 -31 0
+rnode "S" 0 27.0185 90 -31 0
+resist "S.n0" "S.t0" 32.8302
+resist "S" "S.n0" 185
+device msubckt sky130_fd_pr__nfet_01v8 -61 -84 -60 -83  "VSUBS" "G.t0" 244 0 "D.t0" 106 6148,328 "S.t0" 106 6148,328

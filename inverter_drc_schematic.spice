@@ -1,0 +1,12 @@
+** sch_path: /foss/designs/inverter_drc.sch
+.subckt inverter_drc OUT IN VDD GND
+*.opin OUT
+*.ipin IN
+*.iopin VDD
+*.iopin GND
+XM1 OUT IN VDD VDD sky130_fd_pr__pfet_01v8 L=0.18 W=0.55 nf=1 ad=0.1595 as=0.1595 pd=1.68 ps=1.68 nrd=0.527272727272727
++ nrs=0.527272727272727 sa=0 sb=0 sd=0 mult=1
+XM2 OUT IN GND GND sky130_fd_pr__nfet_01v8 L=0.18 W=0.54 nf=1 ad=0.1566 as=0.1566 pd=1.66 ps=1.66 nrd=0.537037037037037
++ nrs=0.537037037037037 sa=0 sb=0 sd=0 mult=1
+.ends
+.end

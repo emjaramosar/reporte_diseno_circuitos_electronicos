@@ -1,0 +1,31 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795749890
+<< xpolycontact >>
+rect -69 584 69 1016
+rect -69 -1016 69 -584
+<< ppolyres >>
+rect -69 -584 69 584
+<< viali >>
+rect -53 601 53 998
+rect -53 -998 53 -601
+<< metal1 >>
+rect -59 998 59 1010
+rect -59 601 -53 998
+rect 53 601 59 998
+rect -59 589 59 601
+rect -59 -601 59 -589
+rect -59 -998 -53 -601
+rect 53 -998 59 -601
+rect -59 -1010 59 -998
+<< labels >>
+rlabel xpolycontact 0 981 0 981 0 R1
+port 1 nsew
+rlabel xpolycontact 0 -981 0 -981 0 R2
+port 2 nsew
+<< properties >>
+string gencell sky130_fd_pr__res_high_po_0p69
+string library sky130
+string parameters w 0.69 l 6.0 m 1 nx 1 wmin 0.690 lmin 0.50 class resistor rho 319.8 val 3.345k dummy 0 dw 0.0 term 194.82 sterm 0.0 caplen 0 guard 0 glc 1 grc 1 gtc 1 gbc 1 compatible {sky130_fd_pr__res_high_po_0p35  sky130_fd_pr__res_high_po_0p69 sky130_fd_pr__res_high_po_1p41  sky130_fd_pr__res_high_po_2p85 sky130_fd_pr__res_high_po_5p73} snake 0 full_metal 1 wmax 0.690 n_guard 0 hv_guard 0 vias 1 viagb 0 viagt 0 viagl 0 viagr 0 doports 1
+<< end >>

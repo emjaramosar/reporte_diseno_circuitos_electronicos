@@ -1,0 +1,7 @@
+* NGSPICE file created from inverter_drc.ext - technology: sky130A
+
+.subckt inverter_drc IN OUT VDD GND
+X0 OUT IN GND GND sky130_fd_pr__nfet_01v8 ad=0.5292 pd=3.04 as=0.54 ps=3.08 w=0.54 l=0.18
+X1 OUT IN VDD VDD sky130_fd_pr__pfet_01v8 ad=0.539 pd=3.06 as=0.55 ps=3.1 w=0.55 l=0.18
+.ends
+

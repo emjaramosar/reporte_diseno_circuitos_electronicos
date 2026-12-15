@@ -1,0 +1,46 @@
+scale 1000 1 500000
+rnode "GND" 0 0 -98 -692 0
+rnode "GND.t2" 0 0 -98 -267 0
+rnode "GND.t0" 0 0 409 -267 0
+rnode "GND.t1" 0 0 -35 -267 0
+rnode "GND.n0" 0 0 170 -499 0
+resist "GND" "GND.t2" 338.582
+resist "GND.n0" "GND.t0" 1758.53
+resist "GND.n0" "GND.t1" 1508.36
+resist "GND" "GND.n0" 1179.82
+rnode "VDD" 0 34.0044 128 646 0
+rnode "VDD.t1" 0 11.3969 470 125 0
+rnode "VDD.t3" 0 9.26813 -98 125 0
+rnode "VDD.n0" 0 117.036 126 672 0
+rnode "VDD.t0" 0 247.85 409 125 0
+rnode "VDD.t2" 0 202.846 -35 125 0
+rnode "VDD.n1" 0 85.3921 187 365 0
+resist "VDD.n0" "VDD.t1" 861.165
+resist "VDD.n0" "VDD.t3" 833.253
+resist "VDD.n1" "VDD.t0" 295.378
+resist "VDD.n1" "VDD.t2" 295.378
+resist "VDD" "VDD.n1" 379.604
+resist "VDD" "VDD.n0" 0.0285088
+rnode "A" 0 73.2109 -62 -524 0
+rnode "A.t0" 0 131.735 -35 -267 0
+rnode "A.t1" 0 94.0201 -35 125 0
+resist "A.t0" "A.t1" 149.956
+resist "A" "A.t0" 247.755
+rnode "B" 0 123.634 386 -528 0
+rnode "B.t0" 0 150.023 409 -267 0
+rnode "B.t1" 0 108.417 409 125 0
+resist "B.t0" "B.t1" 154.872
+resist "B" "B.t0" 251.895
+rnode "OUT" 0 257.121 162 -78 0
+rnode "OUT.t2" 0 19.5358 28 125 0
+rnode "OUT.t0" 0 18.3518 348 125 0
+rnode "OUT.n0" 0 38.2675 193 125 0
+rnode "OUT.t1" 0 43.9917 470 -267 0
+resist "OUT.n0" "OUT.t0" 288.066
+resist "OUT.n0" "OUT.t2" 306.651
+resist "OUT" "OUT.n0" 594.544
+resist "OUT" "OUT.t1" 347.838
+device msubckt sky130_fd_pr__pfet_01v8 -98 72 -97 73  "VDD.t2" "A.t1" 252 0 "VDD.t3" 106 22260,632 "OUT.t2" 106 16960,426
+device msubckt sky130_fd_pr__pfet_01v8 348 72 349 73  "VDD.t0" "B.t1" 244 0 "OUT.t0" 106 16960,426 "VDD.t1" 106 28408,748
+device msubckt sky130_fd_pr__nfet_01v8 -98 -320 -97 -319  "GND.t1" "A.t0" 252 0 "GND.t2" 106 22472,636 "a_28_n320#" 106 16960,426
+device msubckt sky130_fd_pr__nfet_01v8 348 -320 349 -319  "GND.t0" "B.t0" 244 0 "a_28_n320#" 106 16960,426 "OUT.t1" 106 28832,756

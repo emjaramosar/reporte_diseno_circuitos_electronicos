@@ -1,0 +1,78 @@
+| units: 500000 tech: sky130A format: MIT
+x B M9/S GND GND s=11600,516 d=11600,516 l=30 w=200 x=821 y=193 sky130_fd_pr__nfet_01v8
+x A Y M12/D GND s=11600,516 d=11600,516 l=30 w=200 x=1063 y=193 sky130_fd_pr__nfet_01v8
+x M8/S M12/D GND GND s=11600,516 d=11600,516 l=30 w=200 x=1301 y=193 sky130_fd_pr__nfet_01v8
+x A M9/G VDD VDD s=11600,516 d=11600,516 l=30 w=200 x=124 y=1114 sky130_fd_pr__pfet_01v8
+x B M8/S VDD VDD s=11600,516 d=11600,516 l=30 w=200 x=364 y=1114 sky130_fd_pr__pfet_01v8
+x B VDD M6/D VDD s=11600,516 d=11600,516 l=30 w=200 x=846 y=1116 sky130_fd_pr__pfet_01v8
+x M9/G M6/D VDD VDD s=11600,516 d=11600,516 l=30 w=200 x=604 y=1114 sky130_fd_pr__pfet_01v8
+x A Y M6/D VDD s=11600,516 d=11600,516 l=30 w=200 x=1084 y=1114 sky130_fd_pr__pfet_01v8
+x M8/S M6/D Y VDD s=11600,516 d=11600,516 l=30 w=200 x=1326 y=1114 sky130_fd_pr__pfet_01v8
+x A GND M9/G GND s=11600,516 d=11600,516 l=30 w=200 x=91 y=193 sky130_fd_pr__nfet_01v8
+x B GND M8/S GND s=11600,516 d=11600,516 l=30 w=200 x=341 y=191 sky130_fd_pr__nfet_01v8
+x M9/G Y M9/S GND s=11600,516 d=11600,516 l=30 w=200 x=579 y=193 sky130_fd_pr__nfet_01v8
+R M6/D 4523
+= M6/D M5/S
+= M6/D M4/S
+= M6/D M3/D
+= M6/D m1_622_1076#
+= M6/D m1_622_1008#
+R M9/S 1311
+= M9/S M10/D
+= M9/S m1_634_284#
+R Y 3375
+= Y M6/S
+= Y M5/D
+= Y M11/D
+= Y M9/D
+R M8/S 2494
+= M8/S M6/G
+= M8/S M2/D
+= M8/S M12/G
+= M8/S m1_386_346#
+R B 2500
+= B M4/G
+= B M2/G
+= B M10/G
+= B M8/G
+R M9/G 2492
+= M9/G M3/G
+= M9/G M1/D
+= M9/G M7/S
+= M9/G m1_142_344#
+R GND 3471
+= GND M6/VSUBS
+= GND M5/VSUBS
+= GND M4/VSUBS
+= GND M3/VSUBS
+= GND M2/VSUBS
+= GND M1/VSUBS
+= GND M12/VSUBS
+= GND M12/S
+= GND M11/VSUBS
+= GND M10/VSUBS
+= GND M10/S
+= GND M9/VSUBS
+= GND M8/VSUBS
+= GND M8/D
+= GND M7/VSUBS
+= GND M7/D
+R A 2502
+= A M5/G
+= A M1/G
+= A M11/G
+= A M7/G
+R VDD 9347
+= VDD M6/w_n109_n198#
+= VDD M5/w_n109_n198#
+= VDD M4/D
+= VDD M4/w_n109_n198#
+= VDD M3/S
+= VDD M3/w_n109_n198#
+= VDD M2/S
+= VDD M2/w_n109_n198#
+= VDD M1/S
+= VDD M1/w_n109_n198#
+R M12/D 1311
+= M12/D M11/S
+= M12/D m1_1112_286#

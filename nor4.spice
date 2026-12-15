@@ -1,0 +1,21 @@
+* NGSPICE file created from nor4.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_FHB7NU D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_UV3ZF5 D S G w_n109_n266#
+X0 S G D w_n109_n266# sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt nor4 A B Y C D VDD GND
+Xnmos1 Y GND A GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xnmos2 Y GND B GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xnmos3 Y GND C GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xnmos4 Y GND D GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xpmos1 VDD pmos2/D A VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xpmos2 pmos2/D pmos3/D B VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xpmos3 pmos3/D pmos4/D C VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xpmos4 pmos4/D Y D VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+.ends
+

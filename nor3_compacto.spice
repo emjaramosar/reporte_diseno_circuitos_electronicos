@@ -1,0 +1,19 @@
+* NGSPICE file created from nor3_compacto.ext - technology: sky130A
+
+.subckt sky130_fd_pr__pfet_01v8_UV3ZF5 D S G w_n109_n266#
+X0 S G D w_n109_n266# sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_FHB7NU D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt nor3_compacto A B C Y VDD GND
+XM1 M1/D VDD A VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xsky130_fd_pr__pfet_01v8_UV3ZF5_0 sky130_fd_pr__pfet_01v8_UV3ZF5_1/S M1/D B VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xsky130_fd_pr__pfet_01v8_UV3ZF5_1 Y sky130_fd_pr__pfet_01v8_UV3ZF5_1/S C VDD sky130_fd_pr__pfet_01v8_UV3ZF5
+Xsky130_fd_pr__nfet_01v8_FHB7NU_0 GND Y A GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xsky130_fd_pr__nfet_01v8_FHB7NU_1 GND Y B GND sky130_fd_pr__nfet_01v8_FHB7NU
+Xsky130_fd_pr__nfet_01v8_FHB7NU_2 GND Y C GND sky130_fd_pr__nfet_01v8_FHB7NU
+.ends
+

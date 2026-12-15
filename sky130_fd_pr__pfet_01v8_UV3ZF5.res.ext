@@ -1,0 +1,17 @@
+scale 1000 1 500000
+rnode "G.n0" 0 42.5022 0 196 0
+rnode "G" 0 29.5901 0 196 0
+rnode "G.t0" 0 54.7619 0 -36 0
+resist "G.t0" "G.n0" 343.827
+resist "G.n0" "G" 152
+rnode "D.n0" 0 62.1929 -44 -36 0
+rnode "D" 0 115.535 -44 -36 0
+rnode "D.t0" 0 20.731 -15 -36 0
+resist "D.n0" "D.t0" 17.003
+resist "D.n0" "D" 117
+rnode "S.n0" 0 62.1929 44 -36 0
+rnode "S" 0 115.535 44 -36 0
+rnode "S.t0" 0 20.731 15 -36 0
+resist "S.t0" "S.n0" 17.003
+resist "S.n0" "S" 117
+device msubckt sky130_fd_pr__pfet_01v8 -15 -204 -14 -203  "w_n109_n266#" "G.t0" 60 0 "D.t0" 336 19488,788 "S.t0" 336 19488,788

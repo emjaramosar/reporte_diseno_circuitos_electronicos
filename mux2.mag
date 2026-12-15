@@ -1,0 +1,106 @@
+magic
+tech sky130A
+timestamp 1796707187
+<< metal1 >>
+rect 870 1550 875 1552
+rect 128 1528 875 1550
+rect 129 470 150 1528
+rect 870 1521 875 1528
+rect 904 1550 909 1552
+rect 904 1528 1917 1550
+rect 904 1521 909 1528
+rect 881 1383 899 1521
+rect 1096 952 1448 975
+rect 1083 785 1301 800
+rect 1123 713 1128 743
+rect 1158 713 1163 743
+rect 1285 590 1301 785
+rect 395 575 1306 590
+rect 16 -340 36 220
+rect 395 215 414 575
+rect 846 371 851 402
+rect 880 371 885 402
+rect 1409 246 1446 952
+rect 1894 798 1915 1528
+rect 305 200 414 215
+rect 1404 206 1409 246
+rect 1454 206 1459 246
+rect 1776 197 1781 237
+rect 1826 197 1831 237
+rect 2134 198 2302 222
+rect 1686 124 1691 154
+rect 1721 124 1726 154
+rect 115 0 130 7
+rect 131 0 152 16
+rect 115 -3 152 0
+rect 131 -272 152 -3
+rect 2266 -24 2301 198
+rect 1097 -49 2301 -24
+rect 1083 -226 1247 -209
+rect 131 -296 646 -272
+rect 1110 -300 1115 -270
+rect 1145 -300 1150 -270
+rect 1230 -340 1247 -226
+rect 16 -357 1247 -340
+rect 1230 -360 1247 -357
+<< via1 >>
+rect 875 1521 904 1552
+rect 1128 713 1158 743
+rect 851 371 880 402
+rect 1409 206 1454 246
+rect 1781 197 1826 237
+rect 1691 124 1721 154
+rect 1115 -300 1145 -270
+<< metal2 >>
+rect 875 1552 904 1557
+rect 870 1521 875 1535
+rect 870 1516 904 1521
+rect 870 407 890 1516
+rect 1128 743 1158 748
+rect 851 402 890 407
+rect 880 375 890 402
+rect 1120 713 1128 725
+rect 1120 708 1158 713
+rect 851 366 880 371
+rect 1120 141 1141 708
+rect 1409 246 1454 251
+rect 1781 237 1826 242
+rect 1454 210 1781 228
+rect 1409 201 1454 206
+rect 1781 192 1826 197
+rect 1691 154 1721 159
+rect 1120 124 1691 141
+rect 1120 -265 1141 124
+rect 1691 119 1721 124
+rect 1115 -270 1145 -265
+rect 1115 -305 1145 -300
+use inverter_drc  inverter_drc_0
+timestamp 1791020703
+transform 1 0 232 0 1 281
+box -232 -281 131 330
+use nand2_cmos  nand2_cmos_0
+timestamp 1791500181
+transform 1 0 793 0 1 1054
+box -239 -353 487 359
+use nand2_cmos  nand2_cmos_1
+timestamp 1791500181
+transform 1 0 774 0 1 46
+box -239 -353 487 359
+use nand2_cmos  nand2_cmos_2
+timestamp 1791500181
+transform 1 0 1821 0 1 467
+box -239 -353 487 359
+<< labels >>
+flabel metal1 s 766 796 782 810 0 FreeSans 800 0 0 0 D0
+port 0 nsew signal input
+flabel metal1 s 743 -214 759 -200 0 FreeSans 800 0 0 0 D1
+port 1 nsew signal input
+flabel metal1 s 22 219 38 233 0 FreeSans 800 0 0 0 S
+port 2 nsew signal input
+flabel metal1 s 1907 441 1923 455 0 FreeSans 800 0 0 0 Y
+port 3 nsew signal output
+flabel metal1 s 1066 1535 1082 1549 0 FreeSans 800 0 0 0 VDD
+port 4 nsew power bidirectional
+flabel metal1 s 132 -178 148 -164 0 FreeSans 800 0 0 0 GND
+port 5 nsew ground bidirectional
+<< end >>

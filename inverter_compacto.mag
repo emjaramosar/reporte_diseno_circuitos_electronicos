@@ -1,0 +1,68 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796883823
+<< nwell >>
+rect -170 162 106 350
+<< psubdiff >>
+rect -80 -500 -40 -476
+rect -80 -564 -40 -540
+<< nsubdiff >>
+rect -110 270 -18 298
+rect -110 230 -86 270
+rect -46 230 -18 270
+rect -110 204 -18 230
+<< psubdiffcont >>
+rect -80 -540 -40 -500
+<< nsubdiffcont >>
+rect -86 230 -46 270
+<< locali >>
+rect -102 272 -28 288
+rect -102 230 -88 272
+rect -44 230 -28 272
+rect -102 212 -28 230
+rect -80 -500 -40 -484
+rect -80 -556 -40 -540
+<< viali >>
+rect -88 270 -44 272
+rect -88 230 -86 270
+rect -86 230 -46 270
+rect -46 230 -44 270
+rect -80 -540 -40 -500
+<< metal1 >>
+rect -102 272 -28 288
+rect -102 230 -88 272
+rect -44 230 -28 272
+rect -102 210 -28 230
+rect -80 120 -50 210
+rect 40 40 126 72
+rect -38 -54 28 0
+rect -18 -126 10 -54
+rect -100 -156 10 -126
+rect -18 -220 10 -156
+rect -36 -274 30 -220
+rect 96 -308 126 40
+rect 40 -340 126 -308
+rect -70 -488 -40 -410
+rect -92 -500 -28 -488
+rect -92 -540 -80 -500
+rect -40 -540 -28 -500
+rect -92 -552 -28 -540
+use sky130_fd_pr__pfet_01v8_CGWFQQ  M1
+timestamp 1796883823
+transform -1 0 -6 0 -1 59
+box -112 -153 112 119
+use sky130_fd_pr__nfet_01v8_H8E8CX  sky130_fd_pr__nfet_01v8_H8E8CX_0
+timestamp 1796883823
+transform 1 0 -4 0 1 -329
+box -76 -111 76 111
+<< labels >>
+flabel metal1 -90 -150 -50 -130 0 FreeSans 320 0 0 0 IN
+port 2 nsew signal input
+flabel metal1 98 -150 124 -130 0 FreeSans 320 0 0 0 OUT
+port 1 nsew signal output
+flabel metal1 -72 -530 -46 -510 0 FreeSans 320 0 0 0 GND
+port 3 nsew ground bidirectional
+flabel metal1 -80 242 -54 262 0 FreeSans 320 0 0 0 VDD
+port 0 nsew power bidirectional
+<< end >>

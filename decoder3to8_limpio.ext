@@ -1,0 +1,795 @@
+timestamp 1796889801
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use nor3_compacto nor3_compacto_3 1 0 1840 0 1 -828
+use nor3_compacto nor3_compacto_2 1 0 878 0 1 -830
+use nor3_compacto nor3_compacto_1 1 0 -84 0 1 -828
+use nor3_compacto nor3_compacto_0 1 0 -1048 0 1 -840
+use inverter_compacto inverter_compacto_2 1 0 1218 0 1 554
+use inverter_compacto inverter_compacto_1 1 0 688 0 1 550
+use inverter_compacto inverter_compacto_0 1 0 152 0 1 548
+parameters sky130_fd_pr__nfet_01v8 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__pfet_01v8 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "Y3" 6 2474 -892 2488 -872 m1
+port "Y2" 5 1510 -894 1524 -874 m1
+port "Y1" 4 546 -894 560 -874 m1
+port "Y0" 3 -414 -908 -400 -888 m1
+port "C" 2 1178 402 1192 422 m1
+port "B" 1 646 400 660 420 m1
+port "A" 0 98 400 112 420 m1
+port "Y7" 10 2482 -2438 2496 -2418 m1
+port "Y6" 9 1528 -2438 1542 -2418 m1
+port "Y5" 8 562 -2438 576 -2418 m1
+port "Y4" 7 -400 -2446 -386 -2426 m1
+port "VDD" 11 -374 788 -328 810 m1
+port "GND" 12 1508 -8 1554 14 m1
+node "Y3" 0 0 2474 -892 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Y2" 0 0 1510 -894 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Y1" 0 0 546 -894 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Y0" 0 0 -414 -908 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "C" 0 0 1178 402 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 0 0 646 400 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A" 0 0 98 400 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n1008_n920#" 20 989.445 -1008 -920 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24000 1400 247932 12088 0 0 0 0 0 0 0 0
+node "Y7" 4372 1246.86 2482 -2438 m1 0 0 0 0 0 0 0 0 58464 2364 19488 788 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46784 3024 101948 5544 0 0 0 0 0 0 0 0 0 0
+node "a_2176_n2260#" 3019 19.2447 2176 -2260 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33612 1648 0 0 0 0 0 0 0 0 0 0
+node "a_1960_n2262#" 3019 11.5268 1960 -2262 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33372 1632 0 0 0 0 0 0 0 0 0 0
+node "Y6" 4372 1047.05 1528 -2438 m1 0 0 0 0 0 0 0 0 58464 2364 19488 788 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46784 3024 101948 5544 0 0 0 0 0 0 0 0 0 0
+node "a_1214_n2262#" 3019 0.878122 1214 -2262 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33612 1648 0 0 0 0 0 0 0 0 0 0
+node "a_998_n2264#" 3019 1.25969 998 -2264 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33372 1632 0 0 0 0 0 0 0 0 0 0
+node "a_1166_n2546#" 3387 2594.91 1166 -2546 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64044 4164 0 0 8976 800 27984 1516 394872 13844 342248 8532 0 0 0 0 0 0
+node "Y5" 4372 1046.8 562 -2438 m1 0 0 0 0 0 0 0 0 58464 2364 19488 788 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46784 3024 101948 5544 0 0 0 0 0 0 0 0 0 0
+node "a_252_n2260#" 3019 0.839642 252 -2260 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33612 1648 0 0 0 0 0 0 0 0 0 0
+node "a_36_n2262#" 3019 1.19696 36 -2262 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33372 1632 0 0 0 0 0 0 0 0 0 0
+node "Y4" 4372 1053.9 -400 -2446 m1 0 0 0 0 0 0 0 0 58464 2364 19488 788 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46784 3024 101948 5544 0 0 0 0 0 0 0 0 0 0
+node "a_n712_n2272#" 3019 1.44054 -712 -2272 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33612 1648 0 0 0 0 0 0 0 0 0 0
+node "a_n928_n2274#" 3019 1.50047 -928 -2274 pdif 0 0 0 0 0 0 0 0 0 0 38976 1576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23392 1512 33372 1632 0 0 0 0 0 0 0 0 0 0
+node "a_428_n2544#" 3381 3426.9 428 -2544 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64044 4164 0 0 8976 800 26760 1484 111408 4964 64302 2296 577068 14616 0 0 0 0
+node "a_n536_n2556#" 3384 2701.23 -536 -2556 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64044 4164 0 0 8976 800 26840 1492 161428 7420 68318 2380 505986 12646 0 0 0 0
+node "a_n760_n2556#" 3381 2074.71 -760 -2556 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64044 4164 0 0 8976 800 27984 1516 202292 7860 342986 9280 0 0 0 0 0 0
+node "a_n980_n2560#" 6889 2797.04 -980 -2560 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 128088 8328 0 0 17952 1600 72144 3724 354516 16964 0 0 0 0 0 0 0 0
+node "VDD" 25195 9086.6 -374 788 m1 0 0 0 0 1448784 10704 0 0 40000 1600 77952 3152 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 67520 4176 1244928 26472 0 0 0 0 0 0 0 0 0 0
+substrate "GND" 16762 0 1508 -8 m1 0 0 0 0 0 0 0 0 233856 9456 15680 1104 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 153472 10048 1636816 39684 0 0 0 0 0 0 0 0 0 0
+cap "Y5" "a_1214_n2262#" 0.0319775
+cap "a_998_n2264#" "VDD" 253.181
+cap "a_36_n2262#" "a_n980_n2560#" 105.466
+cap "Y5" "a_n760_n2556#" 183.202
+cap "a_n712_n2272#" "a_428_n2544#" 0.00439198
+cap "Y6" "a_n980_n2560#" 150.331
+cap "Y7" "Y6" 2.01256
+cap "a_n712_n2272#" "a_1166_n2546#" 0.0406316
+cap "a_n712_n2272#" "a_n536_n2556#" 46.6701
+cap "a_1960_n2262#" "a_2176_n2260#" 145.397
+cap "a_n712_n2272#" "m1_n1008_n920#" 0.204006
+cap "Y4" "a_n980_n2560#" 151.535
+cap "a_252_n2260#" "a_428_n2544#" 54.8827
+cap "a_n980_n2560#" "VDD" 1492.14
+cap "a_1166_n2546#" "a_252_n2260#" 2.54748
+cap "Y7" "VDD" 49.8757
+cap "a_n536_n2556#" "a_252_n2260#" 2.93293
+cap "a_428_n2544#" "a_n928_n2274#" 0.00324371
+cap "m1_n1008_n920#" "a_252_n2260#" 0.193495
+cap "a_n980_n2560#" "a_998_n2264#" 105.785
+cap "a_n536_n2556#" "a_n928_n2274#" 4.64147
+cap "Y7" "a_998_n2264#" 0.000291764
+cap "Y4" "a_n712_n2272#" 161.653
+cap "a_36_n2262#" "a_252_n2260#" 145.397
+cap "m1_n1008_n920#" "a_n928_n2274#" 0.235472
+cap "a_1214_n2262#" "a_428_n2544#" 2.74087
+cap "a_n712_n2272#" "VDD" 109.551
+cap "a_1166_n2546#" "a_1214_n2262#" 75.5631
+cap "a_n760_n2556#" "a_428_n2544#" 98.6375
+cap "a_n536_n2556#" "a_1214_n2262#" 45.6448
+cap "a_2176_n2260#" "a_428_n2544#" 63.6039
+cap "a_1166_n2546#" "a_n760_n2556#" 596.78
+cap "m1_n1008_n920#" "a_1214_n2262#" 0.192325
+cap "a_2176_n2260#" "a_1166_n2546#" 54.0819
+cap "a_n536_n2556#" "a_n760_n2556#" 696.307
+cap "m1_n1008_n920#" "a_n760_n2556#" 655.863
+cap "a_n536_n2556#" "a_2176_n2260#" 2.57521
+cap "Y4" "a_252_n2260#" 0.00258405
+cap "Y5" "a_428_n2544#" 275.14
+cap "Y5" "a_1166_n2546#" 3.06964
+cap "a_36_n2262#" "a_n760_n2556#" 59.4766
+cap "Y6" "a_1214_n2262#" 161.653
+cap "a_n536_n2556#" "Y5" 2.78138
+cap "Y4" "a_n928_n2274#" 12.4062
+cap "Y5" "m1_n1008_n920#" 0.1591
+cap "a_252_n2260#" "VDD" 111.55
+cap "Y6" "a_n760_n2556#" 0.00406218
+cap "a_1960_n2262#" "a_428_n2544#" 10.9121
+cap "Y7" "a_n980_n2560#" 71.8991
+cap "a_1960_n2262#" "a_1166_n2546#" 70.0273
+cap "a_2176_n2260#" "Y6" 0.00259963
+cap "a_36_n2262#" "Y5" 12.5317
+cap "VDD" "a_n928_n2274#" 251.758
+cap "a_1960_n2262#" "a_n536_n2556#" 4.52044
+cap "Y5" "Y6" 2.01761
+cap "Y4" "a_n760_n2556#" 204.465
+cap "a_n712_n2272#" "a_n980_n2560#" 78.9116
+cap "a_1960_n2262#" "Y6" 0.0544192
+cap "VDD" "a_1214_n2262#" 111.17
+cap "a_n760_n2556#" "VDD" 598.386
+cap "Y4" "Y5" 2.00691
+cap "a_2176_n2260#" "VDD" 85.3002
+cap "a_998_n2264#" "a_1214_n2262#" 145.397
+cap "a_n760_n2556#" "a_998_n2264#" 0.343604
+cap "Y5" "VDD" 101.994
+cap "a_252_n2260#" "a_n980_n2560#" 69.1529
+cap "Y5" "a_998_n2264#" 0.0562327
+cap "a_1960_n2262#" "VDD" 239.542
+cap "a_1166_n2546#" "a_428_n2544#" 236.99
+cap "a_n980_n2560#" "a_n928_n2274#" 125.36
+cap "a_n536_n2556#" "a_428_n2544#" 328.019
+cap "m1_n1008_n920#" "a_428_n2544#" 20.1355
+cap "a_n536_n2556#" "a_1166_n2546#" 1222.67
+cap "m1_n1008_n920#" "a_1166_n2546#" 443.796
+cap "a_36_n2262#" "a_428_n2544#" 5.49585
+cap "a_n536_n2556#" "m1_n1008_n920#" 151.532
+cap "a_36_n2262#" "a_1166_n2546#" 1.70421
+cap "a_n980_n2560#" "a_1214_n2262#" 69.2674
+cap "Y6" "a_428_n2544#" 36.1212
+cap "a_36_n2262#" "a_n536_n2556#" 5.02482
+cap "a_36_n2262#" "m1_n1008_n920#" 0.259615
+cap "a_n980_n2560#" "a_n760_n2556#" 567.687
+cap "a_1166_n2546#" "Y6" 209
+cap "a_n712_n2272#" "a_n928_n2274#" 145.397
+cap "a_n536_n2556#" "Y6" 259.16
+cap "a_2176_n2260#" "a_n980_n2560#" 1.7189
+cap "m1_n1008_n920#" "Y6" 0.147589
+cap "a_2176_n2260#" "Y7" 161.653
+cap "Y5" "a_n980_n2560#" 150.196
+cap "Y4" "a_428_n2544#" 5.8414
+cap "Y5" "Y7" 0.000247432
+cap "Y4" "a_1166_n2546#" 0.0638037
+cap "Y4" "a_n536_n2556#" 245.008
+cap "Y4" "m1_n1008_n920#" 0.156369
+cap "a_1960_n2262#" "a_n980_n2560#" 50.646
+cap "a_n712_n2272#" "a_n760_n2556#" 86.0879
+cap "VDD" "a_428_n2544#" 356.449
+cap "a_1960_n2262#" "Y7" 12.6572
+cap "a_1166_n2546#" "VDD" 855.158
+cap "Y4" "a_36_n2262#" 0.0146996
+cap "a_n536_n2556#" "VDD" 624.52
+cap "m1_n1008_n920#" "VDD" 150.006
+cap "a_998_n2264#" "a_428_n2544#" 5.80674
+cap "a_n712_n2272#" "Y5" 0.000400634
+cap "a_1166_n2546#" "a_998_n2264#" 66.3315
+cap "a_n536_n2556#" "a_998_n2264#" 5.31082
+cap "a_36_n2262#" "VDD" 253.536
+cap "m1_n1008_n920#" "a_998_n2264#" 0.261624
+cap "Y6" "VDD" 101.506
+cap "a_252_n2260#" "a_n760_n2556#" 48.7168
+cap "a_n760_n2556#" "a_n928_n2274#" 67.1166
+cap "Y6" "a_998_n2264#" 12.5317
+cap "Y5" "a_252_n2260#" 161.653
+cap "Y4" "VDD" 99.8413
+cap "Y5" "a_n928_n2274#" 0.000290965
+cap "a_n980_n2560#" "a_428_n2544#" 117.737
+cap "Y7" "a_428_n2544#" 296.149
+cap "a_1166_n2546#" "a_n980_n2560#" 367.219
+cap "Y7" "a_1166_n2546#" 177.735
+cap "a_n536_n2556#" "a_n980_n2560#" 180.297
+cap "m1_n1008_n920#" "a_n980_n2560#" 508.892
+cap "a_n536_n2556#" "Y7" 2.16062
+device msubckt sky130_fd_pr__nfet_01v8 2370 -2902 2371 -2901 l=30 w=336 "GND" "a_428_n2544#" 60 0 "GND" 336 19488,788 "Y7" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 2146 -2902 2147 -2901 l=30 w=336 "GND" "a_1166_n2546#" 60 0 "GND" 336 19488,788 "Y7" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 1926 -2906 1927 -2905 l=30 w=336 "GND" "a_n980_n2560#" 60 0 "GND" 336 19488,788 "Y7" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 1408 -2904 1409 -2903 l=30 w=336 "GND" "a_n536_n2556#" 60 0 "GND" 336 19488,788 "Y6" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 1184 -2904 1185 -2903 l=30 w=336 "GND" "a_1166_n2546#" 60 0 "GND" 336 19488,788 "Y6" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 964 -2908 965 -2907 l=30 w=336 "GND" "a_n980_n2560#" 60 0 "GND" 336 19488,788 "Y6" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 446 -2902 447 -2901 l=30 w=336 "GND" "a_428_n2544#" 60 0 "GND" 336 19488,788 "Y5" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 222 -2902 223 -2901 l=30 w=336 "GND" "a_n760_n2556#" 60 0 "GND" 336 19488,788 "Y5" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 2 -2906 3 -2905 l=30 w=336 "GND" "a_n980_n2560#" 60 0 "GND" 336 19488,788 "Y5" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 -518 -2914 -517 -2913 l=30 w=336 "GND" "a_n536_n2556#" 60 0 "GND" 336 19488,788 "Y4" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 -742 -2914 -741 -2913 l=30 w=336 "GND" "a_n760_n2556#" 60 0 "GND" 336 19488,788 "Y4" 336 19488,788
+device msubckt sky130_fd_pr__nfet_01v8 -962 -2918 -961 -2917 l=30 w=336 "GND" "a_n980_n2560#" 60 0 "GND" 336 19488,788 "Y4" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 2370 -2258 2371 -2257 l=30 w=336 "VDD" "a_428_n2544#" 60 0 "a_2176_n2260#" 336 19488,788 "Y7" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 2146 -2260 2147 -2259 l=30 w=336 "VDD" "a_1166_n2546#" 60 0 "a_1960_n2262#" 336 19488,788 "a_2176_n2260#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 1930 -2262 1931 -2261 l=30 w=336 "VDD" "a_n980_n2560#" 60 0 "VDD" 336 19488,788 "a_1960_n2262#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 1408 -2260 1409 -2259 l=30 w=336 "VDD" "a_n536_n2556#" 60 0 "a_1214_n2262#" 336 19488,788 "Y6" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 1184 -2262 1185 -2261 l=30 w=336 "VDD" "a_1166_n2546#" 60 0 "a_998_n2264#" 336 19488,788 "a_1214_n2262#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 968 -2264 969 -2263 l=30 w=336 "VDD" "a_n980_n2560#" 60 0 "VDD" 336 19488,788 "a_998_n2264#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 446 -2258 447 -2257 l=30 w=336 "VDD" "a_428_n2544#" 60 0 "a_252_n2260#" 336 19488,788 "Y5" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 222 -2260 223 -2259 l=30 w=336 "VDD" "a_n760_n2556#" 60 0 "a_36_n2262#" 336 19488,788 "a_252_n2260#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 6 -2262 7 -2261 l=30 w=336 "VDD" "a_n980_n2560#" 60 0 "VDD" 336 19488,788 "a_36_n2262#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 -518 -2270 -517 -2269 l=30 w=336 "VDD" "a_n536_n2556#" 60 0 "a_n712_n2272#" 336 19488,788 "Y4" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 -742 -2272 -741 -2271 l=30 w=336 "VDD" "a_n760_n2556#" 60 0 "a_n928_n2274#" 336 19488,788 "a_n712_n2272#" 336 19488,788
+device msubckt sky130_fd_pr__pfet_01v8 -958 -2274 -957 -2273 l=30 w=336 "VDD" "a_n980_n2560#" 60 0 "VDD" 336 19488,788 "a_n928_n2274#" 336 19488,788
+cap "nor3_compacto_2/C" "a_36_n2262#" -0.0112936
+cap "a_n980_n2560#" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.00828059
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_1/B" 0.0390796
+cap "a_n712_n2272#" "nor3_compacto_2/A" -0.0316291
+cap "a_n980_n2560#" "Y4" 2.84217e-14
+cap "nor3_compacto_2/C" "nor3_compacto_2/A" -0.0148674
+cap "a_n980_n2560#" "nor3_compacto_1/B" 0.534247
+cap "nor3_compacto_1/B" "Y4" -0.0161542
+cap "Y1" "nor3_compacto_2/VDD" 0.350265
+cap "a_n712_n2272#" "Y0" 0.43622
+cap "nor3_compacto_2/C" "Y0" 0.59204
+cap "nor3_compacto_1/B" "a_36_n2262#" -0.0163228
+cap "nor3_compacto_2/C" "nor3_compacto_2/GND" 0.461026
+cap "a_n712_n2272#" "nor3_compacto_2/VDD" 0.079384
+cap "a_n712_n2272#" "nor3_compacto_2/GND" 0.501798
+cap "nor3_compacto_2/C" "nor3_compacto_2/VDD" -0.0154768
+cap "a_n980_n2560#" "nor3_compacto_2/A" 1.54433
+cap "nor3_compacto_2/A" "Y4" -0.0151375
+cap "nor3_compacto_1/B" "nor3_compacto_2/A" 1.41841
+cap "a_n980_n2560#" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.0154123
+cap "a_n712_n2272#" "a_1166_n2546#" -0.0298996
+cap "nor3_compacto_2/C" "a_1166_n2546#" -0.0104651
+cap "a_n980_n2560#" "Y0" 2.01796
+cap "a_n980_n2560#" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.00512396
+cap "a_36_n2262#" "nor3_compacto_2/A" -0.0154386
+cap "a_n980_n2560#" "a_n928_n2274#" 1.42109e-14
+cap "Y0" "Y4" 0.505379
+cap "nor3_compacto_1/B" "Y0" 2.57111
+cap "nor3_compacto_1/B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.0085904
+cap "a_n980_n2560#" "nor3_compacto_2/VDD" 1.86148
+cap "a_n980_n2560#" "nor3_compacto_2/GND" 2.74292
+cap "nor3_compacto_1/B" "a_n928_n2274#" 0.0362527
+cap "nor3_compacto_2/VDD" "Y4" 0.080262
+cap "nor3_compacto_2/GND" "Y4" 1.13687e-13
+cap "nor3_compacto_2/VDD" "nor3_compacto_1/B" 1.57873
+cap "nor3_compacto_2/GND" "nor3_compacto_1/B" 3.63766
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_36_n2262#" 0.0879974
+cap "nor3_compacto_2/GND" "a_36_n2262#" 0.0370127
+cap "nor3_compacto_2/VDD" "a_36_n2262#" 0.0886185
+cap "a_n980_n2560#" "a_1166_n2546#" -0.0105699
+cap "a_1166_n2546#" "Y4" -0.0101283
+cap "a_n928_n2274#" "nor3_compacto_2/A" -0.0315314
+cap "a_1166_n2546#" "a_36_n2262#" -0.0105983
+cap "nor3_compacto_2/VDD" "nor3_compacto_2/A" 0.478978
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_n928_n2274#" 0.0879974
+cap "Y0" "a_n928_n2274#" 0.391496
+cap "nor3_compacto_2/VDD" "Y0" 0.350265
+cap "a_n712_n2272#" "nor3_compacto_2/C" 0.068395
+cap "nor3_compacto_2/GND" "a_n928_n2274#" 0.512799
+cap "nor3_compacto_2/VDD" "a_n928_n2274#" 0.0886185
+cap "nor3_compacto_2/GND" "nor3_compacto_2/VDD" 1.85976
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "a_n712_n2272#" 0.0671701
+cap "a_n980_n2560#" "Y1" 0.810175
+cap "Y1" "nor3_compacto_1/B" 1.08318
+cap "nor3_compacto_2/VDD" "a_1166_n2546#" -0.0391292
+cap "a_n980_n2560#" "nor3_compacto_2/C" 0.462169
+cap "Y1" "a_36_n2262#" 0.391496
+cap "nor3_compacto_2/C" "Y4" -0.269346
+cap "a_n712_n2272#" "nor3_compacto_1/B" -0.394938
+cap "nor3_compacto_2/C" "nor3_compacto_1/B" 1.75494
+cap "a_36_n2262#" "a_n980_n2560#" 3.55271e-15
+cap "a_1214_n2262#" "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.0671701
+cap "nor3_compacto_3/VDD" "nor3_compacto_2/C" -0.0589848
+cap "nor3_compacto_2/C" "Y5" -0.0211768
+cap "nor3_compacto_2/C" "a_998_n2264#" -0.0509157
+cap "nor3_compacto_3/A" "a_n980_n2560#" 0.788159
+cap "nor3_compacto_2/C" "nor3_compacto_3/B" 1.13243
+cap "a_252_n2260#" "Y1" 0.43622
+cap "nor3_compacto_3/GND" "a_n980_n2560#" 3.10919
+cap "a_n980_n2560#" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.0014385
+cap "nor3_compacto_3/C" "a_n980_n2560#" 0.526658
+cap "a_36_n2262#" "nor3_compacto_3/B" -0.015439
+cap "nor3_compacto_1/B" "a_n980_n2560#" 0.621209
+cap "Y6" "Y2" 0.505379
+cap "nor3_compacto_3/A" "nor3_compacto_3/VDD" 0.308175
+cap "nor3_compacto_2/C" "a_252_n2260#" -0.0511323
+cap "nor3_compacto_3/GND" "nor3_compacto_3/VDD" 0.947605
+cap "nor3_compacto_3/A" "Y5" -0.0144498
+cap "nor3_compacto_3/A" "a_998_n2264#" -0.0312952
+cap "nor3_compacto_3/GND" "a_998_n2264#" 0.512799
+cap "nor3_compacto_3/C" "nor3_compacto_3/VDD" 0.0138759
+cap "nor3_compacto_3/A" "nor3_compacto_3/B" -0.0196165
+cap "a_1214_n2262#" "nor3_compacto_3/VDD" 0.079384
+cap "a_n980_n2560#" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.000554606
+cap "nor3_compacto_1/B" "nor3_compacto_3/VDD" 0.0732691
+cap "nor3_compacto_3/C" "Y5" -0.0797836
+cap "nor3_compacto_3/GND" "nor3_compacto_3/B" 1.71543
+cap "nor3_compacto_3/C" "nor3_compacto_3/B" -0.0106229
+cap "a_1214_n2262#" "nor3_compacto_3/B" -0.310706
+cap "nor3_compacto_1/B" "nor3_compacto_3/B" -0.0105964
+cap "nor3_compacto_3/A" "a_252_n2260#" -0.0312551
+cap "nor3_compacto_3/GND" "a_252_n2260#" 0.501798
+cap "nor3_compacto_3/C" "a_252_n2260#" 0.0810708
+cap "a_252_n2260#" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.0671701
+cap "nor3_compacto_1/B" "a_252_n2260#" -0.0255265
+cap "Y2" "a_n980_n2560#" 1.9718
+cap "nor3_compacto_2/C" "a_36_n2262#" -0.000943143
+cap "nor3_compacto_3/C" "Y1" 2.50041
+cap "nor3_compacto_1/B" "Y1" 1.29361
+cap "nor3_compacto_3/VDD" "Y6" 0.080262
+cap "nor3_compacto_3/A" "nor3_compacto_2/C" -0.0208111
+cap "nor3_compacto_3/VDD" "Y2" 0.350265
+cap "nor3_compacto_3/GND" "nor3_compacto_2/C" 0.352974
+cap "Y2" "a_998_n2264#" 0.391496
+cap "Y6" "nor3_compacto_3/B" -0.0337776
+cap "nor3_compacto_3/A" "a_36_n2262#" -0.0167978
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "a_n980_n2560#" 0.00216914
+cap "nor3_compacto_3/C" "nor3_compacto_2/C" -0.0178604
+cap "Y2" "nor3_compacto_3/B" 1.96687
+cap "a_1214_n2262#" "nor3_compacto_2/C" -0.0631303
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_n980_n2560#" 0.00794413
+cap "nor3_compacto_1/B" "nor3_compacto_2/C" -0.00776573
+cap "nor3_compacto_3/GND" "a_36_n2262#" 0.475787
+cap "nor3_compacto_1/B" "a_36_n2262#" 0.049524
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_998_n2264#" 0.0879974
+cap "nor3_compacto_3/A" "nor3_compacto_3/C" 0.270359
+cap "a_1214_n2262#" "nor3_compacto_3/A" -0.0313929
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/B" 0.00178168
+cap "a_1214_n2262#" "nor3_compacto_3/GND" 0.501798
+cap "nor3_compacto_3/GND" "nor3_compacto_3/C" 2.87534
+cap "nor3_compacto_3/A" "nor3_compacto_1/B" -0.0208111
+cap "nor3_compacto_3/GND" "nor3_compacto_1/B" 1.28378
+cap "nor3_compacto_1/B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.00178168
+cap "nor3_compacto_3/VDD" "a_n980_n2560#" 1.6477
+cap "nor3_compacto_3/B" "a_n980_n2560#" 0.523226
+cap "nor3_compacto_2/C" "Y6" -0.110392
+cap "nor3_compacto_1/B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.000256705
+cap "nor3_compacto_2/C" "Y2" 0.652611
+cap "nor3_compacto_3/VDD" "Y5" 0.080262
+cap "nor3_compacto_3/VDD" "a_998_n2264#" 0.0886185
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/B" -0.0248399
+cap "nor3_compacto_3/B" "a_998_n2264#" 0.0232026
+cap "nor3_compacto_3/B" "Y5" -0.0108353
+cap "nor3_compacto_3/A" "Y6" -0.0146407
+cap "a_n980_n2560#" "Y1" 1.1568
+cap "nor3_compacto_3/VDD" "a_252_n2260#" 0.079384
+cap "nor3_compacto_3/C" "Y2" 0.59613
+cap "a_1214_n2262#" "Y2" 0.43622
+cap "a_252_n2260#" "nor3_compacto_3/B" -0.0261954
+cap "nor3_compacto_2/C" "a_n980_n2560#" 0.516884
+cap "Y5" "Y1" 0.505379
+cap "nor3_compacto_3/VDD" "a_1960_n2262#" 0.0886185
+cap "Y3" "a_n980_n2560#" 0.542799
+cap "nor3_compacto_3/B" "a_n980_n2560#" -0.0424206
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/C" 0.0254705
+cap "a_2176_n2260#" "nor3_compacto_3/GND" 0.501798
+cap "nor3_compacto_3/GND" "VDD" 0.956886
+cap "nor3_compacto_3/GND" "nor3_compacto_3/B" 3.03581
+cap "a_n980_n2560#" "nor3_compacto_3/A" 0.799853
+cap "nor3_compacto_3/VDD" "Y7" 0.080262
+cap "nor3_compacto_3/C" "Y7" -0.1526
+cap "a_2176_n2260#" "Y3" 0.43622
+cap "a_1960_n2262#" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.0879974
+cap "VDD" "Y3" 0.350265
+cap "a_2176_n2260#" "nor3_compacto_3/B" -0.0502837
+cap "nor3_compacto_3/B" "Y3" 2.7523
+cap "nor3_compacto_3/VDD" "a_n980_n2560#" 0.264491
+cap "a_1960_n2262#" "nor3_compacto_3/GND" 0.512799
+cap "VDD" "nor3_compacto_3/B" -0.0891895
+cap "nor3_compacto_3/GND" "nor3_compacto_3/C" 3.42781
+cap "nor3_compacto_3/B" "nor3_compacto_3/A" 1.404
+cap "VDD" "nor3_compacto_3/A" 0.319663
+cap "a_1960_n2262#" "Y3" 0.391496
+cap "a_2176_n2260#" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.0671701
+cap "a_2176_n2260#" "nor3_compacto_3/VDD" 0.079384
+cap "nor3_compacto_3/B" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.0154477
+cap "a_1960_n2262#" "nor3_compacto_3/B" -0.0480479
+cap "nor3_compacto_3/C" "Y3" 3.68282
+cap "nor3_compacto_3/VDD" "VDD" -0.033454
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/B" 0.109311
+cap "a_n980_n2560#" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.00359186
+cap "a_2176_n2260#" "nor3_compacto_3/C" -0.109697
+cap "nor3_compacto_3/B" "nor3_compacto_3/C" 0.284626
+cap "nor3_compacto_3/GND" "a_n980_n2560#" 0.709893
+cap "VDD" "nor3_compacto_3/C" -2.84217e-14
+cap "Y3" "Y7" 0.505379
+cap "nor3_compacto_3/C" "nor3_compacto_3/A" 0.289782
+cap "nor3_compacto_2/VDD" "A" 189.452
+cap "Y1" "nor3_compacto_2/GND" 1.0531
+cap "B" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 133.82
+cap "nor3_compacto_2/VDD" "inverter_compacto_0/OUT" 64.3596
+cap "B" "nor3_compacto_2/GND" 57.4651
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_2/GND" 0.0629505
+cap "Y1" "C" 11.0567
+cap "B" "a_n712_n2272#" 0.00510463
+cap "Y1" "Y0" 1.62605
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "C" 5.36584
+cap "B" "C" 13.7909
+cap "B" "Y0" 103.678
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y0" 0.0146996
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_n928_n2274#" 0.0208333
+cap "nor3_compacto_2/VDD" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 10.6458
+cap "nor3_compacto_2/VDD" "nor3_compacto_2/GND" 75.8996
+cap "nor3_compacto_2/GND" "a_n928_n2274#" 0.431975
+cap "Y1" "inverter_compacto_1/OUT" 0.00198915
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "inverter_compacto_1/OUT" 35.85
+cap "B" "inverter_compacto_1/OUT" 0.974367
+cap "nor3_compacto_2/VDD" "C" 45.5681
+cap "nor3_compacto_2/VDD" "Y0" 48.5303
+cap "Y0" "a_n928_n2274#" 0.386046
+cap "nor3_compacto_1/C" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.000820839
+cap "A" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.173593
+cap "Y4" "nor3_compacto_2/GND" 0.00771932
+cap "A" "nor3_compacto_1/C" -0.133161
+cap "nor3_compacto_2/VDD" "inverter_compacto_1/OUT" 77.9188
+cap "inverter_compacto_0/OUT" "nor3_compacto_1/C" -0.481405
+cap "A" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 69.2843
+cap "inverter_compacto_0/OUT" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.0604948
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "C" 0.52227
+cap "A" "nor3_compacto_2/B" -0.00280021
+cap "A" "inverter_compacto_0/OUT" 18.5186
+cap "C" "Y4" 0.00782221
+cap "Y4" "Y0" 0.430012
+cap "C" "Y2" 0.0992884
+cap "B" "Y1" 9.27948
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y1" -0.753146
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_1/C" 0.000579514
+cap "B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 14.9413
+cap "nor3_compacto_1/C" "nor3_compacto_2/GND" 0.243213
+cap "A" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 121.586
+cap "inverter_compacto_0/OUT" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.0660019
+cap "A" "nor3_compacto_2/GND" 2.64366
+cap "nor3_compacto_2/B" "nor3_compacto_2/GND" 0.0022183
+cap "inverter_compacto_0/OUT" "nor3_compacto_2/GND" 81.0281
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "C" 1.59361
+cap "C" "nor3_compacto_1/C" 1.25492
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "Y0" 0.00258405
+cap "C" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 11.5408
+cap "Y0" "nor3_compacto_1/C" 0.09225
+cap "nor3_compacto_2/VDD" "Y1" 0.770511
+cap "A" "C" 24.1955
+cap "C" "inverter_compacto_0/OUT" 1.03076
+cap "B" "a_n928_n2274#" 0.3647
+cap "nor3_compacto_2/VDD" "B" 77.1833
+cap "nor3_compacto_2/VDD" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 6.23098
+cap "A" "Y0" 84.6563
+cap "inverter_compacto_0/OUT" "Y0" 17.8044
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "inverter_compacto_1/OUT" 0.0023188
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_2/GND" 0.00669287
+cap "inverter_compacto_1/OUT" "nor3_compacto_1/C" 0.0287895
+cap "inverter_compacto_1/OUT" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 57.2368
+cap "A" "inverter_compacto_1/OUT" 4.05059
+cap "a_36_n2262#" "Y1" 0.386046
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_36_n2262#" 0.0208333
+cap "C" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 3.71676
+cap "a_n712_n2272#" "nor3_compacto_2/GND" 0.433923
+cap "C" "nor3_compacto_2/GND" 42.5907
+cap "Y0" "nor3_compacto_2/GND" 43.7549
+cap "B" "Y4" 0.00257785
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "inverter_compacto_1/OUT" 1.87269
+cap "a_n712_n2272#" "C" 0.366973
+cap "a_n712_n2272#" "Y0" 0.428064
+cap "inverter_compacto_1/OUT" "nor3_compacto_2/GND" -0.189981
+cap "C" "Y0" 62.5859
+cap "Y1" "nor3_compacto_1/C" 0.00919375
+cap "C" "inverter_compacto_1/OUT" 4.71362
+cap "Y1" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.000400634
+cap "B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 1.01677
+cap "B" "nor3_compacto_1/C" 1.39678
+cap "Y0" "inverter_compacto_1/OUT" 38.9728
+cap "Y1" "A" 15.6887
+cap "B" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 63.8003
+cap "Y1" "inverter_compacto_0/OUT" 1.16528
+cap "B" "A" 33.0249
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "A" 41.0523
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "inverter_compacto_0/OUT" 0.0283395
+cap "B" "inverter_compacto_0/OUT" 8.54443
+cap "nor3_compacto_2/VDD" "nor3_compacto_1/C" -0.195493
+cap "nor3_compacto_2/VDD" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 12.4484
+cap "Y1" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.000290965
+cap "Y2" "C" 61.3728
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/C" 0.157323
+cap "nor3_compacto_3/VDD" "Y0" 0.00990578
+cap "nor3_compacto_3/B" "Y2" 147.06
+cap "Y1" "Y0" 0.380855
+cap "Y6" "nor3_compacto_3/GND" 0.00771932
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y3" 0.000291764
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/C" 13.7233
+cap "B" "C" 8.09184
+cap "B" "nor3_compacto_3/B" 6.31383
+cap "nor3_compacto_3/C" "Y1" 60.4436
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "C" 10.212
+cap "Y6" "Y2" 0.430012
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/B" 73.8571
+cap "Y3" "A" 0.00542496
+cap "nor3_compacto_3/VDD" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 5.7138
+cap "inverter_compacto_0/OUT" "nor3_compacto_3/C" -0.684103
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/C" 0.0015191
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "A" 68.5127
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "C" 9.66568
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/B" 85.8502
+cap "Y3" "Y2" 1.01295
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/GND" 0.573885
+cap "inverter_compacto_0/OUT" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.303306
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "C" 1.61912
+cap "nor3_compacto_3/C" "Y0" 1.13074
+cap "nor3_compacto_3/VDD" "C" 52.0521
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/B" 108.74
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y2" -0.376573
+cap "nor3_compacto_3/GND" "A" 3.58074
+cap "Y1" "C" 17.8877
+cap "a_998_n2264#" "nor3_compacto_3/B" 0.365822
+cap "nor3_compacto_3/B" "Y1" 50.9374
+cap "Y2" "A" 82.1796
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/C" 0.000372947
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "B" 1.30893
+cap "inverter_compacto_0/OUT" "C" 1.05688
+cap "inverter_compacto_0/OUT" "nor3_compacto_3/B" 0.0956951
+cap "nor3_compacto_3/GND" "Y2" 27.8764
+cap "B" "A" 7.45742
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "A" 67.4455
+cap "nor3_compacto_3/B" "Y0" 0.119775
+cap "Y5" "nor3_compacto_3/GND" 0.00771932
+cap "B" "nor3_compacto_3/GND" 7.86642
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/GND" 0.321258
+cap "a_1214_n2262#" "C" 0.323063
+cap "nor3_compacto_3/B" "a_1214_n2262#" 0.00524832
+cap "Y3" "Y1" 0.000247432
+cap "nor3_compacto_3/C" "C" 3.45099
+cap "B" "Y2" 0.377744
+cap "nor3_compacto_3/B" "nor3_compacto_3/C" 12.7476
+cap "B" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.00152845
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "A" 67.2964
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "C" 1.7968
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/VDD" 11.5411
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_998_n2264#" 0.0208333
+cap "a_252_n2260#" "nor3_compacto_3/GND" 0.433923
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "C" 2.71227
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y1" 0.0562327
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/GND" 0.321449
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/B" 35.8264
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "A" 0.00105476
+cap "B" "Y5" 0.00257785
+cap "nor3_compacto_3/VDD" "A" 82.031
+cap "B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 17.0202
+cap "A" "Y1" 77.3408
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/GND" 0.322884
+cap "a_998_n2264#" "nor3_compacto_3/GND" 0.431975
+cap "nor3_compacto_3/GND" "Y1" 41.4165
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "Y2" 0.00259963
+cap "B" "a_252_n2260#" 0.00533378
+cap "inverter_compacto_0/OUT" "A" 0.285951
+cap "nor3_compacto_3/VDD" "Y2" 31.6772
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "B" 0.871307
+cap "a_998_n2264#" "Y2" 0.386046
+cap "nor3_compacto_3/B" "C" 73.4601
+cap "Y2" "Y1" 2.01761
+cap "Y3" "nor3_compacto_3/C" 0.00170287
+cap "inverter_compacto_0/OUT" "nor3_compacto_3/GND" 0.0559907
+cap "a_36_n2262#" "nor3_compacto_3/GND" 0.431975
+cap "A" "Y0" 0.00150285
+cap "B" "nor3_compacto_3/VDD" 25.8882
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/C" 0.0150757
+cap "Y5" "Y1" 0.430012
+cap "inverter_compacto_0/OUT" "Y2" 0.294599
+cap "B" "Y1" 26.1277
+cap "Y6" "C" 0.00257785
+cap "nor3_compacto_3/VDD" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 13.708
+cap "nor3_compacto_3/GND" "Y0" 0.0163001
+cap "Y6" "nor3_compacto_3/B" 0.00257785
+cap "nor3_compacto_3/C" "A" 40.6379
+cap "nor3_compacto_3/GND" "a_1214_n2262#" 0.433923
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "A" 0.00153419
+cap "B" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.718854
+cap "B" "inverter_compacto_0/OUT" 1.37862
+cap "nor3_compacto_3/GND" "nor3_compacto_3/C" 47.8098
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/VDD" 13.2895
+cap "inverter_compacto_0/OUT" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.212747
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "A" 28.5607
+cap "a_36_n2262#" "B" 0.366508
+cap "a_252_n2260#" "Y1" 0.428064
+cap "Y3" "C" 6.78894
+cap "Y3" "nor3_compacto_3/B" 4.59588
+cap "Y2" "a_1214_n2262#" 0.428064
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "Y1" 0.0319775
+cap "nor3_compacto_3/C" "Y2" 4.59965
+cap "B" "Y0" 1.3728
+cap "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/C" 0.00104399
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/GND" 0.159851
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y2" 0.034621
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "C" 11.0789
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/B" 73.6562
+cap "nor3_compacto_3/VDD" "Y1" 46.1582
+cap "Y5" "nor3_compacto_3/C" 0.00257785
+cap "B" "nor3_compacto_3/C" 19.3349
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/C" 4.75431
+cap "A" "C" 35.1577
+cap "nor3_compacto_3/B" "A" 19.9865
+cap "inverter_compacto_0/OUT" "Y1" 0.0184269
+cap "B" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 18.8927
+cap "nor3_compacto_3/GND" "C" 52.3366
+cap "nor3_compacto_3/B" "nor3_compacto_3/GND" 59.8612
+cap "a_252_n2260#" "nor3_compacto_3/C" 0.323063
+cap "VDD" "nor3_compacto_3/A" 1.82629
+cap "nor3_compacto_3/A" "a_n980_n2560#" 0.285997
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "a_1960_n2262#" 0.0208333
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y2" 0.0197981
+cap "nor3_compacto_3/VDD" "Y2" 14.9628
+cap "nor3_compacto_3/B" "a_1960_n2262#" 0.375338
+cap "nor3_compacto_3/C" "nor3_compacto_3/GND" 37.003
+cap "Y3" "nor3_compacto_3/A" 9.17792
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/A" 0.0470979
+cap "a_2176_n2260#" "nor3_compacto_3/C" 0.323063
+cap "nor3_compacto_3/B" "Y2" 2.40758
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/C" 23.4506
+cap "a_2176_n2260#" "nor3_compacto_3/GND" 0.433923
+cap "nor3_compacto_2/C" "nor3_compacto_3/C" -0.945071
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/C" 3.52054
+cap "Y3" "a_n980_n2560#" 0.267814
+cap "VDD" "Y3" 1.45998
+cap "nor3_compacto_3/B" "nor3_compacto_3/C" 21.7678
+cap "nor3_compacto_3/A" "Y2" 7.81035
+cap "Y7" "Y3" 0.430012
+cap "nor3_compacto_2/C" "nor3_compacto_3/GND" -1.00854
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/GND" 2.77121
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/GND" 7.66569
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/C" 0.542824
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/C" 19.2709
+cap "nor3_compacto_3/B" "nor3_compacto_3/GND" 5.89395
+cap "nor3_compacto_3/A" "nor3_compacto_3/C" 3.44341
+cap "a_2176_n2260#" "nor3_compacto_3/B" 0.00640581
+cap "nor3_compacto_3/VDD" "nor3_compacto_2/C" 0.107966
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/VDD" 3.89795
+cap "a_1960_n2262#" "Y3" 0.386046
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/GND" 4.2708
+cap "Y3" "Y2" 0.99961
+cap "nor3_compacto_3/B" "nor3_compacto_2/C" 3.55925
+cap "nor3_compacto_3/A" "nor3_compacto_3/GND" -1.77161
+cap "nor3_compacto_3/B" "nor3_compacto_3/VDD" 134.906
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/B" 140.622
+cap "nor3_compacto_3/VDD" "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.0020929
+cap "VDD" "nor3_compacto_3/C" 0.853961
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/VDD" 0.0329223
+cap "nor3_compacto_3/B" "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 1.86675
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_2/C" 0.00127804
+cap "Y7" "nor3_compacto_3/C" 0.00257785
+cap "nor3_compacto_3/A" "nor3_compacto_3/VDD" 50.4735
+cap "nor3_compacto_3/GND" "a_n980_n2560#" 0.0443585
+cap "nor3_compacto_3/GND" "Y1" 0.00820395
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/C" 0.711636
+cap "Y3" "nor3_compacto_3/C" 73.7693
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/A" 14.1124
+cap "nor3_compacto_3/A" "nor3_compacto_2/C" 6.58057
+cap "VDD" "nor3_compacto_3/GND" 7.0232
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/B" 95.5062
+cap "nor3_compacto_3/B" "nor3_compacto_3/A" 34.1509
+cap "Y7" "nor3_compacto_3/GND" 0.00771932
+cap "nor3_compacto_3/A" "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.0326768
+cap "Y3" "nor3_compacto_3/GND" 195.62
+cap "a_2176_n2260#" "Y3" 0.428064
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "VDD" 0.0255255
+cap "nor3_compacto_3/C" "Y2" 2.56661
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/A" 1.21837
+cap "nor3_compacto_3/B" "Y1" 0.309595
+cap "a_1960_n2262#" "nor3_compacto_3/GND" 0.431975
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/VDD" 0.0308462
+cap "Y3" "nor3_compacto_3/VDD" -0.136766
+cap "VDD" "nor3_compacto_3/B" 0.898806
+cap "nor3_compacto_3/GND" "Y2" 15.0411
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "Y3" -0.376573
+cap "Y7" "nor3_compacto_3/B" 0.00257785
+cap "nor3_compacto_3/B" "Y3" 42.455
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/B" 2.82586
+cap "A" "inverter_compacto_0/OUT" 22.7931
+cap "A" "nor3_compacto_2/GND" 2.78585
+cap "nor3_compacto_2/VDD" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 11.8815
+cap "A" "Y1" 0.0412673
+cap "B" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.191275
+cap "nor3_compacto_2/VDD" "Y0" 6.41099
+cap "nor3_compacto_2/VDD" "A" 22.0087
+cap "B" "inverter_compacto_1/OUT" 0.0623914
+cap "nor3_compacto_2/GND" "inverter_compacto_0/OUT" 0.247839
+cap "B" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 0.301912
+cap "C" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 2.20993
+cap "A" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.379954
+cap "nor3_compacto_2/VDD" "inverter_compacto_0/OUT" 23.7602
+cap "nor3_compacto_2/GND" "Y1" 0.0633233
+cap "nor3_compacto_2/VDD" "nor3_compacto_2/GND" -1.32868
+cap "A" "inverter_compacto_1/OUT" 2.77957
+cap "B" "A" 26.3033
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "A" 0.0249271
+cap "C" "Y0" 1.92055
+cap "A" "C" 1.55311
+cap "inverter_compacto_1/OUT" "inverter_compacto_0/OUT" 0.0583677
+cap "B" "inverter_compacto_0/OUT" 0.0522781
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_2/GND" 0.195207
+cap "nor3_compacto_2/GND" "inverter_compacto_1/OUT" 40.1526
+cap "B" "nor3_compacto_2/GND" 6.77349
+cap "nor3_compacto_2/VDD" "nor3_compacto_0/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 11.5514
+cap "nor3_compacto_2/GND" "C" 28.0085
+cap "nor3_compacto_2/VDD" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 7.21112
+cap "nor3_compacto_2/VDD" "inverter_compacto_1/OUT" -1.84912
+cap "B" "nor3_compacto_2/VDD" 1.06525
+cap "nor3_compacto_2/VDD" "C" 15.4981
+cap "nor3_compacto_3/B" "nor3_compacto_3/C" 3.12391
+cap "nor3_compacto_3/VDD" "C" 16.8591
+cap "nor3_compacto_3/VDD" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 5.29404
+cap "nor3_compacto_3/B" "B" 15.3575
+cap "nor3_compacto_3/B" "nor3_compacto_3/VDD" 15.9049
+cap "nor3_compacto_3/GND" "C" 66.2814
+cap "nor3_compacto_3/B" "nor3_compacto_3/GND" 63.7356
+cap "Y2" "C" 0.0562691
+cap "A" "nor3_compacto_3/C" 0.0147667
+cap "inverter_compacto_0/OUT" "C" 8.26088
+cap "A" "B" 24.0766
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/VDD" 12.7336
+cap "A" "nor3_compacto_3/VDD" 3.45922
+cap "Y1" "C" 0.00941037
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "inverter_compacto_0/OUT" 0.45096
+cap "nor3_compacto_3/B" "inverter_compacto_0/OUT" 51.6783
+cap "nor3_compacto_3/C" "B" -0.0995516
+cap "nor3_compacto_1/C" "nor3_compacto_3/VDD" 3.56106
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/C" 4.65832
+cap "A" "nor3_compacto_3/GND" 4.56621
+cap "nor3_compacto_3/GND" "nor3_compacto_3/C" 12.0892
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "C" 0.75484
+cap "nor3_compacto_3/VDD" "B" 18.3703
+cap "Y2" "nor3_compacto_3/C" 0.0836303
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/VDD" 12.358
+cap "nor3_compacto_3/GND" "B" 5.58395
+cap "A" "inverter_compacto_0/OUT" 27.5594
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/GND" 0.677744
+cap "nor3_compacto_3/GND" "nor3_compacto_3/VDD" -11.827
+cap "A" "Y1" 0.0118495
+cap "Y2" "nor3_compacto_3/VDD" 6.77625
+cap "nor3_compacto_3/C" "inverter_compacto_0/OUT" 0.0339506
+cap "nor3_compacto_3/B" "C" 24.5969
+cap "inverter_compacto_0/OUT" "B" 56.2015
+cap "nor3_compacto_3/VDD" "inverter_compacto_0/OUT" 30.4369
+cap "nor3_compacto_3/VDD" "Y1" 6.85499
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/C" 0.267321
+cap "nor3_compacto_3/GND" "inverter_compacto_0/OUT" 21.1134
+cap "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "C" 0.00941037
+cap "A" "C" 1.66949
+cap "nor3_compacto_2/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" "nor3_compacto_3/VDD" 12.5824
+cap "A" "nor3_compacto_1/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 0.509308
+cap "nor3_compacto_1/C" "C" 0.104481
+cap "A" "nor3_compacto_3/B" 2.90389
+cap "nor3_compacto_3/C" "C" 6.07173
+cap "B" "C" 8.53762
+cap "nor3_compacto_3/GND" "nor3_compacto_3/C" 0.443833
+cap "nor3_compacto_3/GND" "nor3_compacto_3/VDD" 17.4349
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/C" 13.6024
+cap "nor3_compacto_3/GND" "nor3_compacto_3/B" 0.257081
+cap "nor3_compacto_3/GND" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" 2.8914
+cap "C" "nor3_compacto_3/C" 0.948724
+cap "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_0/S" "nor3_compacto_3/VDD" 5.22295
+cap "nor3_compacto_3/C" "nor3_compacto_3/A" 0.0442562
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/B" -2.05687
+cap "nor3_compacto_3/VDD" "nor3_compacto_3/A" -0.226223
+cap "nor3_compacto_3/GND" "Y3" 2.67993
+cap "Y3" "nor3_compacto_3/C" 3.89214
+cap "nor3_compacto_3/GND" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 4.81271
+cap "inverter_compacto_1/OUT" "nor3_compacto_3/C" 0.218872
+cap "nor3_compacto_3/C" "nor3_compacto_3/sky130_fd_pr__pfet_01v8_UV3ZF5_1/S" 4.08447
+merge "nor3_compacto_1/Y" "Y1" -217.504 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_0/IN" "A" -741.304 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8340 -856 0 0 0 0 0 0 0 0 0 0
+merge "A" "nor3_compacto_3/A"
+merge "nor3_compacto_3/A" "nor3_compacto_0/A"
+merge "nor3_compacto_0/A" "nor3_compacto_1/A"
+merge "nor3_compacto_1/A" "nor3_compacto_2/A"
+merge "nor3_compacto_2/A" "m1_n1008_n920#"
+merge "inverter_compacto_0/GND" "inverter_compacto_1/GND" -1754.08 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27656 -1776 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_1/GND" "inverter_compacto_2/GND"
+merge "inverter_compacto_2/GND" "nor3_compacto_3/GND"
+merge "nor3_compacto_3/GND" "nor3_compacto_0/GND"
+merge "nor3_compacto_0/GND" "nor3_compacto_1/GND"
+merge "nor3_compacto_1/GND" "nor3_compacto_2/GND"
+merge "nor3_compacto_2/GND" "GND"
+merge "inverter_compacto_2/OUT" "nor3_compacto_3/C" -442.944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2040 -196 -11100 -620 0 0 0 0 0 0 0 0
+merge "nor3_compacto_3/C" "nor3_compacto_1/C"
+merge "nor3_compacto_1/C" "a_428_n2544#"
+merge "inverter_compacto_2/IN" "C" -582.237 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1620 -168 -11520 -648 0 0 0 0 0 0 0 0
+merge "C" "nor3_compacto_0/C"
+merge "nor3_compacto_0/C" "nor3_compacto_2/C"
+merge "nor3_compacto_2/C" "a_n536_n2556#"
+merge "inverter_compacto_0/VDD" "inverter_compacto_1/VDD" -2753.27 0 0 0 0 -362196 -2676 0 0 -10000 -400 -19488 -788 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16880 -1044 -106652 -3870 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_1/VDD" "inverter_compacto_2/VDD"
+merge "inverter_compacto_2/VDD" "nor3_compacto_3/VDD"
+merge "nor3_compacto_3/VDD" "nor3_compacto_0/VDD"
+merge "nor3_compacto_0/VDD" "nor3_compacto_1/VDD"
+merge "nor3_compacto_1/VDD" "nor3_compacto_2/VDD"
+merge "nor3_compacto_2/VDD" "VDD"
+merge "inverter_compacto_0/OUT" "a_n980_n2560#" -232.166 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1920 -188 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_1/OUT" "nor3_compacto_3/B" -820.63 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2160 -204 -11424 -656 0 0 0 0 0 0 0 0
+merge "nor3_compacto_3/B" "nor3_compacto_2/B"
+merge "nor3_compacto_2/B" "a_1166_n2546#"
+merge "inverter_compacto_1/IN" "B" -545.259 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1500 -160 -11928 -680 0 0 0 0 0 0 0 0
+merge "B" "nor3_compacto_0/B"
+merge "nor3_compacto_0/B" "nor3_compacto_1/B"
+merge "nor3_compacto_1/B" "a_n760_n2556#"
+merge "nor3_compacto_2/Y" "Y2" -217.337 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nor3_compacto_0/Y" "Y0" -216.859 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nor3_compacto_3/Y" "Y3" -204.46 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

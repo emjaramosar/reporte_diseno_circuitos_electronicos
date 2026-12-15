@@ -1,0 +1,146 @@
+* NGSPICE file created from nor4.ext - technology: sky130A
+
+.subckt nor4 A B Y C D VDD GND
+X0 nmos1/S.t0 nmos1/G.t0 nmos1/D.t0 GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X1 nmos2/S.t0 nmos2/G.t0 nmos2/D.t0 GND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.68 l=0.15
+X2 nmos3/S.t0 nmos3/G.t0 nmos3/D.t0 GND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.68 l=0.15
+X3 nmos4/S.t0 nmos4/G.t0 nmos4/D.t0 GND sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.68 l=0.15
+X4 pmos1/S.t0 pmos1/G.t0 pmos1/D.t0 VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X5 pmos3/S.t0 pmos3/G.t0 pmos3/D.t0 VDD sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.68 l=0.15
+X6 pmos2/S.t0 pmos2/G.t0 pmos2/D.t0 VDD sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.68 l=0.15
+X7 pmos4/S.t0 pmos4/G.t0 pmos4/D.t0 VDD sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.68 l=0.15
+C0 VDD pmos2/D 0.21566f
+C1 D B 0
+C2 D A 0
+C3 D pmos4/D 0.03674f
+C4 B pmos2/D 0.03789f
+C5 A pmos2/D 0.03617f
+C6 B VDD 0.09388f
+C7 D C 0.0549f
+C8 Y D 0.19666f
+C9 VDD pmos4/D 0.069f
+C10 A VDD 0.13696f
+C11 Y pmos2/D 0.01556f
+C12 pmos2/D pmos3/D 0.14533f
+C13 VDD C 0.09377f
+C14 B A 0.05464f
+C15 Y VDD 0.07014f
+C16 VDD pmos3/D 0.06902f
+C17 B C 0.05599f
+C18 Y B 0.1559f
+C19 B pmos3/D 0.03635f
+C20 A C 0
+C21 pmos4/D C 0.03789f
+C22 Y pmos4/D 0.1596f
+C23 Y A 0.15502f
+C24 pmos4/D pmos3/D 0.14533f
+C25 Y C 0.15885f
+C26 pmos3/D C 0.03635f
+C27 Y pmos3/D 0.01535f
+C28 D VDD 0.09413f
+R0 nmos1/S.n0 GND 37.0005
+R1 nmos1/S.t0 nmos1/S.n0 10.3576
+R2 nmos1/D.n0 Y 37.0005
+R3 nmos1/D.n0 nmos1/D.t0 10.3576
+R4 nmos1/G.n0 A 152
+R5 nmos1/G.t0 nmos1/G.n0 329.368
+R6 nmos2/S.n0 GND 37.0005
+R7 nmos2/S.t0 nmos2/S.n0 10.3576
+R8 nmos2/D.n0 Y 37.0005
+R9 nmos2/D.n0 nmos2/D.t0 10.3576
+R10 nmos2/G.n0 B 152
+R11 nmos2/G.t0 nmos2/G.n0 329.368
+R12 nmos3/S.n0 GND 37.0005
+R13 nmos3/S.t0 nmos3/S.n0 10.3576
+R14 nmos3/D.n0 Y 37.0005
+R15 nmos3/D.n0 nmos3/D.t0 10.3576
+R16 nmos3/G.n0 C 152
+R17 nmos3/G.t0 nmos3/G.n0 329.368
+R18 nmos4/S.n0 GND 37.0005
+R19 nmos4/S.t0 nmos4/S.n0 10.3576
+R20 nmos4/D.n0 Y 37.0005
+R21 nmos4/D.n0 nmos4/D.t0 10.3576
+R22 nmos4/G.n0 D 152
+R23 nmos4/G.t0 nmos4/G.n0 329.368
+R24 pmos1/S.n0 pmos2/D 117.001
+R25 pmos1/S.t0 pmos1/S.n0 17.0035
+R26 pmos1/D.n0 VDD 117.001
+R27 pmos1/D.n0 pmos1/D.t0 17.0035
+R28 pmos1/G.n0 A 152
+R29 pmos1/G.t0 pmos1/G.n0 343.827
+R30 pmos3/S.n0 pmos4/D 117.001
+R31 pmos3/S.t0 pmos3/S.n0 17.0035
+R32 pmos3/D.n0 pmos3/D 117.001
+R33 pmos3/D.n0 pmos3/D.t0 17.0035
+R34 pmos3/G.n0 C 152
+R35 pmos3/G.t0 pmos3/G.n0 343.827
+R36 pmos2/S.n0 pmos3/D 117.001
+R37 pmos2/S.t0 pmos2/S.n0 17.0035
+R38 pmos2/D.n0 pmos2/D 117.001
+R39 pmos2/D.n0 pmos2/D.t0 17.0035
+R40 pmos2/G.n0 B 152
+R41 pmos2/G.t0 pmos2/G.n0 343.827
+R42 pmos4/S.n0 Y 117.001
+R43 pmos4/S.t0 pmos4/S.n0 17.0035
+R44 pmos4/D.n0 pmos4/D 117.001
+R45 pmos4/D.n0 pmos4/D.t0 17.0035
+R46 pmos4/G.n0 D 152
+R47 pmos4/G.t0 pmos4/G.n0 343.827
+C29 Y GND 2.63108f
+C30 D GND 0.49475f
+C31 pmos4/G.n0 GND 0.0425f ; **FLOATING
+C32 pmos4/G.t0 GND 0.05476f ; **FLOATING
+C33 pmos4/D.n0 GND 0.06219f ; **FLOATING
+C34 pmos4/D.t0 GND 0.02073f ; **FLOATING
+C35 pmos4/S.n0 GND 0.06219f ; **FLOATING
+C36 pmos4/S.t0 GND 0.02073f ; **FLOATING
+C37 pmos3/D GND 0.25615f
+C38 B GND 0.44322f
+C39 pmos2/G.n0 GND 0.0425f ; **FLOATING
+C40 pmos2/G.t0 GND 0.05476f ; **FLOATING
+C41 pmos2/D.n0 GND 0.06219f ; **FLOATING
+C42 pmos2/D.t0 GND 0.02073f ; **FLOATING
+C43 pmos2/S.n0 GND 0.06219f ; **FLOATING
+C44 pmos2/S.t0 GND 0.02073f ; **FLOATING
+C45 pmos4/D GND 0.25758f
+C46 C GND 0.44285f
+C47 pmos3/G.n0 GND 0.0425f ; **FLOATING
+C48 pmos3/G.t0 GND 0.05476f ; **FLOATING
+C49 pmos3/D.n0 GND 0.06219f ; **FLOATING
+C50 pmos3/D.t0 GND 0.02073f ; **FLOATING
+C51 pmos3/S.n0 GND 0.06219f ; **FLOATING
+C52 pmos3/S.t0 GND 0.02073f ; **FLOATING
+C53 pmos2/D GND 0.25644f
+C54 A GND 0.49794f
+C55 VDD GND 1.62321f
+C56 pmos1/G.n0 GND 0.0425f ; **FLOATING
+C57 pmos1/G.t0 GND 0.05476f ; **FLOATING
+C58 pmos1/D.n0 GND 0.06219f ; **FLOATING
+C59 pmos1/D.t0 GND 0.02073f ; **FLOATING
+C60 pmos1/S.n0 GND 0.06219f ; **FLOATING
+C61 pmos1/S.t0 GND 0.02073f ; **FLOATING
+C62 nmos4/G.n0 GND 0.01954f ; **FLOATING
+C63 nmos4/G.t0 GND 0.0253f ; **FLOATING
+C64 nmos4/D.n0 GND 0.05474f ; **FLOATING
+C65 nmos4/D.t0 GND 0.01825f ; **FLOATING
+C66 nmos4/S.n0 GND 0.05474f ; **FLOATING
+C67 nmos4/S.t0 GND 0.01825f ; **FLOATING
+C68 nmos3/G.n0 GND 0.01954f ; **FLOATING
+C69 nmos3/G.t0 GND 0.0253f ; **FLOATING
+C70 nmos3/D.n0 GND 0.05474f ; **FLOATING
+C71 nmos3/D.t0 GND 0.01825f ; **FLOATING
+C72 nmos3/S.n0 GND 0.05474f ; **FLOATING
+C73 nmos3/S.t0 GND 0.01825f ; **FLOATING
+C74 nmos2/G.n0 GND 0.01954f ; **FLOATING
+C75 nmos2/G.t0 GND 0.0253f ; **FLOATING
+C76 nmos2/D.n0 GND 0.05474f ; **FLOATING
+C77 nmos2/D.t0 GND 0.01825f ; **FLOATING
+C78 nmos2/S.n0 GND 0.05474f ; **FLOATING
+C79 nmos2/S.t0 GND 0.01825f ; **FLOATING
+C80 nmos1/G.n0 GND 0.01954f ; **FLOATING
+C81 nmos1/G.t0 GND 0.0253f ; **FLOATING
+C82 nmos1/D.n0 GND 0.05474f ; **FLOATING
+C83 nmos1/D.t0 GND 0.01825f ; **FLOATING
+C84 nmos1/S.n0 GND 0.05474f ; **FLOATING
+C85 nmos1/S.t0 GND 0.01825f ; **FLOATING
+.ends

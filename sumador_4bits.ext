@@ -1,0 +1,665 @@
+timestamp 1797241251
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sumador_completo sumador_completo_3 1 0 780 0 1 -6310
+use sumador_completo sumador_completo_2 1 0 7252 0 1 -6418
+use sumador_completo sumador_completo_1 1 0 7274 0 1 776
+use sumador_completo sumador_completo_0 1 0 748 0 1 732
+port "Cout" 15 4422 -5816 4434 -5738 m1
+port "S3" 14 5668 -2284 5680 -2206 m1
+port "B3" 9 830 -2828 842 -2750 m2
+port "A3" 5 524 -1246 536 -1168 m2
+port "S2" 13 12144 -2394 12156 -2316 m1
+port "B2" 8 7304 -2978 7316 -2900 m2
+port "A2" 4 6984 -1356 6996 -1278 m2
+port "S1" 12 12170 4820 12182 4898 m1
+port "B1" 7 7324 4186 7336 4264 m2
+port "A1" 3 7102 5910 7236 5930 m2
+port "S0" 11 5640 4738 5658 4794 m1
+port "Cin" 10 3806 4146 3824 4202 m2
+port "B0" 6 800 4178 818 4234 m2
+port "A0" 2 508 5870 778 5886 m2
+port "GND" 1 11710 -7478 11852 -7458 m1
+port "VDD" 0 258 6560 400 6580 m1
+node "Cout" 0 0 4422 -5816 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S3" 0 0 5668 -2284 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B3" 0 0 830 -2828 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A3" 0 0 524 -1246 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S2" 0 0 12144 -2394 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B2" 0 0 7304 -2978 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A2" 0 0 6984 -1356 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S1" 0 0 12170 4820 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B1" 0 0 7324 4186 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A1" 0 0 7102 5910 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S0" 0 0 5640 4738 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Cin" 0 0 3806 4146 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B0" 0 0 800 4178 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A0" 0 0 508 5870 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_10862_n5912#" 8 4668.55 10862 -5912 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4756 280 19872 800 675228 20802 0 0 0 0 0 0
+node "GND" 68 9460.32 11710 -7478 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 905700 44600 0 0 0 0 0 0 0 0 0 0
+node "m1_10880_1250#" 5 2419.35 10880 1250 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6468 328 25232 896 314304 10274 0 0 0 0 0 0
+node "m1_4362_1194#" 7 4228.11 4362 1194 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5148 288 21384 836 643036 18608 0 0 0 0 0 0
+node "VDD" 64 8882.8 258 6560 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 864788 42024 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_10880_1250#" "GND" 37.3667
+cap "VDD" "GND" 85.4333
+cap "m1_4362_1194#" "GND" 2.19345
+cap "m1_10862_n5912#" "GND" 11.4581
+cap "sumador_completo_3/inverter_compacto_0/IN" "sumador_completo_3/GND" 1.77636e-15
+cap "m1_10862_n5912#" "sumador_completo_3/GND" 0.401802
+cap "sumador_completo_3/GND" "m1_10862_n5912#" 6.96462
+cap "sumador_completo_2/nor2_seguro_0/A" "m1_10862_n5912#" 0.177181
+cap "sumador_completo_2/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "GND" 0.0131065
+cap "m1_10862_n5912#" "GND" -0.567613
+cap "sumador_completo_2/nor2_seguro_0/Y" "GND" 1.79787
+cap "sumador_completo_2/nor2_seguro_0/GND" "GND" 79.7362
+cap "sumador_completo_2/nor2_seguro_0/B" "GND" 0.0142077
+cap "sumador_completo_2/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "m1_10862_n5912#" 0.147413
+cap "sumador_completo_2/nor2_seguro_0/A" "GND" 0.162924
+cap "sumador_completo_2/nor2_seguro_0/Y" "m1_10862_n5912#" 4.31623
+cap "sumador_completo_2/nor2_seguro_0/GND" "m1_10862_n5912#" 0.229804
+cap "sumador_completo_2/nor2_seguro_0/B" "m1_10862_n5912#" 0.0406155
+cap "sumador_completo_2/Cout" "sumador_completo_2/nor2_seguro_0/Y" 1.46895
+cap "sumador_completo_2/Cout" "GND" -0.861885
+cap "sumador_completo_2/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "sumador_completo_2/Cout" 0.579483
+cap "GND" "sumador_completo_2/nor2_seguro_0/GND" 118.645
+cap "GND" "sumador_completo_2/nor2_seguro_0/B" 0.162924
+cap "sumador_completo_2/Cout" "sumador_completo_2/nor2_seguro_0/GND" 0.881781
+cap "sumador_completo_2/Cout" "sumador_completo_2/nor2_seguro_0/B" 5.96388
+cap "GND" "sumador_completo_2/nor2_seguro_0/Y" 3.6779
+cap "sumador_completo_2/GND" "sumador_completo_2/Cout" 0.444299
+cap "sumador_completo_2/GND" "GND" 118.488
+cap "GND" "sumador_completo_2/Cout" -1.18901
+cap "sumador_completo_2/inverter_compacto_0/IN" "sumador_completo_2/Cout" 0.142804
+cap "GND" "sumador_completo_2/inverter_compacto_0/IN" 0.491597
+cap "GND" "sumador_completo_2/Cout" -0.210532
+cap "sumador_completo_2/GND" "GND" 90.8104
+cap "sumador_completo_2/GND" "sumador_completo_2/Cout" 0.994091
+cap "m1_10862_n5912#" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 0.75683
+cap "m1_10862_n5912#" "sumador_completo_3/inverter_compacto_0/VDD" 38.2213
+cap "m1_10862_n5912#" "Cout" 2.27008
+cap "m1_10862_n5912#" "sumador_completo_3/medio_sumador_1/C" 0.578355
+cap "sumador_completo_3/GND" "sumador_completo_3/inverter_compacto_0/IN" -1.11022e-16
+cap "m1_10862_n5912#" "sumador_completo_3/inverter_compacto_0/IN" 62.1226
+cap "m1_10862_n5912#" "sumador_completo_3/GND" 30.6998
+cap "sumador_completo_3/medio_sumador_1/C" "m1_10862_n5912#" 0.977643
+cap "sumador_completo_3/inverter_compacto_0/IN" "m1_10862_n5912#" 64.5104
+cap "m1_10862_n5912#" "sumador_completo_3/medio_sumador_1/inverter_compacto_0/VDD" 0.629816
+cap "Cout" "m1_10862_n5912#" 22.9557
+cap "m1_10862_n5912#" "sumador_completo_3/inverter_compacto_0/VDD" 18.214
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" "m1_10862_n5912#" 1.27671
+cap "sumador_completo_2/VDD" "sumador_completo_3/GND" 4.40364
+cap "sumador_completo_3/GND" "m1_10862_n5912#" 51.0018
+cap "sumador_completo_2/nor2_seguro_0/VDD" "m1_10862_n5912#" 3.06643
+cap "sumador_completo_2/nor2_seguro_0/VDD" "sumador_completo_3/GND" 4.40364
+cap "m1_10862_n5912#" "sumador_completo_2/nor2_seguro_0/Y" 13.6607
+cap "sumador_completo_2/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "m1_10862_n5912#" 20.0239
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_2/VDD" "m1_10862_n5912#" 1.24112
+cap "sumador_completo_2/nor2_seguro_0/VDD" "m1_10862_n5912#" 83.7613
+cap "m1_10862_n5912#" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/B" 1.72854
+cap "sumador_completo_2/nor2_seguro_0/A" "m1_10862_n5912#" 44.4033
+cap "m1_10862_n5912#" "sumador_completo_2/nor2_seguro_0/B" 40.7299
+cap "m1_10862_n5912#" "sumador_completo_2/nor2_seguro_0/GND" 4.56798
+cap "sumador_completo_2/nor2_seguro_0/B" "GND" 0.0199893
+cap "sumador_completo_2/nor2_seguro_0/Y" "sumador_completo_2/Cout" 2.65389
+cap "sumador_completo_2/Cout" "sumador_completo_2/nor2_seguro_0/VDD" 7.53135
+cap "sumador_completo_2/Cout" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/B" 0.0722598
+cap "sumador_completo_2/Cout" "sumador_completo_2/nor2_seguro_0/B" 63.8974
+cap "sumador_completo_2/nor2_seguro_0/GND" "sumador_completo_2/Cout" 5.38336
+cap "sumador_completo_2/Cout" "sumador_completo_2/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 28.4435
+cap "sumador_completo_2/Cout" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/VDD" 1.26093
+cap "sumador_completo_2/nor2_seguro_0/B" "sumador_completo_2/Cout" 3.21276
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "GND" 0.0268988
+cap "sumador_completo_2/Cout" "GND" -0.344897
+cap "sumador_completo_2/inverter_compacto_0/IN" "sumador_completo_2/GND" -0.0658265
+cap "sumador_completo_2/inverter_compacto_0/VDD" "sumador_completo_2/Cout" 22.0449
+cap "sumador_completo_2/inverter_compacto_0/IN" "GND" 0.364047
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_2/Cout" 1.40161
+cap "sumador_completo_2/nor2_seguro_0/B" "sumador_completo_2/GND" -0.0108739
+cap "sumador_completo_2/inverter_compacto_0/IN" "sumador_completo_2/Cout" 203.508
+cap "sumador_completo_2/GND" "GND" 0.0132548
+cap "sumador_completo_2/nor2_seguro_0/B" "GND" 0.0245428
+cap "sumador_completo_2/inverter_compacto_0/VDD" "GND" 0.013842
+cap "sumador_completo_2/GND" "sumador_completo_2/Cout" 10.3041
+cap "sumador_completo_2/medio_sumador_1/C" "GND" 0.0149422
+cap "sumador_completo_2/medio_sumador_1/C" "sumador_completo_2/GND" -0.00671063
+cap "sumador_completo_2/medio_sumador_1/C" "sumador_completo_2/Cout" 0.986505
+cap "sumador_completo_2/Cout" "GND" -1.21771
+cap "sumador_completo_2/GND" "GND" 43.261
+cap "sumador_completo_2/Cout" "sumador_completo_2/GND" 3.75633
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_2/Cout" 0.0496433
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/VDD" 44.0407
+cap "sumador_completo_3/medio_sumador_1/GND" "sumador_completo_3/Cin" 7.43134
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 1.68792
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/C" 66.3352
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_0/nand2_compacto_3/B" 0.232817
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 9.87861
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 2.28607
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/VDD" 0.00470065
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 4.55382
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/GND" 11.4583
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/C" 0.549431
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_2/VDD" "sumador_completo_3/Cin" 2.12476
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 0.0495453
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/GND" 3.46712
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0213876
+cap "sumador_completo_2/nor2_seguro_0/VDD" "sumador_completo_3/medio_sumador_1/GND" 11.4583
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/VDD" 0.0617833
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/nor2_seguro_0/VDD" 0.27899
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/VDD" -1.11022e-16
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_2/B" "m1_10862_n5912#" 0.103419
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_2/B" "sumador_completo_2/Cout" 0.00987456
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/VDD" "GND" 0.0142197
+cap "GND" "sumador_completo_2/medio_sumador_1/GND" 0.00790769
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "GND" 0.000894608
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "GND" 0.0485652
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/VDD" "sumador_completo_2/Cin" -0.0234227
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/GND" -0.0370625
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_2/Cin" -0.0347239
+cap "GND" "sumador_completo_2/Cin" 0.00284415
+cap "GND" "sumador_completo_2/medio_sumador_1/C" 0.0248942
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_2/Cout" 0.0285049
+cap "GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" 0.695666
+cap "GND" "sumador_completo_2/medio_sumador_1/GND" 43.2584
+cap "GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/B" 4.61929
+cap "GND" "sumador_completo_2/medio_sumador_1/C" 0.0165151
+cap "sumador_completo_3/VDD" "B3" 0.0307052
+cap "sumador_completo_3/VDD" "A3" 0.0296992
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_2/B" 0.0123669
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_3/A" 0.0274697
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_3/VDD" 0.0160823
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_1/A" 0.00598517
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_3/Cin" 3.41036
+cap "sumador_completo_3/medio_sumador_1/GND" "sumador_completo_3/Cin" 4.83086
+cap "sumador_completo_3/VDD" "sumador_completo_3/Cin" 39.8354
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_3/Cin" 0.415044
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" "VDD" 0.00694889
+cap "sumador_completo_3/medio_sumador_1/A" "sumador_completo_3/Cin" 0.0261957
+cap "VDD" "sumador_completo_3/VDD" 0.0124349
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_3/B" "VDD" 0.0119589
+cap "VDD" "sumador_completo_3/Cin" 0.0327144
+cap "VDD" "sumador_completo_3/medio_sumador_1/A" 0.0366015
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_3/Cin" 1.8813
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/VDD" 1.34423
+cap "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/medio_sumador_1/VDD" 0.698593
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 0.154201
+cap "sumador_completo_2/medio_sumador_0/VDD" "S3" 0.00601755
+cap "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 0.00548597
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/GND" 0.104394
+cap "sumador_completo_3/Cin" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 0.0695771
+cap "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/medio_sumador_1/GND" 6.44724
+cap "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/A" 0.204838
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_3/medio_sumador_1/GND" 0.0165451
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/medio_sumador_0/VDD" 0.0408118
+cap "sumador_completo_3/medio_sumador_1/GND" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 0.230494
+cap "sumador_completo_2/VDD" "S3" 17.4805
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/VDD" 2.84217e-14
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "S3" 0.0159176
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/VDD" 3.72722
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0440668
+cap "A2" "S3" 0.287035
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0837404
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/B" 0.0339273
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "S3" 2.84217e-14
+cap "sumador_completo_3/medio_sumador_1/GND" "sumador_completo_2/VDD" 6.44435
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/VDD" 3.29544
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/VDD" -2.22045e-16
+cap "sumador_completo_3/medio_sumador_1/GND" "S3" 0.113893
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/A" 0.0739962
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "A2" 3.13242
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" "A2" 2.85136
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/VDD" 0.665768
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" 0.0159574
+cap "A2" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/VDD" 0.993263
+cap "S3" "sumador_completo_2/VDD" 0.163521
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "A2" 0.0289165
+cap "S3" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" 0.113893
+cap "S3" "A2" 0.57254
+cap "S3" "sumador_completo_2/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0165023
+cap "sumador_completo_2/VDD" "A2" 5.68434e-14
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 0.26899
+cap "S3" "B2" 0.013341
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 0.0654287
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_2/Cin" 0.112305
+cap "sumador_completo_2/medio_sumador_1/A" "sumador_completo_2/Cin" 0.0320411
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_2/VDD" 2.84217e-14
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_2/Cin" 0.000683754
+cap "sumador_completo_2/VDD" "sumador_completo_2/Cin" 0.00139435
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.000768949
+cap "sumador_completo_2/Cin" "S2" 0.393568
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/Cin" 0.413471
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_2/Cin" 0.770062
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/VDD" 2.62372
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/Cin" 0.372797
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" "sumador_completo_2/Cin" 3.17433
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 29.8527
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/Cin" 0.381398
+cap "sumador_completo_2/medio_sumador_1/A" "sumador_completo_2/Cin" 24.003
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_2/Cin" 3.09404
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_2/Cin" 41.786
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_2/Cin" 47.5916
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/Cin" 8.07837
+cap "sumador_completo_2/medio_sumador_1/VDD" "GND" 0.0156352
+cap "GND" "S2" 98.2859
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_2/Cin" 0.190912
+cap "sumador_completo_2/medio_sumador_1/VDD" "GND" 12.5457
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" 0.0315367
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_2/Cin" 0.000349818
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" 0.769164
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" -1.42109e-14
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" "GND" 21.1439
+cap "GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" 0.950122
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_2/Cin" 0.0700182
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "GND" 0.217318
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/B" "GND" 19.3792
+cap "GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" 0.0107054
+cap "sumador_completo_0/nor2_seguro_0/sky130_fd_pr__nfet_01v8_A5J7V8_0.G" "A3" 0.343579
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_3/GND" "A3" 0.748673
+cap "sumador_completo_0/nor2_seguro_0/Y" "A3" 1.33033
+cap "sumador_completo_3/VDD" "A3" 0.865139
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/Y" 0.272021
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_3/A" 0.723378
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_0/nor2_seguro_0/Y" 3.95636
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_0/GND" "sumador_completo_3/VDD" 0.166221
+cap "A3" "sumador_completo_0/nor2_seguro_0/B" 0.0772201
+cap "sumador_completo_0/nor2_seguro_0/VDD" "sumador_completo_3/VDD" 0.0980998
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_0/GND" "sumador_completo_0/nor2_seguro_0/Y" 0.00243559
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00525708
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_0/GND" "sumador_completo_3/medio_sumador_0/nand2_compacto_3/A" 0.209494
+cap "A3" "sumador_completo_3/VDD" 0.729978
+cap "sumador_completo_0/nor2_seguro_0/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_3/A" 0.0291356
+cap "sumador_completo_0/nor2_seguro_0/B" "sumador_completo_3/medio_sumador_0/nand2_compacto_2/B" 0.756582
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_0/nor2_seguro_0/Y" 0.00610734
+cap "A3" "sumador_completo_0/nor2_seguro_0/Y" 2.54521
+cap "sumador_completo_0/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_1.S" "sumador_completo_3/VDD" 0.178003
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_2/B" 0.679823
+cap "A3" "sumador_completo_3/medio_sumador_1/nand2_compacto_0/GND" 0.446725
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_0/GND" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00334584
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_2/B" "sumador_completo_0/nor2_seguro_0/Y" 1.36864
+cap "A3" "sumador_completo_0/nor2_seguro_0/VDD" 0.0628986
+cap "sumador_completo_0/nor2_seguro_0/B" "sumador_completo_3/VDD" 0.127479
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_0/GND" "sumador_completo_3/medio_sumador_0/nand2_compacto_2/B" 1.11744
+cap "A3" "sumador_completo_0/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_1.S" 0.00384163
+cap "sumador_completo_3/medio_sumador_1/A" "sumador_completo_0/nor2_seguro_0/Y" 4.84672
+cap "VDD" "sumador_completo_3/medio_sumador_1/A" 1.79252
+cap "sumador_completo_3/VDD" "VDD" 162.753
+cap "sumador_completo_3/medio_sumador_1/A" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" 0.52074
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_0/VDD" 0.0175658
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_3/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00182889
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/A" 0.409891
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 0.166013
+cap "sumador_completo_3/medio_sumador_1/VDD" "sumador_completo_2/medio_sumador_0/VDD" 119.796
+cap "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/medio_sumador_1/A" 1.03547
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/medio_sumador_0/VDD" 0.0053062
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/A" "sumador_completo_2/medio_sumador_0/VDD" 1.33135
+cap "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_2/B" 0.689809
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_3/medio_sumador_1/VDD" 0.0914381
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_3/medio_sumador_1/A" 0.278221
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/VDD" 12.0552
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/B" 0.289803
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/GND" 5.40614
+cap "sumador_completo_2/VDD" "S3" 0.816651
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_3/A" 0.0609464
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" "sumador_completo_2/VDD" 0.101238
+cap "GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" 0.00794678
+cap "A2" "sumador_completo_1/nor2_seguro_0/Y" 2.96014
+cap "A2" "sumador_completo_2/VDD" -2.84217e-14
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" 0.0189606
+cap "GND" "A2" 0.51145
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.0466745
+cap "A2" "sumador_completo_1/nor2_seguro_0/sky130_fd_pr__nfet_01v8_A5J7V8_0.G" 0.197254
+cap "GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0021306
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/B" 0.00805898
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.0767288
+cap "A2" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" 0.855202
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/Y" 0.296173
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0026709
+cap "GND" "sumador_completo_2/VDD" 26.3701
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" 0.0308594
+cap "GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" 0.016314
+cap "sumador_completo_1/nor2_seguro_0/VDD" "sumador_completo_2/VDD" 0.0596797
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/VDD" 0.0217431
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.414688
+cap "sumador_completo_2/VDD" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" -1.42109e-14
+cap "GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.0646134
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.77933
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 0.202188
+cap "GND" "sumador_completo_2/VDD" 26.2799
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.0366585
+cap "GND" "sumador_completo_2/medio_sumador_1/A" 0.184369
+cap "sumador_completo_2/medio_sumador_1/A" "sumador_completo_1/nor2_seguro_0/Y" 3.09677
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.677199
+cap "GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" 0.211404
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_1/nor2_seguro_0/Y" 3.39495
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_2/VDD" 2.84217e-14
+cap "sumador_completo_2/medio_sumador_1/A" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 0.122358
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_3/A" 0.259307
+cap "GND" "sumador_completo_2/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" 0.123179
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" "sumador_completo_2/Cin" 4.24388
+cap "sumador_completo_2/medio_sumador_1/A" "sumador_completo_2/Cin" 83.2801
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" 6.44408
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/VDD" 52.9151
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 0.00948958
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/Cin" 1.61486
+cap "sumador_completo_1/nor2_seguro_0/sky130_fd_pr__nfet_01v8_A5J7V8_1.S" "sumador_completo_2/medio_sumador_1/A" 1.71009
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_3/VDD" "sumador_completo_2/Cin" 0.101388
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 8.27718
+cap "sumador_completo_2/medio_sumador_1/A" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 1.22877
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 21.3906
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 0.00143508
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" 1.07787
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" 0.163093
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0173483
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_1/VDD" 50.464
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_2/B" 0.503165
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" 0.00309548
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_3/GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_3/A" 2.12315
+cap "sumador_completo_2/Cin" "sumador_completo_2/medio_sumador_1/VDD" 0.0042811
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/GND" 33.423
+cap "sumador_completo_0/nor2_seguro_0/A" "A3" 0.0322238
+cap "sumador_completo_0/nor2_seguro_0/Y" "A3" 1.0355
+cap "sumador_completo_0/nor2_seguro_0/A" "sumador_completo_3/VDD" 10.7437
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/Y" 0.803415
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_1/GND" "A3" 0.045819
+cap "A3" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/GND" 0.0244498
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/B" 1.94918
+cap "A3" "sumador_completo_0/nor2_seguro_0/B" 0.0772201
+cap "sumador_completo_3/VDD" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/GND" 73.5389
+cap "A3" "sumador_completo_0/nor2_seguro_0/Y" 3.39111
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/GND" -1.13687e-13
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_1/OUT" "sumador_completo_0/nor2_seguro_0/B" 0.0256575
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/B" 0.516477
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.11
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/OUT" 4.35435
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.193543
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_1/B" "sumador_completo_3/medio_sumador_0/nand2_compacto_1/GND" 0.307275
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/VDD" 8.85086
+cap "sumador_completo_3/medio_sumador_0/nand2_compacto_1/B" "sumador_completo_0/nor2_seguro_0/B" 0.469473
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/VDD" 0.751331
+cap "sumador_completo_0/nor2_seguro_0/Y" "VDD" 0.952505
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/medio_sumador_1/A" 4.84672
+cap "VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_1/GND" 72.9858
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_2/medio_sumador_0/VDD" 58.0846
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_3/medio_sumador_1/VDD" 0.00462942
+cap "sumador_completo_3/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_0/Cout" 5.70636
+cap "sumador_completo_2/VDD" "sumador_completo_3/medio_sumador_1/nand2_compacto_1/GND" 5.40614
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/GND" "sumador_completo_1/nor2_seguro_0/Y" -2.84217e-14
+cap "sumador_completo_1/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "GND" 0.0160212
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.0433703
+cap "sumador_completo_1/nor2_seguro_0/B" "GND" 0.0172405
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/VDD" 0.0316421
+cap "sumador_completo_2/VDD" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/GND" 0.287181
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/GND" "GND" 175.039
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/GND" "A2" 0.0557728
+cap "sumador_completo_1/nor2_seguro_0/Y" "GND" 3.10162
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/Y" 3.71636
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/OUT" "sumador_completo_1/nor2_seguro_0/Y" 0.165477
+cap "sumador_completo_1/nor2_seguro_0/Y" "A2" 3.38135
+cap "sumador_completo_2/VDD" "GND" 26.2799
+cap "sumador_completo_1/nor2_seguro_0/A" "GND" 0.253103
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/A" 0.0688515
+cap "sumador_completo_1/nor2_seguro_0/A" "A2" 0.00930776
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/B" "sumador_completo_1/nor2_seguro_0/Y" 0.568143
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/B" 0.311746
+cap "sumador_completo_2/VDD" "GND" 26.2799
+cap "GND" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 261.8
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/OUT" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 0.0278509
+cap "sumador_completo_2/VDD" "sumador_completo_1/nor2_seguro_0/Y" 2.15163
+cap "sumador_completo_2/medio_sumador_0/nand2_compacto_1/B" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 0.211816
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 1.13687e-13
+cap "sumador_completo_1/nor2_seguro_0/B" "GND" 0.253103
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/OUT" 0.216914
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/B" 7.28613e-05
+cap "sumador_completo_1/nor2_seguro_0/Y" "GND" 6.43914
+cap "sumador_completo_2/VDD" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 0.0945399
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/OUT" 3.5125
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_0/nand2_compacto_1/B" 1.09331
+cap "sumador_completo_1/nor2_seguro_0/Y" "sumador_completo_2/medio_sumador_1/A" 3.09677
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_1/inverter_compacto_0/IN" 0.191656
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 22.0613
+cap "sumador_completo_1/inverter_compacto_0/IN" "sumador_completo_2/medio_sumador_1/A" 1.71009
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_1/inverter_compacto_0/IN" 0.910157
+cap "sumador_completo_1/Cout" "sumador_completo_1/inverter_compacto_0/IN" 4.75466
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_1/Cout" 18.6494
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" "sumador_completo_1/Cout" 0.286611
+cap "sumador_completo_2/medio_sumador_1/nand2_compacto_1/OUT" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 0.0382601
+cap "sumador_completo_2/medio_sumador_1/VDD" "sumador_completo_2/medio_sumador_1/nand2_compacto_1/GND" 11.3929
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_3/VDD" 0.00519148
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/VDD" 49.1352
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/A" 17.9053
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/VDD" 0.0411593
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/GND" 0.0179193
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/B" 0.0396272
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/Y" 0.0231563
+cap "sumador_completo_3/VDD" "sumador_completo_0/medio_sumador_0/nand2_compacto_2/B" 0.00511879
+cap "sumador_completo_3/VDD" "sumador_completo_0/nor2_seguro_0/A" 0.12091
+cap "sumador_completo_0/nor2_seguro_0/Y" "sumador_completo_0/Cout" 0.521273
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/C" 1.657
+cap "sumador_completo_0/Cout" "sumador_completo_0/inverter_compacto_0/VDD" 4.22345
+cap "sumador_completo_0/inverter_compacto_0/IN" "VDD" 0.013178
+cap "sumador_completo_0/Cout" "VDD" 0.00613295
+cap "sumador_completo_0/Cout" "sumador_completo_0/inverter_compacto_0/IN" 25.6704
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/inverter_compacto_0/VDD" 0.331998
+cap "sumador_completo_0/GND" "sumador_completo_1/VDD" 2.70706
+cap "sumador_completo_0/GND" "sumador_completo_0/inverter_compacto_0/IN" -0.0409587
+cap "sumador_completo_0/GND" "VDD" 0.00108229
+cap "sumador_completo_0/GND" "sumador_completo_0/Cout" 42.4517
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/nand2_compacto_2/B" 0.304246
+cap "sumador_completo_0/Cout" "sumador_completo_0/inverter_compacto_0/VDD" 0.242583
+cap "sumador_completo_0/Cout" "sumador_completo_1/nor2_seguro_0/VDD" 9.79234
+cap "sumador_completo_1/nor2_seguro_0/GND" "sumador_completo_0/Cout" 2.47936
+cap "sumador_completo_0/medio_sumador_1/C" "sumador_completo_0/Cout" 0.00495391
+cap "sumador_completo_0/Cout" "sumador_completo_1/nor2_seguro_0/A" 0.937129
+cap "sumador_completo_1/nor2_seguro_0/GND" "sumador_completo_1/nor2_seguro_0/VDD" 2.70706
+cap "sumador_completo_1/nor2_seguro_0/A" "m1_4362_1194#" 0.839491
+cap "sumador_completo_1/nor2_seguro_0/VDD" "GND" 0.00064184
+cap "sumador_completo_1/nor2_seguro_0/VDD" "m1_4362_1194#" 0.390979
+cap "GND" "sumador_completo_1/nor2_seguro_0/B" 0.0223876
+cap "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_1/Cout" 1.35633
+cap "sumador_completo_1/medio_sumador_1/inverter_compacto_0/VDD" "sumador_completo_1/Cout" 1.0159
+cap "sumador_completo_1/nor2_seguro_0/B" "sumador_completo_1/Cout" 1.35688
+cap "sumador_completo_1/GND" "sumador_completo_1/inverter_compacto_0/IN" 0.294113
+cap "sumador_completo_1/inverter_compacto_0/IN" "sumador_completo_1/Cout" 134.68
+cap "sumador_completo_1/GND" "sumador_completo_1/Cout" 13.4555
+cap "sumador_completo_1/inverter_compacto_0/VDD" "sumador_completo_1/Cout" 19.4181
+cap "sumador_completo_1/GND" "sumador_completo_1/Cout" 5.13665
+cap "sumador_completo_1/inverter_compacto_0/VDD" "sumador_completo_1/Cout" 0.164169
+cap "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_1/Cout" 0.143274
+cap "sumador_completo_1/medio_sumador_1/inverter_compacto_0/VDD" "sumador_completo_1/Cout" 0.126064
+cap "sumador_completo_1/medio_sumador_1/C" "sumador_completo_1/Cout" 0.991564
+cap "B0" "VDD" 0.0439845
+cap "sumador_completo_0/nor2_seguro_0/VDD" "VDD" 173.034
+cap "sumador_completo_0/medio_sumador_0/nand2_compacto_2/VDD" "VDD" 0.0343718
+cap "VDD" "B0" 0.0366776
+cap "VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_0/GND" 0.0448183
+cap "VDD" "sumador_completo_0/medio_sumador_0/nand2_compacto_2/B" 0.0768392
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" "sumador_completo_0/Cout" 2.56484
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" 0.120919
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00114722
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" "sumador_completo_1/VDD" 11.0157
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/nand2_compacto_2/B" 0.889493
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" "sumador_completo_0/medio_sumador_1/C" -0.0171997
+cap "sumador_completo_0/Cout" "sumador_completo_0/medio_sumador_1/C" 0.881492
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_0/Cout" 0.327452
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/GND" "sumador_completo_0/Cout" 2.86848
+cap "sumador_completo_1/nor2_seguro_0/VDD" "sumador_completo_0/Cout" 19.0167
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_0/Cout" 1.7578
+cap "sumador_completo_0/Cout" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/VDD" 5.54477
+cap "sumador_completo_1/nor2_seguro_0/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" 0.210221
+cap "sumador_completo_0/medio_sumador_1/C" "sumador_completo_0/Cout" 0.315574
+cap "sumador_completo_0/medio_sumador_1/inverter_compacto_0/VDD" "sumador_completo_0/Cout" 0.48272
+cap "sumador_completo_1/nor2_seguro_0/VDD" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/GND" 11.0157
+cap "B1" "sumador_completo_0/Cout" 0.132145
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/VDD" 0.0354093
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_0/Cout" 2.41995
+cap "m1_4362_1194#" "B1" 0.0368415
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/GND" 0.0692819
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0197509
+cap "sumador_completo_1/nor2_seguro_0/A" "m1_4362_1194#" 0.00145519
+cap "sumador_completo_1/medio_sumador_1/nand2_compacto_2/GND" "sumador_completo_1/Cin" 0.349125
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_3/B" 0.011886
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" "sumador_completo_1/Cin" 0.0374133
+cap "sumador_completo_1/inverter_compacto_0/VDD" "sumador_completo_1/nor2_seguro_0/B" 8.88178e-16
+cap "sumador_completo_1/Cout" "sumador_completo_1/nor2_seguro_0/B" 0.465508
+cap "sumador_completo_1/medio_sumador_1/GND" "sumador_completo_1/nor2_seguro_0/B" -0.00654164
+cap "sumador_completo_1/Cout" "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" 0.0101365
+cap "sumador_completo_1/medio_sumador_1/C" "sumador_completo_1/medio_sumador_1/GND" -0.0110429
+cap "sumador_completo_1/medio_sumador_1/GND" "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" -1.42109e-14
+cap "sumador_completo_1/medio_sumador_1/C" "sumador_completo_1/Cout" 0.533165
+cap "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_1/Cout" 0.104637
+cap "sumador_completo_0/medio_sumador_0/GND" "sumador_completo_0/VDD" 0.15442
+cap "sumador_completo_0/VDD" "sumador_completo_0/medio_sumador_0/nand2_compacto_2/B" 0.0136414
+cap "B0" "sumador_completo_0/VDD" 0.636636
+cap "sumador_completo_0/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_0/VDD" 0.00167287
+cap "A0" "sumador_completo_0/VDD" 0.650848
+cap "sumador_completo_0/VDD" "sumador_completo_0/medio_sumador_0/nand2_compacto_3/B" 0.0281955
+cap "sumador_completo_0/medio_sumador_0/nand2_compacto_3/A" "sumador_completo_0/VDD" 0.030299
+cap "B0" "sumador_completo_0/VDD" 0.0316898
+cap "sumador_completo_0/medio_sumador_1/A" "sumador_completo_0/VDD" 0.00660171
+cap "VDD" "Cin" 0.0069581
+cap "VDD" "sumador_completo_0/medio_sumador_1/A" 0.00945339
+cap "sumador_completo_0/medio_sumador_0/nand2_compacto_3/B" "VDD" 0.00548304
+cap "sumador_completo_0/medio_sumador_1/VDD" "sumador_completo_1/medio_sumador_0/VDD" 0.00663747
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_1/medio_sumador_0/VDD" 0.0388718
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" 6.05692e-05
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" "sumador_completo_1/medio_sumador_0/VDD" 6.52687
+cap "m1_4362_1194#" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" 0.100309
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" 1.61443
+cap "m1_4362_1194#" "sumador_completo_0/medio_sumador_1/nand2_compacto_2/B" 0.102502
+cap "S0" "sumador_completo_1/medio_sumador_0/VDD" 0.00663747
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/A" "sumador_completo_1/medio_sumador_0/VDD" 0.129801
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_2/VDD" "m1_4362_1194#" 2.2062
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/GND" "S0" 0.279246
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" "S0" 0.00505281
+cap "sumador_completo_1/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" 2.41419
+cap "sumador_completo_1/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0417989
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_2/B" "m1_4362_1194#" 1.35022
+cap "sumador_completo_1/VDD" "S0" 16.273
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/GND" "m1_4362_1194#" 1.03176
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "S0" -5.68434e-14
+cap "sumador_completo_1/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/A" 0.0679071
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" "sumador_completo_1/VDD" 0.974038
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "A1" 1.75647
+cap "sumador_completo_1/VDD" "m1_4362_1194#" 67.9724
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "m1_4362_1194#" 6.83808
+cap "S0" "A1" 0.185127
+cap "sumador_completo_1/VDD" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/GND" 6.52423
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/GND" 0.407535
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" 0.0045575
+cap "B1" "m1_4362_1194#" 0.342761
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" 0.106736
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 4.29422
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "A1" 1.64054
+cap "A1" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" 0.705647
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_1/VDD" 0.0232105
+cap "sumador_completo_1/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" 0.18135
+cap "S0" "sumador_completo_1/medio_sumador_0/GND" 0.29308
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "A1" 0.00491723
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" "m1_4362_1194#" 16.9689
+cap "S0" "A1" 0.308168
+cap "sumador_completo_1/medio_sumador_0/GND" "m1_4362_1194#" 48.2465
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "m1_4362_1194#" 1.14175
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_3/A" "m1_4362_1194#" 0.0924189
+cap "m1_4362_1194#" "B1" 81.9103
+cap "S0" "sumador_completo_1/VDD" 0.247132
+cap "sumador_completo_1/medio_sumador_0/C" "m1_4362_1194#" 0.282049
+cap "A1" "m1_4362_1194#" 14.6544
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_3/B" "m1_4362_1194#" 3.26055
+cap "S0" "sumador_completo_1/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.000465286
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_1/medio_sumador_0/GND" 0.197843
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.438097
+cap "sumador_completo_1/VDD" "m1_4362_1194#" 67.0807
+cap "sumador_completo_1/VDD" "A1" 5.68434e-14
+cap "B1" "sumador_completo_1/medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" -7.10543e-15
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" 65.7006
+cap "sumador_completo_1/Cin" "sumador_completo_1/VDD" 11.8616
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_1/VDD" 2.84217e-14
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_3/A" 14.599
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 6.4827
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_3/B" 72.9844
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_1/nand2_compacto_2/GND" 46.106
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_1/A" 9.70786
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_3/B" "sumador_completo_1/Cin" 0.0404979
+cap "sumador_completo_1/medio_sumador_1/VDD" "sumador_completo_1/Cin" 67.6039
+cap "sumador_completo_1/medio_sumador_1/A" "sumador_completo_1/Cin" 12.9677
+cap "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_1/Cin" 2.45649
+cap "sumador_completo_1/medio_sumador_1/nand2_compacto_3/B" "sumador_completo_1/Cin" 0.00244883
+cap "sumador_completo_1/medio_sumador_1/GND" "sumador_completo_1/Cin" 23.1112
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 4.242
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_1/GND" 0.360576
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_1/nand2_compacto_2/B" 0.119636
+cap "A0" "sumador_completo_0/VDD" 1.98211
+cap "B0" "sumador_completo_0/VDD" 0.0303054
+cap "sumador_completo_0/medio_sumador_0/nand2_compacto_2/B" "sumador_completo_0/VDD" 0.753468
+cap "sumador_completo_0/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_0/GND" 0.048074
+cap "sumador_completo_0/VDD" "sumador_completo_0/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00581036
+cap "sumador_completo_0/VDD" "A0" 0.820029
+cap "sumador_completo_0/VDD" "sumador_completo_0/medio_sumador_0/nand2_compacto_3/A" 0.801169
+cap "sumador_completo_0/medio_sumador_1/A" "VDD" 2.06572
+cap "VDD" "sumador_completo_0/medio_sumador_1/VDD" 81.8871
+cap "Cin" "VDD" 0.0304714
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "sumador_completo_1/medio_sumador_0/VDD" 0.00586479
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_0/GND" "sumador_completo_1/medio_sumador_0/VDD" 0.0193995
+cap "sumador_completo_0/medio_sumador_1/A" "sumador_completo_1/medio_sumador_0/VDD" 1.09638
+cap "sumador_completo_1/medio_sumador_0/VDD" "sumador_completo_0/medio_sumador_1/VDD" 63.6197
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_2/B" "sumador_completo_1/medio_sumador_0/VDD" 0.764573
+cap "sumador_completo_1/medio_sumador_0/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/A" 1.32209
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/A" "sumador_completo_1/VDD" 0.0557805
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" "sumador_completo_1/VDD" 12.199
+cap "m1_4362_1194#" "sumador_completo_1/VDD" 0.275435
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0548976
+cap "m1_4362_1194#" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" 0.0203474
+cap "A1" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" 0.219986
+cap "sumador_completo_1/VDD" "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" 0.202456
+cap "m1_4362_1194#" "A1" 0.243682
+cap "sumador_completo_1/medio_sumador_0/nand2_compacto_3/GND" "m1_4362_1194#" 0.0941417
+cap "sumador_completo_1/VDD" "m1_4362_1194#" 0.252206
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_1/A" 0.0972195
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_3/A" 0.152809
+cap "sumador_completo_1/Cin" "sumador_completo_1/medio_sumador_0/nand2_compacto_2/B" 0.13934
+cap "sumador_completo_1/Cin" "sumador_completo_1/VDD" 0.0128507
+cap "sumador_completo_1/medio_sumador_1/VDD" "sumador_completo_1/Cin" 0.523688
+cap "sumador_completo_1/medio_sumador_1/A" "sumador_completo_1/Cin" 0.20758
+cap "VDD" "sumador_completo_0/medio_sumador_1/VDD" 81.8671
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_1/OUT" "sumador_completo_1/medio_sumador_0/VDD" 0.104591
+cap "sumador_completo_0/medio_sumador_1/VDD" "sumador_completo_1/medio_sumador_0/VDD" 55.9717
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__pfet_01v8_6NWN2S_0/G" "sumador_completo_1/VDD" 0.299606
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/VDD" "sumador_completo_1/VDD" 1.0782
+cap "sumador_completo_0/medio_sumador_1/nand2_compacto_3/sky130_fd_pr__pfet_01v8_6NWN2S_0/D" "sumador_completo_1/VDD" 0.818821
+merge "sumador_completo_3/Cin" "sumador_completo_2/Cout" -2739.29 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1740 -234 -4408 -308 -352800 -10990 0 0 0 0 0 0
+merge "sumador_completo_2/Cout" "m1_10862_n5912#"
+merge "sumador_completo_1/VSUBS" "sumador_completo_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_0/VSUBS" "sumador_completo_2/VSUBS"
+merge "sumador_completo_2/VSUBS" "sumador_completo_3/VSUBS"
+merge "sumador_completo_3/VSUBS" "VSUBS"
+merge "sumador_completo_1/S" "S1" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_0/S" "S0" -41.0936 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_1/GND" "sumador_completo_0/GND" -6072.43 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -574108 -27952 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_0/GND" "sumador_completo_3/GND"
+merge "sumador_completo_3/GND" "GND"
+merge "sumador_completo_1/medio_sumador_1/B" "sumador_completo_1/Cin" -1533.42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1980 -192 -5016 -340 -190684 -5414 0 0 0 0 0 0
+merge "sumador_completo_1/Cin" "sumador_completo_0/Cout"
+merge "sumador_completo_0/Cout" "m1_4362_1194#"
+merge "sumador_completo_2/S" "S2" -96.0798 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_1/Cout" "sumador_completo_2/Cin" -420.11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1980 -192 -4484 -312 0 0 0 0 0 0 0 0
+merge "sumador_completo_2/Cin" "m1_10880_1250#"
+merge "sumador_completo_3/S" "S3" -42.261 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_1/VDD" "sumador_completo_1/medio_sumador_0/VDD" -6181.08 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -177400 -8908 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_1/medio_sumador_0/VDD" "sumador_completo_0/VDD"
+merge "sumador_completo_0/VDD" "sumador_completo_2/VDD"
+merge "sumador_completo_2/VDD" "sumador_completo_2/medio_sumador_0/VDD"
+merge "sumador_completo_2/medio_sumador_0/VDD" "sumador_completo_3/VDD"
+merge "sumador_completo_3/VDD" "VDD"
+merge "sumador_completo_2/A" "A2" -35.1071 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_3/Cout" "Cout" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_2/B" "B2" -0.0460341 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_0/A" "A0" -7.00216 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_0/B" "B0" -2.2579 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_1/B" "B1" 1.13687e-13 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_1/A" "A1" -8.57381 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_3/B" "B3" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_3/A" "A3" -26.551 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sumador_completo_0/Cin" "Cin" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

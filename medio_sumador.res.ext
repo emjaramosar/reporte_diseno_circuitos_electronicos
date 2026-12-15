@@ -1,0 +1,37 @@
+scale 1000 1 500000
+rnode "GND.n0" 0 3.08675 1665 -910 0
+rnode "GND.n1" 0 55.6919 1026 -773 0
+rnode "GND.n2" 0 19.4696 621 712 0
+rnode "GND.n3" 0 2.03599 1685 264 0
+rnode "GND.n4" 0 21.6244 1635 6 0
+rnode "GND.n5" 0 17.3332 1685 264 0
+rnode "GND.n6" 0 86.8806 1131 1004 0
+rnode "GND.n7" 0 37.0905 825 292 0
+rnode "GND.n8" 0 29.0651 214 6 0
+rnode "GND.n9" 0 3.24572 813 -882 0
+rnode "GND.n10" 0 59.8483 756 -773 0
+rnode "GND.n11" 0 32.9587 860 -1982 0
+rnode "GND" 0 1.6868 1650 -2000 0
+rnode "GND.n12" 0 0.588625 1665 -1980 0
+rnode "GND" 0 -0.0103358 1650 -2000 0
+resist "GND.n12" "GND" 0.0625
+resist "GND" "GND.n12" 0.0833333
+resist "GND.n7" "GND.n3" 3.4135
+resist "GND.n12" "GND.n0" 4.45833
+resist "GND.n3" "GND.n0" 4.65725
+resist "GND.n5" "GND.n4" 311.615
+resist "GND.n10" "GND.n9" 369.911
+resist "GND.n5" "GND.n3" 1179.3
+resist "GND.n9" "GND.n0" 1182.46
+resist "GND" "GND.n11" 1182.48
+resist "GND.n9" "GND.n1" 1382.3
+resist "GND.n7" "GND.n6" 2231.47
+resist "GND.n8" "GND.n7" 2460.2
+resist "GND.n8" "GND.n2" 2536.54
+resist "GND.n10" "GND.n8" 2969.37
+resist "GND.n11" "GND.n1" 4972.73
+resist "GND.n4" "GND.n2" 6319.55
+resist "GND.n4" "GND.n1" 7446.56
+resist "GND.n11" "GND.n10" 13939.1
+resist "GND.n6" "GND.n2" 59672.2
+resist "GND.n6" "GND.n5" 63692.8

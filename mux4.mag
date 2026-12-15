@@ -1,0 +1,116 @@
+magic
+tech sky130A
+timestamp 1796710740
+<< metal1 >>
+rect 1881 1881 1886 1915
+rect 1920 1881 1925 1915
+rect 2116 737 4861 753
+rect -219 600 -194 601
+rect -219 580 35 600
+rect -219 -2964 -194 580
+rect 114 58 119 112
+rect 181 58 186 112
+rect 4840 -278 4860 737
+rect 5296 -15 5301 16
+rect 5338 -15 5343 16
+rect 4824 -318 4829 -278
+rect 4871 -318 4876 -278
+rect 5932 -286 5937 -253
+rect 5974 -286 5979 -253
+rect 5915 -1292 5920 -1256
+rect 5955 -1292 5960 -1256
+rect 4642 -1330 4647 -1294
+rect 4682 -1330 4687 -1294
+rect 1751 -1689 1756 -1655
+rect 1790 -1689 1795 -1655
+rect 4654 -2812 4676 -1330
+rect 5301 -1378 5306 -1340
+rect 5349 -1378 5354 -1340
+rect 1990 -2835 4713 -2812
+rect 4654 -2838 4676 -2835
+rect -220 -2985 -84 -2964
+rect -24 -3341 -19 -3287
+rect 43 -3341 48 -3287
+<< via1 >>
+rect 1886 1881 1920 1915
+rect 119 58 181 112
+rect 5301 -15 5338 16
+rect 4829 -318 4871 -278
+rect 5937 -286 5974 -253
+rect 5920 -1292 5955 -1256
+rect 4647 -1330 4682 -1294
+rect 1756 -1689 1790 -1655
+rect 5306 -1378 5349 -1340
+rect -19 -3341 43 -3287
+<< metal2 >>
+rect 1886 1915 1920 1920
+rect 1886 1876 1920 1881
+rect 119 112 181 117
+rect -11 86 119 106
+rect -11 -3282 9 86
+rect 119 53 181 58
+rect 1895 -1 1916 1876
+rect 5301 16 5338 21
+rect 1895 -15 5301 -1
+rect 1895 -19 5338 -15
+rect 1756 -1655 1790 -1650
+rect 1895 -1664 1916 -19
+rect 5301 -20 5338 -19
+rect 5937 -253 5974 -248
+rect 4829 -277 4871 -273
+rect 4829 -278 5937 -277
+rect 4871 -286 5937 -278
+rect 4871 -291 5974 -286
+rect 4871 -294 5971 -291
+rect 4829 -323 4871 -318
+rect 5920 -1256 5955 -1251
+rect 4650 -1289 5920 -1279
+rect 4647 -1292 5920 -1289
+rect 4647 -1294 5955 -1292
+rect 4682 -1297 5955 -1294
+rect 4682 -1300 5937 -1297
+rect 4647 -1335 4682 -1330
+rect 5306 -1340 5349 -1335
+rect 5306 -1383 5349 -1378
+rect 1790 -1687 1916 -1664
+rect 1756 -1694 1790 -1689
+rect 1895 -1690 1916 -1687
+rect -19 -3287 43 -3282
+rect -19 -3346 43 -3341
+rect -16 -3654 8 -3346
+rect 5311 -3647 5332 -1383
+rect 5311 -3654 5331 -3647
+rect -19 -3674 5331 -3654
+rect -16 -3678 8 -3674
+use mux2  mux2_0
+timestamp 1796707187
+transform 1 0 0 0 1 360
+box 0 -360 2308 1557
+use mux2  mux2_1
+timestamp 1796707187
+transform 1 0 -130 0 1 -3207
+box 0 -360 2308 1557
+use mux2  mux2_2
+timestamp 1796707187
+transform 1 0 5181 0 1 -1077
+box 0 -360 2308 1557
+<< labels >>
+flabel metal1 s 765 1147 790 1183 0 FreeSans 920 0 0 0 D0
+port 0 nsew signal input
+flabel metal1 s 752 146 777 182 0 FreeSans 920 0 0 0 D1
+port 1 nsew signal input
+flabel metal1 s 635 -2412 660 -2376 0 FreeSans 920 0 0 0 D2
+port 2 nsew signal input
+flabel metal1 s 611 -3422 636 -3386 0 FreeSans 920 0 0 0 D3
+port 3 nsew signal input
+flabel metal1 s -220 -696 -195 -660 0 FreeSans 920 0 0 0 S0
+port 4 nsew signal input
+flabel metal1 s 5201 -865 5226 -829 0 FreeSans 920 0 0 0 S1
+port 5 nsew signal input
+flabel metal1 s 7297 -703 7321 -671 0 FreeSans 920 0 0 0 Y
+port 6 nsew signal output
+flabel metal2 s 3128 -17 3176 -3 0 FreeSans 920 0 0 0 VDD
+port 7 nsew power bidirectional
+flabel metal2 s 3006 -3673 3054 -3659 0 FreeSans 920 0 0 0 GND
+port 8 nsew ground bidirectional
+<< end >>

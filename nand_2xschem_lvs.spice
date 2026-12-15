@@ -1,0 +1,7 @@
+* NAND 2 entradas - referercia xschem
+.subckt nand2_cmos A B OUT VDD GND
+XM1 OUT A VDD VDD sky130_fd_pr__pfet_01v8 L=0.63 W=0.53
+XM2 VDD B OUT VDD sky130_fd_pr__pfet_01v8 L=0.61 W=0.53
+XM3 OUT B net1 GND sky130_fd_pr__nfet_01v8 L=0.61 W=0.53
+XM4 net1 A GND GND sky130_fd_pr__nfet_01v8 L=0.63 W=0.53
+.ends nand2_cmos

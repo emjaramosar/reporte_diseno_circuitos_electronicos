@@ -1,0 +1,69 @@
+* NGSPICE file created from sumador_4bits.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_LCDTAN D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_V9WH3D D S G w_n157_n151#
+X0 S G D w_n157_n151# sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_6NWN2S D S G w_n155_n151#
+X0 S G D w_n155_n151# sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_F4HKJK D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+.ends
+
+.subckt nand2_compacto VDD A OUT B GND
+Xsky130_fd_pr__nfet_01v8_LCDTAN_0 GND sky130_fd_pr__nfet_01v8_LCDTAN_0/S A GND sky130_fd_pr__nfet_01v8_LCDTAN
+XM1 OUT VDD A VDD sky130_fd_pr__pfet_01v8_V9WH3D
+Xsky130_fd_pr__pfet_01v8_6NWN2S_0 OUT VDD B VDD sky130_fd_pr__pfet_01v8_6NWN2S
+Xsky130_fd_pr__nfet_01v8_F4HKJK_0 sky130_fd_pr__nfet_01v8_LCDTAN_0/S OUT B GND sky130_fd_pr__nfet_01v8_F4HKJK
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_H8E8CX D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.1566 pd=1.66 as=0.1566 ps=1.66 w=0.54 l=0.18
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_CGWFQQ D S G w_n112_n153#
+X0 S G D w_n112_n153# sky130_fd_pr__pfet_01v8 ad=0.1595 pd=1.68 as=0.1595 ps=1.68 w=0.55 l=0.18
+.ends
+
+.subckt inverter_compacto VDD OUT IN GND
+Xsky130_fd_pr__nfet_01v8_H8E8CX_0 GND OUT IN GND sky130_fd_pr__nfet_01v8_H8E8CX
+XM1 OUT VDD IN VDD sky130_fd_pr__pfet_01v8_CGWFQQ
+.ends
+
+.subckt medio_sumador A B S C VDD GND
+Xnand2_compacto_0 VDD A nand2_compacto_2/B B GND nand2_compacto
+Xnand2_compacto_1 VDD A nand2_compacto_3/A nand2_compacto_2/B GND nand2_compacto
+Xnand2_compacto_2 VDD B nand2_compacto_3/B nand2_compacto_2/B GND nand2_compacto
+Xnand2_compacto_3 VDD nand2_compacto_3/A S nand2_compacto_3/B GND nand2_compacto
+Xinverter_compacto_0 VDD C nand2_compacto_2/B GND inverter_compacto
+.ends
+
+.subckt nor2_seguro A Y VDD GND B
+X0 sky130_fd_pr__pfet_01v8_EY2WBR_1.S A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X1 Y B GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X2 sky130_fd_pr__pfet_01v8_EY2WBR_1.S B Y VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X3 Y A GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+
+.subckt sumador_completo A B S Cout VDD GND Cin
+Xmedio_sumador_0 A B medio_sumador_1/A nor2_seguro_0/A VDD GND medio_sumador
+Xmedio_sumador_1 medio_sumador_1/A Cin S nor2_seguro_0/B VDD GND medio_sumador
+Xinverter_compacto_0 VDD Cout nor2_seguro_0/Y GND inverter_compacto
+Xnor2_seguro_0 nor2_seguro_0/A nor2_seguro_0/Y VDD GND nor2_seguro_0/B nor2_seguro
+.ends
+
+.subckt sumador_4bits VDD GND A0 A1 A2 A3 B0 B1 B2 B3 Cin S0 S1 S2 S3 Cout
+Xsumador_completo_0 A0 B0 S0 sumador_completo_1/Cin VDD GND Cin sumador_completo
+Xsumador_completo_1 A1 B1 S1 sumador_completo_2/Cin VDD GND sumador_completo_1/Cin
++ sumador_completo
+Xsumador_completo_2 A2 B2 S2 sumador_completo_3/Cin VDD GND sumador_completo_2/Cin
++ sumador_completo
+Xsumador_completo_3 A3 B3 S3 Cout VDD GND sumador_completo_3/Cin sumador_completo
+.ends
+

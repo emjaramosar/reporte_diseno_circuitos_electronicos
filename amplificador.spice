@@ -1,0 +1,15 @@
+* NGSPICE file created from amplificador.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_4JCDGN D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_pr__res_high_po_0p69_GX8R73 R1 R2 VSUBS
+X0 R1 R2 VSUBS sky130_fd_pr__res_high_po_0p69 l=6
+.ends
+
+.subckt amplificador VDD Y A GND
+Xmosfet1 GND Y A GND sky130_fd_pr__nfet_01v8_4JCDGN
+Xresistencia1 VDD Y GND sky130_fd_pr__res_high_po_0p69_GX8R73
+.ends
+

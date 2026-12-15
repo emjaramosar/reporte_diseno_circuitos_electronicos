@@ -1,0 +1,25 @@
+* NGSPICE file created from nand2_compacto.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_LCDTAN D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_V9WH3D D S G w_n157_n151#
+X0 S G D w_n157_n151# sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.63
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_6NWN2S D S G w_n155_n151#
+X0 S G D w_n155_n151# sky130_fd_pr__pfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_F4HKJK D S G VSUBS
+X0 S G D VSUBS sky130_fd_pr__nfet_01v8 ad=0.1537 pd=1.64 as=0.1537 ps=1.64 w=0.53 l=0.61
+.ends
+
+.subckt nand2_compacto VDD A OUT B GND
+Xsky130_fd_pr__nfet_01v8_LCDTAN_0 GND sky130_fd_pr__nfet_01v8_LCDTAN_0/S A GND sky130_fd_pr__nfet_01v8_LCDTAN
+XM1 OUT VDD A VDD sky130_fd_pr__pfet_01v8_V9WH3D
+Xsky130_fd_pr__pfet_01v8_6NWN2S_0 OUT VDD B VDD sky130_fd_pr__pfet_01v8_6NWN2S
+Xsky130_fd_pr__nfet_01v8_F4HKJK_0 sky130_fd_pr__nfet_01v8_LCDTAN_0/S OUT B GND sky130_fd_pr__nfet_01v8_F4HKJK
+.ends
+

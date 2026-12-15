@@ -1,0 +1,171 @@
+timestamp 1796707187
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use nand2_cmos nand2_cmos_2 1 0 3642 0 1 934
+use nand2_cmos nand2_cmos_1 1 0 1548 0 1 92
+use nand2_cmos nand2_cmos_0 1 0 1586 0 1 2108
+use inverter_drc inverter_drc_0 1 0 464 0 1 562
+port "Y" 3 3814 882 3846 910 m1
+port "S" 2 44 438 76 466 m1
+port "D1" 1 1486 -428 1518 -400 m1
+port "D0" 0 1532 1592 1564 1620 m1
+port "GND" 5 264 -356 296 -328 m1
+port "VDD" 4 2132 3070 2164 3098 m1
+node "Y" 0 0 3814 882 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S" 0 0 44 438 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D1" 0 0 1486 -428 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D0" 0 0 1532 1592 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "GND" 5 444.788 264 -356 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 74244 3400 0 0 0 0 0 0 0 0 0 0
+node "m1_2194_n98#" 7 1276.77 2194 -98 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 167608 6432 0 0 0 0 0 0 0 0 0 0
+node "m1_32_n714#" 15 1383.29 32 -714 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 147616 8356 0 0 0 0 0 0 0 0 0 0
+node "m1_2220_n600#" 12 1187.16 2220 -600 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14400 840 134076 6812 0 0 0 0 0 0 0 0
+node "m1_610_400#" 14 1261.9 610 400 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 114120 7212 0 0 0 0 0 0 0 0 0 0
+node "m1_2192_1904#" 7 1156.02 2192 1904 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 154472 4936 41544 1996 0 0 0 0 0 0 0 0
+node "VDD" 30 4056.92 2132 3070 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 323800 15264 99892 4976 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_610_400#" "m1_32_n714#" 1.78962
+cap "m1_2192_1904#" "m1_610_400#" 63.0794
+cap "m1_32_n714#" "GND" 222.657
+cap "m1_2220_n600#" "m1_2194_n98#" 66.7195
+cap "VDD" "m1_610_400#" 58.469
+cap "VDD" "GND" 0.962178
+cap "VDD" "m1_32_n714#" 1.19808
+cap "VDD" "m1_2192_1904#" 24.7868
+cap "m1_610_400#" "m1_2220_n600#" 71.0553
+cap "m1_610_400#" "m1_2194_n98#" 7.36859
+cap "m1_2220_n600#" "GND" 1.41595
+cap "m1_2220_n600#" "m1_32_n714#" 73.8929
+cap "m1_2192_1904#" "m1_2220_n600#" 95.2488
+cap "m1_32_n714#" "m1_2194_n98#" 17.8378
+cap "m1_2192_1904#" "m1_2194_n98#" 13.5521
+cap "VDD" "m1_2220_n600#" 36.9139
+cap "m1_610_400#" "GND" 4.82495
+cap "inverter_drc_0/VDD" "nand2_cmos_0/B" 11.753
+cap "nand2_cmos_0/B" "D1" 0.18519
+cap "inverter_drc_0/VDD" "nand2_cmos_1/GND" 1.45197
+cap "nand2_cmos_0/B" "S" 2.19975
+cap "S" "nand2_cmos_1/OUT" 0.0321978
+cap "nand2_cmos_1/VDD" "S" 7.53599
+cap "nand2_cmos_0/B" "nand2_cmos_1/OUT" 0.0264903
+cap "nand2_cmos_1/GND" "D1" 0.963661
+cap "nand2_cmos_1/VDD" "nand2_cmos_0/B" 39.763
+cap "nand2_cmos_1/GND" "S" 58.2408
+cap "nand2_cmos_1/GND" "nand2_cmos_0/B" 3.00956
+cap "nand2_cmos_1/GND" "nand2_cmos_1/OUT" 1.88894
+cap "nand2_cmos_1/VDD" "nand2_cmos_1/GND" 17.2518
+cap "inverter_drc_0/VDD" "S" 1.39776
+cap "S" "nand2_cmos_1/VDD" 0.00881165
+cap "S" "nand2_cmos_0/B" 0.162923
+cap "D1" "S" 1.18382
+cap "nand2_cmos_2/A" "nand2_cmos_2/GND" 0.718868
+cap "nand2_cmos_1/OUT" "nand2_cmos_2/GND" 60.1498
+cap "inverter_drc_0/VDD" "nand2_cmos_2/GND" 0.262225
+cap "S" "nand2_cmos_2/GND" 215.589
+cap "S" "nand2_cmos_1/OUT" 5.43779
+cap "nand2_cmos_0/B" "nand2_cmos_1/VDD" 0.388426
+cap "D1" "nand2_cmos_1/VDD" 2.84217e-14
+cap "nand2_cmos_0/a_28_n320#" "nand2_cmos_1/VDD" 0.0455153
+cap "D1" "nand2_cmos_0/B" 0.142241
+cap "nand2_cmos_1/VDD" "nand2_cmos_0/VDD" 0.0507193
+cap "nand2_cmos_2/a_28_n320#" "nand2_cmos_2/GND" 0.345088
+cap "nand2_cmos_1/a_28_n320#" "nand2_cmos_2/GND" 4.30965
+cap "nand2_cmos_1/VDD" "nand2_cmos_2/GND" 252.851
+cap "nand2_cmos_2/A" "nand2_cmos_1/VDD" 5.15467
+cap "nand2_cmos_0/B" "nand2_cmos_2/GND" 0.0555435
+cap "nand2_cmos_1/OUT" "nand2_cmos_1/VDD" 41.4015
+cap "D1" "nand2_cmos_2/GND" 7.76838
+cap "D1" "D0" 0.290909
+cap "nand2_cmos_1/OUT" "nand2_cmos_0/B" -0.209795
+cap "D1" "nand2_cmos_1/OUT" -7.10543e-15
+cap "nand2_cmos_2/A" "nand2_cmos_2/B" -0.500376
+cap "nand2_cmos_2/GND" "nand2_cmos_2/B" 52.2367
+cap "nand2_cmos_2/B" "Y" 0.00602248
+cap "nand2_cmos_2/A" "nand2_cmos_2/GND" 133.464
+cap "nand2_cmos_2/A" "Y" 0.000795565
+cap "nand2_cmos_1/VDD" "nand2_cmos_2/B" 0.00185611
+cap "nand2_cmos_2/B" "nand2_cmos_2/VDD" 4.4589
+cap "nand2_cmos_2/A" "nand2_cmos_1/VDD" 22.8541
+cap "nand2_cmos_1/VDD" "nand2_cmos_2/GND" 6.08518
+cap "nand2_cmos_2/A" "nand2_cmos_2/VDD" 23.7929
+cap "nand2_cmos_2/GND" "nand2_cmos_2/VDD" -0.0969286
+cap "nand2_cmos_2/A" "nand2_cmos_2/B" -0.840794
+cap "nand2_cmos_2/GND" "Y" -2.88109
+cap "nand2_cmos_2/GND" "nand2_cmos_2/VDD" -5.22121
+cap "nand2_cmos_2/B" "Y" 4.49923
+cap "nand2_cmos_2/VDD" "nand2_cmos_2/B" 17.6642
+cap "nand2_cmos_2/GND" "nand2_cmos_2/B" 54.058
+cap "nand2_cmos_1/VDD" "D0" 0.482784
+cap "nand2_cmos_1/GND" "nand2_cmos_0/B" 8.07273
+cap "nand2_cmos_1/VDD" "S" 0.527434
+cap "S" "nand2_cmos_0/B" 0.630143
+cap "nand2_cmos_1/VDD" "nand2_cmos_0/OUT" 0.98374
+cap "nand2_cmos_1/VDD" "nand2_cmos_0/B" 82.7595
+cap "nand2_cmos_1/VDD" "nand2_cmos_1/GND" 11.4967
+cap "nand2_cmos_1/OUT" "D0" 0.0381876
+cap "nand2_cmos_0/a_28_n320#" "nand2_cmos_2/VDD" 9.94962
+cap "nand2_cmos_2/A" "nand2_cmos_2/GND" 1.30491
+cap "nand2_cmos_1/OUT" "nand2_cmos_2/VDD" 1.15623
+cap "D0" "nand2_cmos_2/VDD" 23.5395
+cap "nand2_cmos_1/OUT" "nand2_cmos_0/B" -0.175961
+cap "D0" "nand2_cmos_0/B" 0.416669
+cap "nand2_cmos_0/B" "nand2_cmos_2/VDD" 73.6211
+cap "nand2_cmos_2/GND" "nand2_cmos_2/a_28_n320#" 0.209144
+cap "S" "nand2_cmos_2/VDD" -0.534516
+cap "S" "nand2_cmos_0/B" 0.32452
+cap "nand2_cmos_1/OUT" "nand2_cmos_2/GND" 0.0172525
+cap "nand2_cmos_2/GND" "nand2_cmos_2/VDD" 216.72
+cap "nand2_cmos_2/GND" "Y" 0.541057
+cap "nand2_cmos_1/a_28_n320#" "nand2_cmos_2/VDD" 0.471933
+cap "nand2_cmos_2/GND" "nand2_cmos_0/B" 88.589
+cap "D0" "D1" 0.539892
+cap "D0" "nand2_cmos_2/A" 0.0173776
+cap "nand2_cmos_2/A" "nand2_cmos_2/VDD" 110.27
+cap "nand2_cmos_2/A" "nand2_cmos_0/B" 3.83831
+cap "nand2_cmos_2/B" "Y" 0.00491804
+cap "nand2_cmos_2/B" "nand2_cmos_2/VDD" 0.0045384
+cap "D0" "nand2_cmos_2/A" 0.335632
+cap "nand2_cmos_2/B" "nand2_cmos_2/A" 0.159968
+cap "nand2_cmos_2/GND" "nand2_cmos_2/VDD" 0.438893
+cap "nand2_cmos_0/B" "nand2_cmos_2/B" 0.00466865
+cap "nand2_cmos_2/A" "Y" 6.42421
+cap "nand2_cmos_2/A" "nand2_cmos_2/GND" 3.122
+cap "nand2_cmos_2/A" "nand2_cmos_2/VDD" 58.7891
+cap "nand2_cmos_0/B" "nand2_cmos_2/VDD" 0.0290354
+cap "nand2_cmos_0/B" "nand2_cmos_2/A" 1.84049
+cap "nand2_cmos_2/VDD" "nand2_cmos_2/A" 0.00156771
+cap "nand2_cmos_2/VDD" "nand2_cmos_2/B" 0.180704
+cap "nand2_cmos_2/VDD" "nand2_cmos_2/GND" -0.147605
+cap "nand2_cmos_1/VDD" "nand2_cmos_0/GND" 0.132027
+cap "nand2_cmos_1/VDD" "nand2_cmos_0/OUT" 0.784388
+cap "nand2_cmos_1/VDD" "D0" 0.269944
+cap "nand2_cmos_2/VDD" "nand2_cmos_0/B" 8.22571
+cap "nand2_cmos_0/B" "nand2_cmos_0/OUT" 0.00332929
+cap "nand2_cmos_2/VDD" "nand2_cmos_0/GND" -0.0217069
+cap "nand2_cmos_2/VDD" "D0" 9.2783
+cap "nand2_cmos_2/VDD" "nand2_cmos_0/a_28_n320#" 0.109016
+cap "nand2_cmos_2/VDD" "nand2_cmos_0/OUT" 75.6251
+merge "nand2_cmos_2/GND" "inverter_drc_0/GND" -1234.92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -17240 -1224 0 0 0 0 0 0 0 0 0 0
+merge "inverter_drc_0/GND" "nand2_cmos_0/GND"
+merge "nand2_cmos_0/GND" "nand2_cmos_1/GND"
+merge "nand2_cmos_1/GND" "VSUBS"
+merge "VSUBS" "m1_2220_n600#"
+merge "m1_2220_n600#" "GND"
+merge "inverter_drc_0/IN" "S" -301.379 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2448 -276 0 0 0 0 0 0 0 0 0 0
+merge "S" "nand2_cmos_1/B"
+merge "nand2_cmos_1/B" "m1_32_n714#"
+merge "nand2_cmos_0/VDD" "nand2_cmos_2/VDD" -1313.54 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -12792 -916 0 0 0 0 0 0 0 0 0 0
+merge "nand2_cmos_2/VDD" "inverter_drc_0/VDD"
+merge "inverter_drc_0/VDD" "nand2_cmos_1/VDD"
+merge "nand2_cmos_1/VDD" "VDD"
+merge "nand2_cmos_2/B" "nand2_cmos_1/OUT" -254.707 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1368 -252 0 0 0 0 0 0 0 0 0 0
+merge "nand2_cmos_1/OUT" "m1_2194_n98#"
+merge "nand2_cmos_2/A" "nand2_cmos_0/OUT" -418.613 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10872 -568 0 0 0 0 0 0 0 0 0 0
+merge "nand2_cmos_0/OUT" "m1_2192_1904#"
+merge "nand2_cmos_2/OUT" "Y" -14.9894 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nand2_cmos_0/A" "D0" -3.94661 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nand2_cmos_1/A" "D1" -1.20388 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "inverter_drc_0/OUT" "nand2_cmos_0/B" -565.633 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2280 -272 0 0 0 0 0 0 0 0 0 0
+merge "nand2_cmos_0/B" "m1_610_400#"

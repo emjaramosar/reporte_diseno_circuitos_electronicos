@@ -1,0 +1,276 @@
+timestamp 1797063700
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use nor2_seguro nor2_seguro_0 1 0 -1156 0 1 1080
+use medio_sumador medio_sumador_1 1 0 2638 0 1 3442
+use medio_sumador medio_sumador_0 1 0 -370 0 1 3438
+use inverter_compacto inverter_compacto_0 1 0 3538 0 1 678
+port "Cout" 4 3640 450 3660 470 m1
+port "Cin" 3 3054 3444 3074 3464 m2
+port "S" 2 4888 4022 4908 4042 m1
+port "B" 1 42 3440 62 3460 m2
+port "A" 0 -142 5144 -70 5160 m2
+port "GND" 5 4258 -810 4298 -788 m1
+port "VDD" 6 140 5718 180 5740 m1
+node "Cout" 0 0 3640 450 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Cin" 0 0 3054 3444 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "S" 0 0 4888 4022 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 0 0 42 3440 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A" 0 0 -142 5144 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "GND" 26 2638.63 4258 -810 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 197544 12932 0 0 0 0 0 0 0 0 0 0
+node "m1_3398_502#" 11 1310.85 3398 502 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5740 304 132224 6860 0 0 0 0 0 0 0 0
+node "m1_1300_1428#" 9 633.273 1300 1428 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69824 4428 0 0 0 0 0 0 0 0 0 0
+node "m1_3634_1710#" 13 1591.16 3634 1710 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4440 268 180948 8816 0 0 0 0 0 0 0 0
+node "m1_404_990#" 4 399.516 404 990 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9600 560 47008 2212 0 0 0 0 0 0 0 0
+node "m1_1854_4056#" 6 856.444 1854 4056 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3952 256 85360 4068 0 0 0 0 0 0 0 0
+node "VDD" 53 5176.48 140 5718 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 392248 25500 25760 1232 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "VDD" "m1_404_990#" 76.4502
+cap "GND" "m1_1300_1428#" 0.651651
+cap "m1_1300_1428#" "m1_3398_502#" 0.915146
+cap "m1_3634_1710#" "VDD" 52.8384
+cap "GND" "m1_3634_1710#" 1.4095
+cap "m1_3634_1710#" "m1_3398_502#" 26.937
+cap "m1_1300_1428#" "m1_404_990#" 0.0401341
+cap "GND" "VDD" 7.57044
+cap "m1_3398_502#" "VDD" 6.03741
+cap "m1_3634_1710#" "m1_1300_1428#" 30.6526
+cap "m1_3634_1710#" "m1_404_990#" 38.4231
+cap "GND" "m1_3398_502#" 20.2328
+cap "VDD" "m1_1854_4056#" 2.1575
+cap "m1_1300_1428#" "VDD" 192.5
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/A" 0.0919433
+cap "nor2_seguro_0/Y" "nor2_seguro_0/VDD" 0.158243
+cap "nor2_seguro_0/Y" "nor2_seguro_0/GND" -2.84217e-14
+cap "nor2_seguro_0/A" "nor2_seguro_0/B" 0.0147273
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/GND" 0.265921
+cap "nor2_seguro_0/Y" "nor2_seguro_0/A" 0.792085
+cap "nor2_seguro_0/B" "nor2_seguro_0/VDD" 5.75191
+cap "nor2_seguro_0/B" "nor2_seguro_0/A" 0.0790432
+cap "medio_sumador_0/inverter_compacto_0/IN" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.00127031
+cap "medio_sumador_0/inverter_compacto_0/IN" "nor2_seguro_0/B" 1.00482
+cap "medio_sumador_0/inverter_compacto_0/VDD" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.000535289
+cap "nor2_seguro_0/GND" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.00092468
+cap "nor2_seguro_0/Y" "nor2_seguro_0/GND" 29.4587
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/GND" 0.00335813
+cap "nor2_seguro_0/B" "medio_sumador_0/inverter_compacto_0/VDD" 0.00284076
+cap "nor2_seguro_0/Y" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" -0.237488
+cap "nor2_seguro_0/B" "nor2_seguro_0/GND" 5.83324
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.0219772
+cap "nor2_seguro_0/Y" "nor2_seguro_0/VDD" -0.0581721
+cap "nor2_seguro_0/B" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 45.4547
+cap "nor2_seguro_0/B" "nor2_seguro_0/Y" 15.2197
+cap "nor2_seguro_0/A" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.00662452
+cap "nor2_seguro_0/Y" "nor2_seguro_0/A" 1.21507
+cap "nor2_seguro_0/Y" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.0723208
+cap "Cout" "nor2_seguro_0/Y" 0.176362
+cap "nor2_seguro_0/GND" "nor2_seguro_0/Y" 0.315041
+cap "nor2_seguro_0/Y" "nor2_seguro_0/B" 5.05484
+cap "inverter_compacto_0/IN" "inverter_compacto_0/VDD" 7.01516
+cap "medio_sumador_1/GND" "medio_sumador_1/C" -0.539187
+cap "inverter_compacto_0/IN" "medio_sumador_1/inverter_compacto_0/IN" 0.00740741
+cap "medio_sumador_1/GND" "inverter_compacto_0/IN" 5.90514
+cap "medio_sumador_1/C" "Cout" 0.0105025
+cap "inverter_compacto_0/IN" "Cout" 1.15981
+cap "medio_sumador_1/GND" "Cout" 23.7559
+cap "nor2_seguro_0/GND" "nor2_seguro_0/Y" 0.0539731
+cap "medio_sumador_0/nand2_compacto_2/VDD" "nor2_seguro_0/VDD" 12.9767
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/B" -0.0451275
+cap "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "nor2_seguro_0/VDD" 3.1439
+cap "nor2_seguro_0/A" "medio_sumador_0/nand2_compacto_2/B" 4.11036
+cap "nor2_seguro_0/GND" "nor2_seguro_0/B" 0.168665
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_2/B" 7.41939
+cap "nor2_seguro_0/A" "nor2_seguro_0/VDD" 131.071
+cap "nor2_seguro_0/A" "nor2_seguro_0/Y" 1.32506
+cap "nor2_seguro_0/Y" "medio_sumador_0/nand2_compacto_2/B" 0.019805
+cap "nor2_seguro_0/A" "nor2_seguro_0/GND" 3.50108
+cap "nor2_seguro_0/GND" "medio_sumador_0/nand2_compacto_2/B" 7.10543e-15
+cap "nor2_seguro_0/Y" "nor2_seguro_0/VDD" 0.514115
+cap "nor2_seguro_0/GND" "nor2_seguro_0/VDD" 14.962
+cap "nor2_seguro_0/A" "medio_sumador_0/nand2_compacto_2/VDD" 0.107072
+cap "nor2_seguro_0/A" "nor2_seguro_0/B" -0.0184906
+cap "B" "nor2_seguro_0/A" 0.0479495
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_2/B" 1.5432
+cap "nor2_seguro_0/B" "nor2_seguro_0/GND" 90.0754
+cap "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "nor2_seguro_0/A" 14.3796
+cap "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "medio_sumador_0/nand2_compacto_2/VDD" 0.136264
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/A" 19.3494
+cap "nor2_seguro_0/Y" "nor2_seguro_0/A" 1.44085
+cap "nor2_seguro_0/GND" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 0.0353197
+cap "nor2_seguro_0/B" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 10.1443
+cap "nor2_seguro_0/GND" "nor2_seguro_0/VDD" 67.4194
+cap "medio_sumador_0/nand2_compacto_2/B" "nor2_seguro_0/A" 32.8579
+cap "nor2_seguro_0/B" "nor2_seguro_0/VDD" 10.4379
+cap "nor2_seguro_0/GND" "medio_sumador_0/nand2_compacto_2/B" -0.313568
+cap "nor2_seguro_0/B" "medio_sumador_0/nand2_compacto_2/B" 2.00766
+cap "nor2_seguro_0/GND" "medio_sumador_0/nand2_compacto_2/OUT" 0.1039
+cap "nor2_seguro_0/B" "medio_sumador_0/nand2_compacto_2/OUT" 6.18791
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" 20.5517
+cap "medio_sumador_0/nand2_compacto_2/VDD" "nor2_seguro_0/A" 0.207767
+cap "nor2_seguro_0/GND" "nor2_seguro_0/A" 47.0711
+cap "nor2_seguro_0/Y" "nor2_seguro_0/VDD" 0.241265
+cap "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.S" "medio_sumador_0/nand2_compacto_2/B" 0.137388
+cap "nor2_seguro_0/B" "nor2_seguro_0/A" 2.75984
+cap "nor2_seguro_0/B" "medio_sumador_1/nand2_compacto_2/VDD" 3.37117
+cap "nor2_seguro_0/B" "nor2_seguro_0/GND" 7.10543e-15
+cap "nor2_seguro_0/GND" "medio_sumador_1/nand2_compacto_2/VDD" 14.9227
+cap "Cin" "nor2_seguro_0/B" 3.0264
+cap "medio_sumador_1/nand2_compacto_2/B" "medio_sumador_1/C" 107.914
+cap "medio_sumador_1/GND" "inverter_compacto_0/VDD" 12.5229
+cap "inverter_compacto_0/IN" "medio_sumador_1/C" 0.660373
+cap "medio_sumador_1/nand2_compacto_2/VDD" "medio_sumador_1/C" 1.3039
+cap "medio_sumador_1/GND" "Cout" 11.416
+cap "medio_sumador_1/GND" "medio_sumador_1/C" 13.1251
+cap "inverter_compacto_0/IN" "medio_sumador_1/nand2_compacto_2/B" 1.12209
+cap "inverter_compacto_0/VDD" "medio_sumador_1/C" 5.35354
+cap "medio_sumador_1/GND" "medio_sumador_1/nand2_compacto_2/B" -2.05709
+cap "inverter_compacto_0/VDD" "medio_sumador_1/nand2_compacto_2/B" 1.40941
+cap "Cout" "medio_sumador_1/C" 0.782471
+cap "medio_sumador_1/nand2_compacto_2/VDD" "inverter_compacto_0/IN" 0.0873772
+cap "medio_sumador_1/GND" "inverter_compacto_0/IN" 2.21859
+cap "Cin" "medio_sumador_1/C" 1.00906
+cap "inverter_compacto_0/VDD" "inverter_compacto_0/IN" -0.341238
+cap "medio_sumador_1/GND" "medio_sumador_1/nand2_compacto_2/VDD" 1.41831
+cap "Cout" "medio_sumador_1/nand2_compacto_2/B" 0.464209
+cap "medio_sumador_1/nand2_compacto_2/VDD" "inverter_compacto_0/VDD" 0.460468
+cap "nor2_seguro_0/A" "medio_sumador_0/nand2_compacto_2/VDD" 0.0149741
+cap "B" "nor2_seguro_0/VDD" 0.371429
+cap "nor2_seguro_0/A" "nor2_seguro_0/VDD" 0.231781
+cap "nor2_seguro_0/VDD" "medio_sumador_0/GND" 0.16478
+cap "nor2_seguro_0/A" "B" 0.00108935
+cap "nor2_seguro_0/A" "medio_sumador_0/GND" 0.00294216
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_2/B" 0.0309445
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_2/VDD" 225.117
+cap "medio_sumador_0/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "nor2_seguro_0/A" 0.0152726
+cap "nor2_seguro_0/VDD" "B" 0.0110282
+cap "medio_sumador_0/nand2_compacto_2/B" "medio_sumador_1/nand2_compacto_2/M1/S" 0.283216
+cap "m1_3634_1710#" "medio_sumador_1/nand2_compacto_2/GND" 0.24507
+cap "medio_sumador_0/nand2_compacto_3/B" "nor2_seguro_0/A" 0.00415268
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_2/B" 0.0378229
+cap "Cin" "medio_sumador_0/nand2_compacto_3/B" 4.30716
+cap "B" "nor2_seguro_0/A" 0.0480349
+cap "medio_sumador_1/nand2_compacto_2/GND" "nor2_seguro_0/A" 0.435684
+cap "medio_sumador_1/nand2_compacto_2/GND" "medio_sumador_0/nand2_compacto_3/B" -0.12285
+cap "medio_sumador_1/nand2_compacto_2/M1/S" "medio_sumador_0/nand2_compacto_3/B" 1.44533
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0263035
+cap "medio_sumador_0/nand2_compacto_2/B" "medio_sumador_0/nand2_compacto_3/B" 5.68434e-14
+cap "nor2_seguro_0/VDD" "nor2_seguro_0/A" 0.230668
+cap "nor2_seguro_0/VDD" "medio_sumador_0/nand2_compacto_3/B" 0.00469485
+cap "m1_3634_1710#" "medio_sumador_0/nand2_compacto_3/B" 6.18791
+cap "medio_sumador_1/nand2_compacto_2/GND" "medio_sumador_1/nand2_compacto_2/M1/S" 12.996
+cap "medio_sumador_1/nand2_compacto_2/VDD" "Cin" 7.10543e-15
+cap "medio_sumador_1/nand2_compacto_2/VDD" "medio_sumador_1/GND" 27.9187
+cap "medio_sumador_0/nand2_compacto_3/B" "Cin" 4.30716
+cap "medio_sumador_1/C" "Cin" 3.0264
+cap "medio_sumador_0/nand2_compacto_3/B" "medio_sumador_1/nand2_compacto_2/VDD" 0.942013
+cap "medio_sumador_1/C" "medio_sumador_1/nand2_compacto_2/VDD" 2.30677
+cap "medio_sumador_1/GND" "medio_sumador_1/nand2_compacto_2/VDD" 1.21244
+cap "medio_sumador_1/C" "medio_sumador_1/nand2_compacto_2/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0276669
+cap "medio_sumador_1/C" "medio_sumador_1/nand2_compacto_2/VDD" 0.440847
+cap "medio_sumador_1/nand2_compacto_2/VDD" "inverter_compacto_0/VDD" 0.172547
+cap "medio_sumador_1/C" "medio_sumador_1/GND" 0.387105
+cap "medio_sumador_1/GND" "medio_sumador_1/nand2_compacto_3/B" 0.0253294
+cap "medio_sumador_1/GND" "inverter_compacto_0/VDD" 0.171664
+cap "medio_sumador_1/C" "Cin" 1.04611
+cap "medio_sumador_0/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_0/VDD" 0.00181493
+cap "medio_sumador_0/VDD" "A" 1.43601
+cap "B" "medio_sumador_0/VDD" 0.465272
+cap "medio_sumador_0/nand2_compacto_3/GND" "medio_sumador_0/VDD" 0.216025
+cap "medio_sumador_0/nand2_compacto_2/B" "medio_sumador_0/VDD" 0.0116378
+cap "medio_sumador_0/S" "medio_sumador_0/nand2_compacto_3/GND" 0.0141402
+cap "medio_sumador_0/nand2_compacto_3/B" "medio_sumador_1/nand2_compacto_2/GND" 0.559704
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/nand2_compacto_2/GND" 0.00222916
+cap "medio_sumador_1/A" "medio_sumador_1/VDD" 37.0229
+cap "medio_sumador_0/nand2_compacto_3/B" "medio_sumador_1/VDD" 3.34424
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/VDD" 0.00863914
+cap "Cin" "medio_sumador_1/A" 0.292147
+cap "medio_sumador_1/A" "medio_sumador_1/nand2_compacto_0/OUT" 0.0113911
+cap "Cin" "medio_sumador_0/nand2_compacto_3/A" 0.00400558
+cap "Cin" "medio_sumador_0/nand2_compacto_3/B" 6.46956
+cap "medio_sumador_0/nand2_compacto_3/B" "medio_sumador_1/nand2_compacto_0/OUT" 0.0555645
+cap "medio_sumador_1/A" "medio_sumador_0/nand2_compacto_3/B" 31.2758
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/A" 28.3837
+cap "medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_1/nand2_compacto_2/GND" 0.000914883
+cap "medio_sumador_1/nand2_compacto_2/GND" "medio_sumador_1/VDD" 4.77674
+cap "medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_1/VDD" 0.0588847
+cap "medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_0/nand2_compacto_3/B" 0.277246
+cap "medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_0/nand2_compacto_3/A" 0.00380471
+cap "medio_sumador_1/A" "medio_sumador_1/nand2_compacto_2/GND" 0.757148
+cap "Cin" "medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00113949
+cap "medio_sumador_1/VDD" "medio_sumador_0/nand2_compacto_2/B" 0.011192
+cap "medio_sumador_1/VDD" "Cin" 2.84217e-14
+cap "medio_sumador_1/VDD" "medio_sumador_1/nand2_compacto_3/GND" 4.78293
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/A" 0.091356
+cap "medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_0/nand2_compacto_3/B" 0.0111303
+cap "medio_sumador_1/A" "medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0167684
+cap "medio_sumador_0/nand2_compacto_3/A" "Cin" 0.00118354
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/nand2_compacto_3/GND" 0.035263
+cap "medio_sumador_1/A" "medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0010128
+cap "medio_sumador_0/nand2_compacto_3/VDD" "medio_sumador_1/A" 1.03718
+cap "medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "Cin" 0.00167738
+cap "medio_sumador_1/A" "medio_sumador_0/nand2_compacto_3/B" 0.938971
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/VDD" 0.241382
+cap "medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "Cin" 7.10543e-15
+cap "medio_sumador_0/nand2_compacto_3/B" "Cin" 6.36395
+cap "medio_sumador_1/VDD" "medio_sumador_0/nand2_compacto_3/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.0682346
+cap "medio_sumador_1/nand2_compacto_3/GND" "medio_sumador_0/nand2_compacto_3/B" 0.118206
+cap "medio_sumador_1/A" "Cin" 0.383315
+cap "medio_sumador_1/A" "medio_sumador_1/nand2_compacto_3/GND" 0.820798
+cap "medio_sumador_0/nand2_compacto_3/VDD" "medio_sumador_1/VDD" 9.26278
+cap "medio_sumador_1/VDD" "medio_sumador_0/nand2_compacto_3/B" 1.25107
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/nand2_compacto_0/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" 0.00522303
+cap "medio_sumador_1/nand2_compacto_3/GND" "Cin" -7.10543e-15
+cap "medio_sumador_1/A" "medio_sumador_1/VDD" 18.5497
+cap "medio_sumador_1/A" "medio_sumador_1/nand2_compacto_3/GND" 0.010417
+cap "medio_sumador_0/VDD" "medio_sumador_0/nand2_compacto_3/GND" 0.0381712
+cap "medio_sumador_0/nand2_compacto_3/GND" "medio_sumador_0/S" 0.00223266
+cap "A" "medio_sumador_0/VDD" 2.08366
+cap "medio_sumador_1/VDD" "medio_sumador_0/nand2_compacto_3/B" 1.29565
+cap "medio_sumador_1/VDD" "medio_sumador_0/nand2_compacto_1/B" 0.944124
+cap "medio_sumador_1/A" "medio_sumador_1/VDD" 3.39907
+cap "medio_sumador_1/VDD" "A" 0.422997
+cap "medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_1/VDD" 0.00591842
+cap "medio_sumador_1/VDD" "medio_sumador_0/nand2_compacto_3/A" 1.05914
+cap "medio_sumador_1/A" "medio_sumador_0/nand2_compacto_1/B" 0.0873463
+cap "medio_sumador_1/A" "A" 0.00434848
+cap "medio_sumador_0/nand2_compacto_1/sky130_fd_pr__nfet_01v8_LCDTAN_0/S" "medio_sumador_1/A" 0.00187327
+cap "medio_sumador_1/A" "medio_sumador_0/nand2_compacto_3/A" 18.8601
+cap "medio_sumador_0/nand2_compacto_3/VDD" "medio_sumador_1/VDD" 10.0135
+cap "medio_sumador_0/nand2_compacto_3/A" "medio_sumador_1/VDD" 0.0749567
+cap "medio_sumador_1/nand2_compacto_3/GND" "medio_sumador_1/A" 0.19682
+cap "medio_sumador_1/VDD" "medio_sumador_1/A" 50.4791
+cap "medio_sumador_1/A" "medio_sumador_1/nand2_compacto_3/GND" 0.0364466
+cap "medio_sumador_1/A" "medio_sumador_1/VDD" -0.000588364
+merge "medio_sumador_1/nand2_compacto_2/A" "medio_sumador_1/B" -80.096 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "medio_sumador_1/B" "Cin"
+merge "medio_sumador_1/nand2_compacto_2/GND" "medio_sumador_1/GND" -598.118 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2612 -480 0 0 0 0 0 0 0 0 0 0
+merge "medio_sumador_1/GND" "medio_sumador_1/inverter_compacto_0/GND"
+merge "medio_sumador_1/inverter_compacto_0/GND" "medio_sumador_0/GND"
+merge "medio_sumador_0/GND" "m1_1300_1428#"
+merge "m1_1300_1428#" "inverter_compacto_0/GND"
+merge "inverter_compacto_0/GND" "medio_sumador_1/VSUBS"
+merge "medio_sumador_1/VSUBS" "medio_sumador_0/VSUBS"
+merge "medio_sumador_0/VSUBS" "nor2_seguro_0/GND"
+merge "nor2_seguro_0/GND" "VSUBS"
+merge "VSUBS" "GND"
+merge "medio_sumador_1/A" "medio_sumador_0/S" -500.113 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2220 -208 -1756 -168 0 0 0 0 0 0 0 0
+merge "medio_sumador_0/S" "m1_1854_4056#"
+merge "medio_sumador_1/C" "nor2_seguro_0/B" -358.963 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1800 -180 -2448 -212 0 0 0 0 0 0 0 0
+merge "nor2_seguro_0/B" "m1_3634_1710#"
+merge "nor2_seguro_0/sky130_fd_pr__pfet_01v8_EY2WBR_0.G" "medio_sumador_0/C" -301.373 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4520 -408 0 0 0 0 0 0 0 0 0 0
+merge "medio_sumador_0/C" "nor2_seguro_0/A"
+merge "nor2_seguro_0/A" "m1_404_990#"
+merge "medio_sumador_1/VDD" "medio_sumador_0/VDD" -2495.43 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4772 -544 0 0 0 0 0 0 0 0 0 0
+merge "medio_sumador_0/VDD" "inverter_compacto_0/VDD"
+merge "inverter_compacto_0/VDD" "nor2_seguro_0/VDD"
+merge "nor2_seguro_0/VDD" "VDD"
+merge "medio_sumador_1/S" "S" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_0/OUT" "Cout" -65.5725 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "inverter_compacto_0/IN" "nor2_seguro_0/Y" -222.877 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1260 -144 -3496 -260 0 0 0 0 0 0 0 0
+merge "nor2_seguro_0/Y" "m1_3398_502#"
+merge "medio_sumador_0/A" "A" -6.59331 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "medio_sumador_0/B" "medio_sumador_0/nand2_compacto_2/A" -2.39332 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "medio_sumador_0/nand2_compacto_2/A" "B"

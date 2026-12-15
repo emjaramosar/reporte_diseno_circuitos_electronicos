@@ -1,0 +1,62 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796940114
+<< nmos >>
+rect -63 -84 63 22
+<< ndiff >>
+rect -121 10 -63 22
+rect -121 -72 -109 10
+rect -75 -72 -63 10
+rect -121 -84 -63 -72
+rect 63 10 121 22
+rect 63 -72 75 10
+rect 109 -72 121 10
+rect 63 -84 121 -72
+<< ndiffc >>
+rect -109 -72 -75 10
+rect 75 -72 109 10
+<< poly >>
+rect -63 94 63 110
+rect -63 60 -47 94
+rect 47 60 63 94
+rect -63 22 63 60
+rect -63 -110 63 -84
+<< polycont >>
+rect -47 60 47 94
+<< locali >>
+rect -63 60 -47 94
+rect 47 60 63 94
+rect -109 10 -75 26
+rect -109 -88 -75 -72
+rect 75 10 109 26
+rect 75 -88 109 -72
+<< viali >>
+rect -47 60 47 94
+rect -109 -72 -75 10
+rect 75 -72 109 10
+<< metal1 >>
+rect -59 94 59 100
+rect -59 60 -47 94
+rect 47 60 59 94
+rect -59 54 59 60
+rect -115 10 -69 22
+rect -115 -72 -109 10
+rect -75 -72 -69 10
+rect -115 -84 -69 -72
+rect 69 10 115 22
+rect 69 -72 75 10
+rect 109 -72 115 10
+rect 69 -84 115 -72
+<< labels >>
+rlabel ndiffc -92 -31 -92 -31 0 D
+port 1 nsew
+rlabel ndiffc 92 -31 92 -31 0 S
+port 2 nsew
+rlabel polycont 0 77 0 77 0 G
+port 3 nsew
+<< properties >>
+string gencell sky130_fd_pr__nfet_01v8
+string library sky130
+string parameters w 0.53 l 0.63 m 1 nf 1 diffcov 100 polycov 100 guard 0 glc 0 grc 0 gtc 0 gbc 0 tbcov 100 rlcov 100 topc 1 botc 0 poverlap 0 doverlap 1 lmin 0.15 wmin 0.42 class mosfet compatible {sky130_fd_pr__nfet_01v8 sky130_fd_pr__nfet_01v8_lvt  sky130_fd_bs_flash__special_sonosfet_star  sky130_fd_pr__nfet_g5v0d10v5 sky130_fd_pr__nfet_05v0_nvt  sky130_fd_pr__nfet_03v3_nvt} full_metal 0 conn_gates 0 viasrc 100 viadrn 100 viagate 100 viagb 0 viagr 0 viagl 0 viagt 0 doports 1
+<< end >>

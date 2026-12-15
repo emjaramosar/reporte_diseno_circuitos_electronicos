@@ -1,0 +1,9 @@
+* NGSPICE file created from nor2_seguro.ext - technology: sky130A
+
+.subckt nor2_seguro A Y VDD GND B
+X0 sky130_fd_pr__pfet_01v8_EY2WBR_1.S A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X1 Y B GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X2 sky130_fd_pr__pfet_01v8_EY2WBR_1.S B Y VDD sky130_fd_pr__pfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+X3 Y A GND GND sky130_fd_pr__nfet_01v8 ad=0.4872 pd=3.94 as=0.4872 ps=3.94 w=1.68 l=0.15
+.ends
+

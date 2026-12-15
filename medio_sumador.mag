@@ -1,0 +1,112 @@
+magic
+tech sky130A
+timestamp 1796968910
+<< metal1 >>
+rect 443 1078 890 1079
+rect -193 1063 890 1078
+rect -193 850 -178 1063
+rect -193 556 -177 850
+rect 446 838 451 864
+rect 485 838 490 864
+rect 687 839 692 866
+rect 725 839 730 866
+rect -193 540 54 556
+rect -193 -40 -177 540
+rect 31 317 36 343
+rect 70 317 75 343
+rect 274 318 279 345
+rect 307 318 312 345
+rect 405 146 420 666
+rect 875 524 890 1063
+rect 870 299 875 326
+rect 908 299 913 326
+rect -11 131 857 146
+rect -193 -55 461 -40
+rect -193 -599 -177 -55
+rect 430 -270 435 -241
+rect 475 -270 480 -241
+rect 675 -271 680 -235
+rect 714 -271 719 -235
+rect 825 -439 840 131
+rect 395 -455 840 -439
+rect -193 -615 429 -599
+rect 395 -819 400 -791
+rect 429 -819 434 -791
+rect 825 -990 840 -455
+rect 420 -1005 841 -990
+<< via1 >>
+rect 451 838 485 864
+rect 692 839 725 866
+rect 36 317 70 343
+rect 279 318 307 345
+rect 875 299 908 326
+rect 435 -270 475 -241
+rect 680 -271 714 -235
+rect 400 -819 429 -791
+<< metal2 >>
+rect 451 866 485 869
+rect 45 864 485 866
+rect 45 845 451 864
+rect 46 348 65 845
+rect 692 866 725 871
+rect 451 833 485 838
+rect 36 343 70 348
+rect 36 312 70 317
+rect 279 345 307 350
+rect 611 340 631 856
+rect 725 845 896 865
+rect 692 834 725 839
+rect 307 318 631 340
+rect 279 313 307 318
+rect 204 -239 223 313
+rect 205 -245 223 -239
+rect 435 -241 475 -236
+rect 205 -263 435 -245
+rect 611 -249 631 318
+rect 875 331 896 845
+rect 875 326 908 331
+rect 875 294 908 299
+rect 435 -275 475 -270
+rect 605 -255 631 -249
+rect 680 -235 714 -230
+rect 400 -791 429 -786
+rect 605 -796 625 -255
+rect 1044 -245 1059 315
+rect 714 -264 1059 -245
+rect 680 -276 714 -271
+rect 429 -816 625 -796
+rect 400 -824 429 -819
+use inverter_compacto  inverter_compacto_0
+timestamp 1796883823
+transform 1 0 460 0 1 -731
+box -85 -282 63 175
+use nand2_compacto  nand2_compacto_0
+timestamp 1796940114
+transform 1 0 -75 0 1 368
+box 51 -242 375 220
+use nand2_compacto  nand2_compacto_1
+timestamp 1796940114
+transform 1 0 340 0 1 889
+box 51 -242 375 220
+use nand2_compacto  nand2_compacto_2
+timestamp 1796940114
+transform 1 0 327 0 1 -217
+box 51 -242 375 220
+use nand2_compacto  nand2_compacto_3
+timestamp 1796940114
+transform 1 0 763 0 1 356
+box 51 -242 375 220
+<< labels >>
+flabel metal2 s 49 848 74 862 0 FreeSans 560 0 0 0 A
+port 0 nsew signal input
+flabel metal2 s 208 70 222 83 0 FreeSans 560 0 0 0 B
+port 1 nsew signal input
+flabel metal1 s 1122 316 1136 329 0 FreeSans 560 0 0 0 S
+port 2 nsew signal output
+flabel metal1 s 510 -852 520 -840 0 FreeSans 560 0 0 0 C
+port 3 nsew signal output
+flabel metal1 s -189 1064 -179 1076 0 FreeSans 560 0 0 0 VDD
+port 4 nsew power bidirectional
+flabel metal1 s 825 -1000 835 -988 0 FreeSans 560 0 0 0 GND
+port 5 nsew ground bidirectional
+<< end >>

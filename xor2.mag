@@ -1,0 +1,285 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796620860
+<< nwell >>
+rect 260 362 460 562
+rect -2 0 1418 362
+<< psubdiff >>
+rect 162 -796 186 -758
+rect 234 -796 258 -758
+<< nsubdiff >>
+rect 310 480 410 510
+rect 310 440 340 480
+rect 380 440 410 480
+rect 310 410 410 440
+<< psubdiffcont >>
+rect 186 -796 234 -758
+<< nsubdiffcont >>
+rect 340 440 380 480
+<< locali >>
+rect 320 480 400 500
+rect 320 440 340 480
+rect 380 440 400 480
+rect 320 420 400 440
+rect 170 -796 186 -758
+rect 234 -796 250 -758
+<< viali >>
+rect 340 440 380 480
+rect 186 -796 234 -758
+<< metal1 >>
+rect 322 480 400 498
+rect 322 440 340 480
+rect 380 440 400 480
+rect 322 420 400 440
+rect 340 380 370 420
+rect 48 350 892 380
+rect 48 260 80 350
+rect 290 260 322 350
+rect 528 260 560 350
+rect 620 260 630 320
+rect 690 260 700 320
+rect 860 262 892 350
+rect 970 250 980 310
+rect 1040 250 1050 310
+rect 1340 260 1350 320
+rect 1410 260 1420 320
+rect 620 192 794 220
+rect 1104 190 1278 218
+rect 150 120 236 150
+rect 390 120 480 150
+rect 76 4 142 60
+rect 90 -30 120 4
+rect 64 -88 74 -30
+rect 134 -88 144 -30
+rect 90 -336 120 -88
+rect 206 -120 236 120
+rect 316 4 382 60
+rect 184 -180 194 -120
+rect 254 -180 264 -120
+rect 70 -394 136 -336
+rect 206 -442 236 -180
+rect 340 -192 370 4
+rect 316 -250 326 -192
+rect 386 -250 396 -192
+rect 340 -338 370 -250
+rect 450 -272 480 120
+rect 556 2 622 62
+rect 798 4 864 64
+rect 576 -32 606 2
+rect 550 -90 560 -32
+rect 620 -90 630 -32
+rect 426 -330 436 -272
+rect 496 -330 506 -272
+rect 320 -396 386 -338
+rect 450 -440 480 -330
+rect 576 -336 606 -90
+rect 818 -192 848 4
+rect 1036 2 1102 62
+rect 1174 40 1206 190
+rect 1054 -128 1084 2
+rect 1150 -20 1160 40
+rect 1220 -20 1230 40
+rect 1278 4 1344 64
+rect 1174 -40 1206 -20
+rect 1030 -184 1040 -128
+rect 1100 -184 1110 -128
+rect 796 -250 806 -192
+rect 866 -250 876 -192
+rect 818 -336 848 -250
+rect 1054 -336 1084 -184
+rect 1296 -250 1326 4
+rect 1270 -308 1280 -250
+rect 1340 -308 1350 -250
+rect 1296 -336 1326 -308
+rect 558 -394 624 -336
+rect 800 -394 866 -336
+rect 1042 -394 1108 -336
+rect 1280 -394 1346 -336
+rect 140 -472 236 -442
+rect 384 -470 480 -440
+rect 632 -532 796 -500
+rect 1110 -530 1274 -498
+rect 40 -656 70 -590
+rect 290 -656 320 -590
+rect 480 -620 490 -560
+rect 550 -620 560 -560
+rect 860 -656 890 -580
+rect 960 -624 970 -564
+rect 1030 -624 1040 -564
+rect 1340 -656 1370 -580
+rect 40 -686 1370 -656
+rect 196 -742 226 -686
+rect 168 -758 252 -742
+rect 168 -796 186 -758
+rect 234 -796 252 -758
+rect 168 -816 252 -796
+<< via1 >>
+rect 630 260 690 320
+rect 980 250 1040 310
+rect 1350 260 1410 320
+rect 74 -88 134 -30
+rect 194 -180 254 -120
+rect 326 -250 386 -192
+rect 560 -90 620 -32
+rect 436 -330 496 -272
+rect 1160 -20 1220 40
+rect 1040 -184 1100 -128
+rect 806 -250 866 -192
+rect 1280 -308 1340 -250
+rect 490 -620 550 -560
+rect 970 -624 1030 -564
+<< metal2 >>
+rect 630 320 690 330
+rect 1350 320 1410 330
+rect 980 310 1040 320
+rect 690 280 980 310
+rect 630 250 690 260
+rect 1040 280 1350 310
+rect 1350 250 1410 260
+rect 980 240 1040 250
+rect 1140 44 1240 60
+rect 74 -30 134 -20
+rect 1140 -22 1158 44
+rect 1228 -22 1240 44
+rect 560 -32 620 -22
+rect 134 -72 560 -40
+rect 74 -98 134 -88
+rect 1140 -50 1240 -22
+rect 560 -100 620 -90
+rect 174 -116 274 -100
+rect 174 -182 184 -116
+rect 262 -182 274 -116
+rect 1020 -116 1120 -98
+rect 174 -200 274 -182
+rect 326 -192 386 -182
+rect 806 -192 866 -182
+rect 386 -232 806 -202
+rect 326 -260 386 -250
+rect 1020 -188 1038 -116
+rect 1104 -188 1120 -116
+rect 1020 -210 1120 -188
+rect 806 -260 866 -250
+rect 1280 -250 1340 -240
+rect 436 -272 496 -262
+rect 434 -328 436 -296
+rect 496 -308 1280 -296
+rect 496 -318 1340 -308
+rect 496 -328 1312 -318
+rect 436 -340 496 -330
+rect 470 -560 570 -538
+rect 470 -620 490 -560
+rect 550 -620 570 -560
+rect 470 -638 570 -620
+rect 956 -564 1050 -550
+rect 956 -624 970 -564
+rect 1030 -624 1050 -564
+rect 956 -638 1050 -624
+<< via2 >>
+rect 1158 40 1228 44
+rect 1158 -20 1160 40
+rect 1160 -20 1220 40
+rect 1220 -20 1228 40
+rect 1158 -22 1228 -20
+rect 184 -120 262 -116
+rect 184 -180 194 -120
+rect 194 -180 254 -120
+rect 254 -180 262 -120
+rect 184 -182 262 -180
+rect 1038 -128 1104 -116
+rect 1038 -184 1040 -128
+rect 1040 -184 1100 -128
+rect 1100 -184 1104 -128
+rect 1038 -188 1104 -184
+rect 490 -620 550 -560
+rect 970 -624 1030 -564
+<< metal3 >>
+rect 1138 44 1240 70
+rect 1138 -22 1158 44
+rect 1228 20 1240 44
+rect 1228 -22 1252 20
+rect 1138 -40 1252 -22
+rect 174 -116 274 -100
+rect 174 -182 184 -116
+rect 262 -120 274 -116
+rect 1020 -116 1120 -98
+rect 1020 -120 1038 -116
+rect 262 -180 1038 -120
+rect 262 -182 274 -180
+rect 174 -198 274 -182
+rect 1020 -188 1038 -180
+rect 1104 -188 1120 -116
+rect 1020 -210 1120 -188
+rect 470 -550 570 -538
+rect 954 -550 1062 -542
+rect 1190 -550 1252 -40
+rect 470 -560 1252 -550
+rect 470 -620 490 -560
+rect 550 -564 1252 -560
+rect 550 -610 970 -564
+rect 550 -620 570 -610
+rect 470 -638 570 -620
+rect 954 -624 970 -610
+rect 1030 -610 1252 -564
+rect 1030 -624 1062 -610
+rect 954 -640 1062 -624
+use sky130_fd_pr__pfet_01v8_TUPBG6  M1
+timestamp 1796619160
+transform -1 0 109 0 -1 164
+box -109 -198 109 164
+use sky130_fd_pr__pfet_01v8_TUPBG6  M2
+timestamp 1796619160
+transform -1 0 349 0 -1 164
+box -109 -198 109 164
+use sky130_fd_pr__pfet_01v8_TUPBG6  M3
+timestamp 1796619160
+transform -1 0 589 0 -1 164
+box -109 -198 109 164
+use sky130_fd_pr__pfet_01v8_TUPBG6  M4
+timestamp 1796619160
+transform -1 0 831 0 -1 166
+box -109 -198 109 164
+use sky130_fd_pr__pfet_01v8_TUPBG6  M5
+timestamp 1796619160
+transform -1 0 1069 0 -1 164
+box -109 -198 109 164
+use sky130_fd_pr__pfet_01v8_TUPBG6  M6
+timestamp 1796619160
+transform -1 0 1311 0 -1 164
+box -109 -198 109 164
+use sky130_fd_pr__nfet_01v8_4JCDGN  M7
+timestamp 1796619160
+transform 1 0 103 0 1 -493
+box -73 -157 73 157
+use sky130_fd_pr__nfet_01v8_4JCDGN  M8
+timestamp 1796619160
+transform 1 0 353 0 1 -495
+box -73 -157 73 157
+use sky130_fd_pr__nfet_01v8_4JCDGN  M9
+timestamp 1796619160
+transform 1 0 591 0 1 -493
+box -73 -157 73 157
+use sky130_fd_pr__nfet_01v8_4JCDGN  M10
+timestamp 1796619160
+transform 1 0 833 0 1 -493
+box -73 -157 73 157
+use sky130_fd_pr__nfet_01v8_4JCDGN  M11
+timestamp 1796619160
+transform 1 0 1075 0 1 -493
+box -73 -157 73 157
+use sky130_fd_pr__nfet_01v8_4JCDGN  M12
+timestamp 1796619160
+transform 1 0 1313 0 1 -493
+box -73 -157 73 157
+<< labels >>
+flabel metal1 s 90 -232 118 -216 0 FreeSans 320 0 0 0 A
+port 0 nsew signal input
+flabel metal1 s 342 -292 370 -276 0 FreeSans 320 0 0 0 B
+port 1 nsew signal input
+flabel metal3 s 1200 -200 1228 -184 0 FreeSans 320 0 0 0 Y
+port 2 nsew signal output
+flabel metal1 s 342 384 370 400 0 FreeSans 320 0 0 0 VDD
+port 3 nsew power bidirectional
+flabel metal1 s 198 -724 226 -708 0 FreeSans 320 0 0 0 GND
+port 4 nsew ground bidirectional
+<< end >>
